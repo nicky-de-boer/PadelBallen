@@ -1,0 +1,18 @@
+---
+interface Props { color?: string; size?: number; class?: string }
+const { color = "#dcf53c", size = 64, class: cls } = Astro.props;
+const gid = `g${Math.random().toString(36).slice(2, 9)}`;
+---
+<svg class={cls} width={size} height={size} viewBox="0 0 64 64" aria-hidden="true">
+  <defs>
+    <radialGradient id={gid} cx="38%" cy="32%" r="70%">
+      <stop offset="0%" stop-color="#fff" stop-opacity=".55" />
+      <stop offset="45%" stop-color={color} />
+      <stop offset="100%" stop-color={color} stop-opacity=".75" />
+    </radialGradient>
+  </defs>
+  <circle cx="32" cy="32" r="29" fill={`url(#${gid})`} />
+  <circle cx="32" cy="32" r="29" fill="none" stroke="#0d1b2a" stroke-opacity=".12" stroke-width="1.5" />
+  <path d="M9 14c10 6 14 14 14 18s-4 12-14 18" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" />
+  <path d="M55 14c-10 6-14 14-14 18s4 12 14 18" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" />
+</svg>

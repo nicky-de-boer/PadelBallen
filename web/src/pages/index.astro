@@ -1,0 +1,213 @@
+---
+import Base from "../layouts/Base.astro";
+import Ball from "../components/Ball.astro";
+import { products, offers, shops, brands, offersFor, bestOffer, shopById, euro, typeLabel, url, packKindLabel } from "../lib/data";
+
+const rows = products
+  .map((p) => ({ p, best: bestOffer(p.id), all: offersFor(p.id) }))
+  .sort((a, b) => a.best.perBall - b.best.perBall);
+
+const cheapest = rows[0].best.perBall;
+const brandCount = (b: string) => products.filter((p) => p.brand === b).length;
+const shopCount = (s: string) => new Set(offers.filter((o) => o.shop === s).map((o) => o.productId)).size;
+const stars = (r: number) => "★".repeat(Math.round(r)) + "☆".repeat(5 - Math.round(r));
+---
+<Base title="Padelballen vergelijken: vind de laagste prijs per bal">
+  <section class="hero">
+    <svg class="hero-lines" viewBox="0 0 600 300" preserveAspectRatio="none" width="100%" height="100%">
+      <rect x="20" y="20" width="560" height="260" fill="none" stroke="#fff" stroke-width="3" />
+      <line x1="300" y1="20" x2="300" y2="280" stroke="#fff" stroke-width="3" />
+      <line x1="140" y1="20" x2="140" y2="280" stroke="#fff" stroke-width="2" />
+      <line x1="460" y1="20" x2="460" y2="280" stroke="#fff" stroke-width="2" />
+      <line x1="140" y1="150" x2="460" y2="150" stroke="#fff" stroke-width="2" />
+    </svg>
+    <div class="wrap">
+      <div>
+        <h1>Padelballen kopen? <em>Betaal nooit te veel</em> per bal.</h1>
+        <p>We vergelijken elke dag de prijzen van {products.length} padelballen bij {shops.length} webwinkels. Van losse koker tot voordeeldoos, je ziet direct wat één bal echt kost.</p>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><b class="tabular">{euro(cheapest)}</b><small>laagste prijs per bal</small></div>
+        <div class="stat"><b>{products.length}</b><small>ballen</small></div>
+        <div class="stat"><b>{shops.length}</b><small>winkels</small></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap layout">
+    <form class="filters" id="filters" onsubmit="return false">
+      <details id="fdetails">
+        <summary>Filters <span class="count"><span id="active"></span> <span class="chev">▾</span></span></summary>
+
+        <div class="fgroup">
+          <h3>Type bal</h3>
+          <div class="seg">
+            <label><input type="radio" name="type" value="" checked />Alle</label>
+            <label><input type="radio" name="type" value="gas" />Gas</label>
+            <label><input type="radio" name="type" value="drukloos" />Drukloos</label>
+          </div>
+        </div>
+
+        <div class="fgroup">
+          <h3>Verpakking</h3>
+          {(["koker", "multipack", "doos"] as const).map((k) => (
+            <label class="check"><input type="checkbox" name="pack" value={k} />{packKindLabel[k]}
+              <span class="n">{k === "koker" ? "3–4" : k === "multipack" ? "12" : "72"} ballen</span></label>
+          ))}
+        </div>
+
+        <div class="fgroup">
+          <h3>Merk</h3>
+          {brands.map((b) => (
+            <label class="check"><input type="checkbox" name="brand" value={b} />{b}<span class="n">{brandCount(b)}</span></label>
+          ))}
+        </div>
+
+        <div class="fgroup">
+          <h3>Winkel</h3>
+          {shops.map((s) => (
+            <label class="check"><input type="checkbox" name="shop" value={s.id} />{s.name}<span class="n">{shopCount(s.id)}</span></label>
+          ))}
+        </div>
+
+        <div class="fgroup">
+          <label class="check"><input type="checkbox" name="stock" value="1" checked />Alleen op voorraad</label>
+          <button type="reset" class="reset" id="reset">Alle filters wissen</button>
+        </div>
+      </details>
+    </form>
+
+    <section>
+      <div class="toolbar">
+        <div>
+          <h2><span id="count">{rows.length}</span> padelballen</h2>
+          <div class="sub">Gesorteerd op de laagste prijs per bal, inclusief alle verpakkingen</div>
+        </div>
+        <select id="sort" aria-label="Sorteren">
+          <option value="perBall">Laagste prijs per bal</option>
+          <option value="price">Laagste totaalprijs</option>
+          <option value="rating">Best beoordeeld</option>
+          <option value="name">Naam (A–Z)</option>
+        </select>
+      </div>
+
+      <div class="results" id="results">
+        {rows.map(({ p, best, all }, i) => {
+          const shop = shopById.get(best.shop)!;
+          const data = all.map((o) => ({ s: o.shop, n: shopById.get(o.shop)!.name, k: o.packKind, l: o.packLabel, pb: o.perBall, p: o.price, f: o.fromPrice, st: o.inStock, u: o.url }));
+          return (
+            <article class:list={["card", { "is-best": i === 0 }]} data-brand={p.brand} data-type={p.type} data-rating={p.rating} data-name={p.name} data-offers={JSON.stringify(data)}>
+              <span class="badge-best" hidden={i !== 0}>Beste deal</span>
+              <a href={url(`/bal/${p.slug}`)}><Ball class="ball" color={p.color} size={76} /></a>
+              <div>
+                <div class="brand">{p.brand}</div>
+                <h3><a href={url(`/bal/${p.slug}`)}>{p.model}</a></h3>
+                <div class="meta">
+                  <span class="stars" title={`${p.rating} van 5`}>{stars(p.rating)} <span>({p.reviews})</span></span>
+                  <span><b data-shops>{new Set(all.map((o) => o.shop)).size}</b> winkels</span>
+                </div>
+                <div class="tags">
+                  <span class:list={["tag", p.type]}>{typeLabel(p.type)}</span>
+                  <span class="tag">{p.character}</span>
+                </div>
+              </div>
+              <div class="price">
+                <div>
+                  <div class="per tabular"><span data-per>{euro(best.perBall)}</span> <small>per bal</small></div>
+                  <div class="detail tabular">
+                    <span data-pack>{best.packLabel}</span> · <s data-from hidden={!best.fromPrice}>{best.fromPrice ? euro(best.fromPrice) : ""}</s> <b data-total>{euro(best.price)}</b> bij <span data-shop>{shop.name}</span>
+                  </div>
+                </div>
+                <div class="btns">
+                  <a class="btn btn-ghost" href={url(`/bal/${p.slug}`)}>Vergelijk {all.length} prijzen</a>
+                  <a class="btn btn-deal" data-link href={best.url} target="_blank" rel="sponsored nofollow noopener">Naar winkel ↗</a>
+                </div>
+              </div>
+            </article>
+          );
+        })}
+      </div>
+      <div class="empty" id="empty" hidden>Geen ballen gevonden met deze filters. <button class="reset" type="button" id="reset2">Filters wissen</button></div>
+    </section>
+  </div>
+</Base>
+
+<script>
+  type O = { s: string; n: string; k: string; l: string; pb: number; p: number; f: number | null; st: boolean; u: string };
+  const form = document.getElementById("filters") as HTMLFormElement;
+  if (matchMedia("(min-width: 901px)").matches) (document.getElementById("fdetails") as HTMLDetailsElement).open = true;
+  const sortSel = document.getElementById("sort") as HTMLSelectElement;
+  const results = document.getElementById("results")!;
+  const cards = [...results.querySelectorAll<HTMLElement>(".card")];
+  const fmt = new Intl.NumberFormat("nl-NL", { style: "currency", currency: "EUR" });
+  const parsed = new Map(cards.map((c) => [c, JSON.parse(c.dataset.offers!) as O[]]));
+
+  // Filters uit de URL overnemen
+  const params = new URLSearchParams(location.search);
+  for (const [k, v] of params) {
+    const el = form.querySelector<HTMLInputElement>(`input[name="${k}"][value="${CSS.escape(v)}"]`);
+    if (el) el.checked = true;
+  }
+  if (params.get("sort")) sortSel.value = params.get("sort")!;
+
+  function apply() {
+    const fd = new FormData(form);
+    const type = fd.get("type") as string;
+    const brandsSel = fd.getAll("brand") as string[];
+    const shopsSel = fd.getAll("shop") as string[];
+    const packs = fd.getAll("pack") as string[];
+    const stock = fd.get("stock") === "1";
+    const visible: { c: HTMLElement; o: O }[] = [];
+
+    for (const c of cards) {
+      let ok = (!type || c.dataset.type === type) && (!brandsSel.length || brandsSel.includes(c.dataset.brand!));
+      const eligible = parsed.get(c)!.filter((o) => (!shopsSel.length || shopsSel.includes(o.s)) && (!packs.length || packs.includes(o.k)) && (!stock || o.st));
+      if (!eligible.length) ok = false;
+      c.hidden = !ok;
+      if (!ok) continue;
+      const best = eligible.reduce((a, b) => (b.pb < a.pb ? b : a));
+      c.querySelector("[data-per]")!.textContent = fmt.format(best.pb);
+      c.querySelector("[data-pack]")!.textContent = best.l;
+      c.querySelector("[data-total]")!.textContent = fmt.format(best.p);
+      c.querySelector("[data-shop]")!.textContent = best.n;
+      const from = c.querySelector<HTMLElement>("[data-from]")!;
+      from.hidden = !best.f;
+      from.textContent = best.f ? fmt.format(best.f) : "";
+      c.querySelector<HTMLAnchorElement>("[data-link]")!.href = best.u;
+      visible.push({ c, o: best });
+    }
+
+    const s = sortSel.value;
+    visible.sort((a, b) =>
+      s === "price" ? a.o.p - b.o.p :
+      s === "rating" ? Number(b.c.dataset.rating) - Number(a.c.dataset.rating) :
+      s === "name" ? a.c.dataset.name!.localeCompare(b.c.dataset.name!) :
+      a.o.pb - b.o.pb);
+    visible.forEach(({ c }) => results.appendChild(c));
+
+    const minPb = Math.min(...visible.map((v) => v.o.pb));
+    for (const { c, o } of visible) {
+      const best = o.pb === minPb;
+      c.classList.toggle("is-best", best);
+      c.querySelector<HTMLElement>(".badge-best")!.hidden = !best;
+    }
+    document.getElementById("count")!.textContent = String(visible.length);
+    const active = (type ? 1 : 0) + brandsSel.length + shopsSel.length + packs.length;
+    document.getElementById("active")!.textContent = active ? `${active} actief` : "";
+    document.getElementById("empty")!.hidden = visible.length > 0;
+
+    // URL bijwerken zodat filters deelbaar zijn
+    const q = new URLSearchParams();
+    for (const [k, v] of fd) if (v && !(k === "stock" && v === "1")) q.append(k, v as string);
+    if (!stock) q.set("stock", "0");
+    if (s !== "perBall") q.set("sort", s);
+    history.replaceState(null, "", q.toString() ? `?${q}` : location.pathname);
+  }
+
+  if (params.get("stock") === "0") form.querySelector<HTMLInputElement>('input[name="stock"]')!.checked = false;
+  form.addEventListener("change", apply);
+  sortSel.addEventListener("change", apply);
+  form.addEventListener("reset", () => setTimeout(() => { sortSel.value = "perBall"; apply(); }));
+  document.getElementById("reset2")!.addEventListener("click", () => form.reset());
+  apply();
+</script>

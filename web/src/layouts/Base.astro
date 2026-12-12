@@ -1,0 +1,52 @@
+---
+import "../styles.css";
+import Ball from "../components/Ball.astro";
+import { url, lastUpdated, formatDate } from "../lib/data";
+interface Props { title: string; description?: string }
+const { title, description = "Vergelijk padelballen bij alle grote webwinkels en vind de laagste prijs per bal." } = Astro.props;
+---
+<!doctype html>
+<html lang="nl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="icon" href={url("favicon.svg")} type="image/svg+xml" />
+  </head>
+  <body>
+    <div class="demo"><strong>Voorbeeldversie:</strong> alle prijzen en winkellinks op deze site zijn dummy data.</div>
+    <header class="site-header">
+      <div class="wrap">
+        <a class="logo" href={url("/")}><Ball size={30} />Padelballen<span>Vergelijker</span></a>
+        <nav class="nav">
+          <a href={url("/")}>Alle ballen</a>
+          <a href={url("/#filters")}>Merken</a>
+          <a href={url("/over")}>Hoe werkt het?</a>
+        </nav>
+      </div>
+    </header>
+    <main><slot /></main>
+    <footer class="site-footer">
+      <div class="wrap">
+        <div>
+          <h4>PadelballenVergelijker</h4>
+          <p>Wij vergelijken dagelijks de prijzen van padelballen bij de grote Nederlandse webwinkels. Prijzen laatst bijgewerkt op {formatDate(lastUpdated)}.</p>
+          <p>Koop je via een link op deze site, dan ontvangen wij mogelijk een kleine commissie. Jij betaalt daar niets extra voor en het heeft geen invloed op de volgorde.</p>
+        </div>
+        <div>
+          <h4>Vergelijken</h4>
+          <a href={url("/")}>Alle padelballen</a>
+          <a href={url("/?type=gas")}>Gasgevulde ballen</a>
+          <a href={url("/?type=drukloos")}>Drukloze ballen</a>
+        </div>
+        <div>
+          <h4>Over</h4>
+          <a href={url("/over")}>Hoe werkt het?</a>
+          <a href={url("/over#privacy")}>Privacy en cookies</a>
+          <a href={url("/over#contact")}>Contact</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
