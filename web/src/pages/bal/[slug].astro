@@ -1,0 +1,111 @@
+---
+import Base from "../../layouts/Base.astro";
+import Ball from "../../components/Ball.astro";
+import { products, offersFor, bestOffer, shopById, euro, typeLabel, url, packKindLabel, formatDate, type PackKind } from "../../lib/data";
+
+export function getStaticPaths() {
+  return products.map((p) => ({ params: { slug: p.slug }, props: { p } }));
+}
+const { p } = Astro.props;
+const all = offersFor(p.id);
+const best = bestOffer(p.id);
+const bestShop = shopById.get(best.shop)!;
+const kinds = (["koker", "multipack", "doos"] as PackKind[]).filter((k) => all.some((o) => o.packKind === k));
+const shopsCount = new Set(all.map((o) => o.shop)).size;
+const worst = Math.max(...all.filter((o) => o.inStock).map((o) => o.perBall));
+const related = products
+  .filter((q) => q.id !== p.id && (q.brand === p.brand || q.character === p.character))
+  .slice(0, 4)
+  .map((q) => ({ q, b: bestOffer(q.id) }));
+---
+<Base title={`${p.name} padelballen: laagste prijs ${euro(best.perBall)} per bal`} description={`Vergelijk de prijs van ${p.name} bij ${shopsCount} webwinkels. Nu vanaf ${euro(best.perBall)} per bal.`}>
+  <div class="wrap">
+    <div class="crumbs"><a href={url("/")}>Padelballen</a> › <a href={url(`/?brand=${encodeURIComponent(p.brand)}`)}>{p.brand}</a> › {p.model}</div>
+
+    <section class="pd-head">
+      <div class="pd-visual"><Ball color={p.color} size={150} /></div>
+      <div>
+        <div class="brand">{p.brand}</div>
+        <h1>{p.name}</h1>
+        <div class="tags">
+          <span class:list={["tag", p.type]}>{typeLabel(p.type)}</span>
+          <span class="tag">{p.character}</span>
+          <span class="tag">{p.ballsPerTube} ballen per koker</span>
+        </div>
+        <p>{p.description}</p>
+        <div class="meta"><span class="stars">{"★".repeat(Math.round(p.rating))}{"☆".repeat(5 - Math.round(p.rating))} <span>{p.rating} ({p.reviews} reviews)</span></span></div>
+      </div>
+      <div class="pd-best">
+        <div class="lbl">Laagste prijs</div>
+        <div class="per tabular">{euro(best.perBall)} <small style="font-size:15px;font-weight:600;color:var(--muted)">per bal</small></div>
+        <div class="detail tabular">{best.packLabel} voor <b>{euro(best.price)}</b> bij <b>{bestShop.name}</b></div>
+        {worst > best.perBall && <div class="detail" style="margin-top:6px;color:var(--deal);font-weight:700">Tot {Math.round((1 - best.perBall / worst) * 100)}% goedkoper dan de duurste winkel</div>}
+        <a class="btn btn-deal" href={best.url} target="_blank" rel="sponsored nofollow noopener">Bekijk bij {bestShop.name} ↗</a>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Alle prijzen ({all.length})</h2>
+      <div class="tabs" id="tabs">
+        <button type="button" data-k="" aria-pressed="true">Alle verpakkingen</button>
+        {kinds.map((k) => <button type="button" data-k={k} aria-pressed="false">{packKindLabel[k]}</button>)}
+      </div>
+      <table class="otable">
+        <thead><tr><th>Winkel</th><th>Verpakking</th><th class="r">Prijs</th><th class="r">Per bal</th><th class="hide-sm">Verzending</th><th></th></tr></thead>
+        <tbody>
+          {all.map((o, i) => {
+            const s = shopById.get(o.shop)!;
+            const ship = s.shipping === 0 || o.price >= s.freeFrom ? "Gratis" : `${euro(s.shipping)} (gratis vanaf ${euro(s.freeFrom)})`;
+            return (
+              <tr class:list={{ top: o === best, "is-oos": !o.inStock }} data-k={o.packKind}>
+                <td><div class="shopname"><span class="shopdot" style={`background:${s.color}`}>{s.name[0].toUpperCase()}</span>{s.name}</div></td>
+                <td class="hide-sm">{o.packLabel}</td>
+                <td class="r tabular">{o.fromPrice && <s class="oos">{euro(o.fromPrice)}</s>} <b>{euro(o.price)}</b></td>
+                <td class="r tabular"><b>{euro(o.perBall)}</b>{o === best && <div style="color:var(--deal);font-size:12px;font-weight:800">LAAGSTE</div>}</td>
+                <td class="hide-sm" style="font-size:14px;color:var(--ink-2)">{ship}</td>
+                <td class="r btncell">{o.inStock
+                  ? <a class="btn btn-deal" href={o.url} target="_blank" rel="sponsored nofollow noopener">Naar winkel ↗</a>
+                  : <span class="oos">Niet op voorraad</span>}</td>
+              </tr>
+            );
+          })}
+        </tbody>
+      </table>
+      <p class="oos" style="margin-top:8px">Prijzen bijgewerkt op {formatDate(best.updated)}. Prijzen en voorraad kunnen bij de winkel afwijken.</p>
+    </section>
+
+    <section class="section">
+      <h2>Specificaties</h2>
+      <div class="specs">
+        <div class="spec"><small>Merk</small><b>{p.brand}</b></div>
+        <div class="spec"><small>Type</small><b>{typeLabel(p.type)}</b></div>
+        <div class="spec"><small>Karakter</small><b>{p.character}</b></div>
+        <div class="spec"><small>Ballen per koker</small><b>{p.ballsPerTube}</b></div>
+        <div class="spec"><small>Aantal winkels</small><b>{shopsCount}</b></div>
+      </div>
+    </section>
+
+    {related.length > 0 && (
+      <section class="section">
+        <h2>Vergelijkbare ballen</h2>
+        <div class="specs">
+          {related.map(({ q, b }) => (
+            <a class="spec" href={url(`/bal/${q.slug}`)} style="text-decoration:none;color:inherit;display:flex;gap:12px;align-items:center">
+              <Ball color={q.color} size={44} />
+              <div><small>{q.brand}</small><b>{q.model}</b><div class="tabular" style="font-size:14px">vanaf <b>{euro(b.perBall)}</b> per bal</div></div>
+            </a>
+          ))}
+        </div>
+      </section>
+    )}
+  </div>
+</Base>
+
+<script>
+  const tabs = document.querySelectorAll<HTMLButtonElement>("#tabs button");
+  const rows = document.querySelectorAll<HTMLTableRowElement>(".otable tbody tr");
+  tabs.forEach((t) => t.addEventListener("click", () => {
+    tabs.forEach((x) => x.setAttribute("aria-pressed", String(x === t)));
+    rows.forEach((r) => (r.hidden = !!t.dataset.k && r.dataset.k !== t.dataset.k));
+  }));
+</script>

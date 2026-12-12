@@ -1,0 +1,58 @@
+[
+  {
+    "id": "decathlon",
+    "name": "Decathlon",
+    "shipping": 3.95,
+    "freeFrom": 25,
+    "color": "#0082c3"
+  },
+  {
+    "id": "bol",
+    "name": "bol",
+    "shipping": 0,
+    "freeFrom": 0,
+    "color": "#0000a4"
+  },
+  {
+    "id": "padeldiscount",
+    "name": "Padeldiscount",
+    "shipping": 4.95,
+    "freeFrom": 50,
+    "color": "#0188cc"
+  },
+  {
+    "id": "padelpoint",
+    "name": "Padelpoint",
+    "shipping": 5.95,
+    "freeFrom": 75,
+    "color": "#e30613"
+  },
+  {
+    "id": "intersport",
+    "name": "Intersport",
+    "shipping": 4.95,
+    "freeFrom": 40,
+    "color": "#1d3c8f"
+  },
+  {
+    "id": "sportdirect",
+    "name": "Sportdirect",
+    "shipping": 4.99,
+    "freeFrom": 60,
+    "color": "#d0021b"
+  },
+  {
+    "id": "amazon",
+    "name": "Amazon.nl",
+    "shipping": 0,
+    "freeFrom": 0,
+    "color": "#ff9900"
+  },
+  {
+    "id": "padelxl",
+    "name": "PadelXL",
+    "shipping": 4.5,
+    "freeFrom": 50,
+    "color": "#111827"
+  }
+]
