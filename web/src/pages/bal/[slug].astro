@@ -1,7 +1,7 @@
 ---
 import Base from "../../layouts/Base.astro";
 import Ball from "../../components/Ball.astro";
-import { products, offersFor, bestOffer, shopById, euro, typeLabel, url, packKindLabel, formatDate, type PackKind } from "../../lib/data";
+import { products, offersFor, bestOffer, shopById, euro, typeLabel, url, packKindLabel, formatDate, brandSlug, type PackKind } from "../../lib/data";
 
 export function getStaticPaths() {
   return products.map((p) => ({ params: { slug: p.slug }, props: { p } }));
@@ -18,9 +18,22 @@ const related = products
   .slice(0, 4)
   .map((q) => ({ q, b: bestOffer(q.id) }));
 ---
-<Base title={`${p.name} padelballen: laagste prijs ${euro(best.perBall)} per bal`} description={`Vergelijk de prijs van ${p.name} bij ${shopsCount} webwinkels. Nu vanaf ${euro(best.perBall)} per bal.`}>
+<Base title={`${p.name} padelballen: laagste prijs ${euro(best.perBall)} per bal`} description={`Vergelijk de prijs van ${p.name} bij ${shopsCount} ${shopsCount === 1 ? "webwinkel" : "webwinkels"}. Nu vanaf ${euro(best.perBall)} per bal.`} jsonld={{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  name: `${p.name} padelballen`,
+  brand: { "@type": "Brand", name: p.brand },
+  category: "Padelballen",
+  offers: {
+    "@type": "AggregateOffer",
+    priceCurrency: "EUR",
+    lowPrice: Math.min(...all.map((o) => o.price)).toFixed(2),
+    highPrice: Math.max(...all.map((o) => o.price)).toFixed(2),
+    offerCount: all.length,
+  },
+}}>
   <div class="wrap">
-    <div class="crumbs"><a href={url("/")}>Padelballen</a> › <a href={url(`/?brand=${encodeURIComponent(p.brand)}`)}>{p.brand}</a> › {p.model}</div>
+    <div class="crumbs"><a href={url("/")}>Padelballen</a> › <a href={url(`/merk/${brandSlug(p.brand)}`)}>{p.brand}</a> › {p.model}</div>
 
     <section class="pd-head">
       <div class="pd-visual"><Ball color={p.color} size={150} /></div>

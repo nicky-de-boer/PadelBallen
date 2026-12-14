@@ -1,0 +1,27 @@
+---
+import Base from "../layouts/Base.astro";
+import Ball from "../components/Ball.astro";
+import { brands, brandSlug, brandStats, euro, url } from "../lib/data";
+const list = brands.map((b) => ({ b, s: brandStats(b) })).sort((x, y) => x.s.minPerBall - y.s.minPerBall);
+---
+<Base title="Padelballen per merk vergelijken | Padelbalaanbiedingen" description={`Bekijk de laagste prijs per bal voor ${brands.join(", ")}.`}>
+  <div class="wrap">
+    <div class="crumbs"><a href={url("/")}>Padelballen</a> › Merken</div>
+    <section class="intro">
+      <h1>Padelballen per merk</h1>
+      <p>Kies een merk om alle ballen en prijzen te zien. De merken zijn gesorteerd op de laagste prijs per bal.</p>
+    </section>
+    <div class="specs">
+      {list.map(({ b, s }) => (
+        <a class="spec brandtile" href={url(`/merk/${brandSlug(b)}`)}>
+          <Ball color={s.products[0].color} size={44} />
+          <div>
+            <b>{b}</b>
+            <small>{s.products.length} {s.products.length === 1 ? "bal" : "ballen"} · {s.shopCount} {s.shopCount === 1 ? "winkel" : "winkels"}</small>
+            <div class="tabular">vanaf <b>{euro(s.minPerBall)}</b> per bal</div>
+          </div>
+        </a>
+      ))}
+    </div>
+  </div>
+</Base>
