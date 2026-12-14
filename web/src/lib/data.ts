@@ -43,3 +43,13 @@ export const formatDate = (iso: string) =>
   new Intl.DateTimeFormat("nl-NL", { day: "numeric", month: "long", year: "numeric" }).format(new Date(iso));
 
 export const url = (path: string) => `${import.meta.env.BASE_URL.replace(/\/$/, "")}/${path.replace(/^\//, "")}`;
+
+export const brandSlug = (b: string) => b.toLowerCase().normalize("NFD").replace(/[^a-z0-9]+/g, "-").replace(/(^-|-$)/g, "");
+
+export const brandStats = (brand: string) => {
+  const ps = products.filter((p) => p.brand === brand);
+  const os = offers.filter((o) => ps.some((p) => p.id === o.productId));
+  const inStock = os.filter((o) => o.inStock);
+  const min = Math.min(...(inStock.length ? inStock : os).map((o) => o.perBall));
+  return { products: ps, offers: os, minPerBall: min, shopCount: new Set(os.map((o) => o.shop)).size };
+};

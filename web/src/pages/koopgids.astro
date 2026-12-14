@@ -1,0 +1,80 @@
+---
+import Base from "../layouts/Base.astro";
+import { offers, products, euro, url, formatDate, lastUpdated, brands, brandSlug, type PackKind } from "../lib/data";
+
+const cheapestFor = (k: PackKind) => {
+  const os = offers.filter((o) => o.packKind === k && o.inStock);
+  return os.length ? Math.min(...os.map((o) => o.perBall)) : null;
+};
+const koker = cheapestFor("koker");
+const multi = cheapestFor("multipack");
+const doos = cheapestFor("doos");
+
+const faq = [
+  { q: "Hoe lang gaat een koker padelballen mee?", a: "Een geopende koker gasgevulde ballen verliest geleidelijk druk. Recreatieve spelers doen er meestal een paar speelsessies mee; wie veel of fanatiek speelt, merkt al na één of twee keer verschil. Open een koker daarom pas als je gaat spelen." },
+  { q: "Kan ik tennisballen gebruiken voor padel?", a: "Liever niet. Padelballen lijken op tennisballen, maar hebben minder druk en stuiteren daardoor lager en langzamer. Met tennisballen wordt het spel sneller en minder controleerbaar dan bedoeld." },
+  { q: "Is een doos padelballen echt goedkoper?", a: `Meestal wel. Op dit moment betaal je in een losse koker vanaf ${koker ? euro(koker) : "–"} per bal, en in een doos vanaf ${doos ? euro(doos) : "–"} per bal. Een doos is vooral handig als je vaak speelt of met een vaste groep of club koopt.` },
+  { q: "Wat is het verschil tussen gasgevulde en drukloze padelballen?", a: "Gasgevulde ballen hebben interne druk en voelen levendig, maar verliezen die druk na openen. Drukloze ballen houden hun stuit veel langer, maar voelen zwaarder en trager. Ze worden vooral gebruikt voor training en ballenmanden." },
+];
+---
+<Base title="Koopgids padelballen: welke bal kies je en waar is hij het goedkoopst?" description="Alles over padelballen kopen: gasgevuld of drukloos, speed of control, koker of doos, en hoe je de laagste prijs per bal vindt." jsonld={{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: faq.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
+}}>
+  <div class="wrap article">
+    <div class="crumbs" style="padding-top:0"><a href={url("/")}>Padelballen</a> › Koopgids</div>
+    <h1>Koopgids padelballen</h1>
+    <p class="lead">Padelballen lijken allemaal op elkaar, maar de verschillen in prijs per bal zijn groot. In deze gids lees je waar je op let en hoe je het voordeligst koopt.</p>
+
+    <nav class="toc" aria-label="Inhoud">
+      <b>In deze gids</b>
+      <ol>
+        <li><a href="#prijs">Wat kost een padelbal?</a></li>
+        <li><a href="#type">Gasgevuld of drukloos</a></li>
+        <li><a href="#speed">Speed, control of club</a></li>
+        <li><a href="#verpakking">Koker, multipack of doos</a></li>
+        <li><a href="#tips">Tips om langer met je ballen te doen</a></li>
+        <li><a href="#faq">Veelgestelde vragen</a></li>
+      </ol>
+    </nav>
+
+    <h2 id="prijs">Wat kost een padelbal?</h2>
+    <p>We vergelijken {products.length} padelballen bij Nederlandse webwinkels. Dit zijn de laagste prijzen per bal op {formatDate(lastUpdated)}:</p>
+    <div class="pricebox tabular">
+      <div><small>Losse koker</small><b>{koker ? euro(koker) : "–"}</b></div>
+      <div><small>Multipack</small><b>{multi ? euro(multi) : "–"}</b></div>
+      <div><small>Doos</small><b>{doos ? euro(doos) : "–"}</b></div>
+    </div>
+    <p>Kijk dus niet alleen naar de prijs van een koker, maar naar wat één bal kost. Daar is <a href={url("/")}>de vergelijker</a> voor.</p>
+
+    <h2 id="type">Gasgevuld of drukloos</h2>
+    <p><b>Gasgevulde ballen</b> hebben interne druk. Ze stuiteren levendig en worden gebruikt in wedstrijden en bij de meeste clubs. Na het openen van de koker lopen ze langzaam leeg.</p>
+    <p><b>Drukloze ballen</b> halen hun stuit uit het rubber zelf. Ze gaan veel langer mee, maar voelen zwaarder. Ze zijn ideaal voor trainers, ballenmanden en ballenmachines.</p>
+
+    <h2 id="speed">Speed, control of club</h2>
+    <p>Merken bieden vaak meerdere varianten. <b>Speed-ballen</b> (zoals de Head Pro S+, Adidas Speed RX of Bullpadel Premium Pro) voelen sneller en zijn geliefd bij aanvallende spelers. <b>Control-ballen</b> zijn iets trager en geven langere rally's. <b>Club- of teamballen</b> (zoals de Head Padel Team of Kuikma PB Club) zijn goedkoper en prima voor recreatief spel en training.</p>
+
+    <h2 id="verpakking">Koker, multipack of doos</h2>
+    <ul>
+      <li><b>Losse koker</b> (3 ballen): handig om te proberen, maar per bal het duurst.</li>
+      <li><b>Multipack</b> (3 tot 10 kokers): een goede middenweg als je wekelijks speelt.</li>
+      <li><b>Doos</b> (meestal 24 kokers, 72 ballen): het laagste bedrag per bal. Interessant voor fanatieke spelers, teams en clubs.</li>
+    </ul>
+    <p>Ook ongeopende kokers verliezen na verloop van tijd wat druk. Koop daarom geen grotere voorraad dan je binnen een paar maanden gebruikt.</p>
+
+    <h2 id="tips">Tips om langer met je ballen te doen</h2>
+    <ul>
+      <li>Open een nieuwe koker pas als je gaat spelen.</li>
+      <li>Bewaar ballen niet in een hete auto of in de vrieskou.</li>
+      <li>Een drukhouder (een koker die je oppompt) houdt geopende ballen langer op spanning.</li>
+      <li>Gebruik oudere ballen voor training en nieuwe voor wedstrijden.</li>
+    </ul>
+
+    <h2 id="faq">Veelgestelde vragen</h2>
+    {faq.map((f) => <details class="faq"><summary>{f.q}</summary><p>{f.a}</p></details>)}
+
+    <h2>Vergelijk per merk</h2>
+    <div class="chips">{brands.map((b) => <a class="chip" href={url(`/merk/${brandSlug(b)}`)}>{b}</a>)}</div>
+  </div>
+</Base>
