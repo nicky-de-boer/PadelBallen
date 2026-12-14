@@ -15,7 +15,6 @@ const { title, description = "Vergelijk padelballen bij alle grote webwinkels en
     <link rel="icon" href={url("favicon.svg")} type="image/svg+xml" />
   </head>
   <body>
-    <div class="demo"><strong>Voorbeeldversie:</strong> alle prijzen en winkellinks op deze site zijn dummy data.</div>
     <header class="site-header">
       <div class="wrap">
         <a class="logo" href={url("/")}><Ball size={30} />Padelballen<span>Vergelijker</span></a>
@@ -31,13 +30,12 @@ const { title, description = "Vergelijk padelballen bij alle grote webwinkels en
       <div class="wrap">
         <div>
           <h4>PadelballenVergelijker</h4>
-          <p>Wij vergelijken dagelijks de prijzen van padelballen bij de grote Nederlandse webwinkels. Prijzen laatst bijgewerkt op {formatDate(lastUpdated)}.</p>
+          <p>Wij vergelijken de prijzen van padelballen bij Nederlandse webwinkels. Prijzen laatst gecontroleerd op {formatDate(lastUpdated)}. De prijs bij de winkel is altijd leidend.</p>
         </div>
         <div>
           <h4>Vergelijken</h4>
           <a href={url("/")}>Alle padelballen</a>
-          <a href={url("/?type=gas")}>Gasgevulde ballen</a>
-          <a href={url("/?type=drukloos")}>Drukloze ballen</a>
+          <a href={url("/?pack=doos")}>Voordeeldozen</a>
         </div>
         <div>
           <h4>Over</h4>
