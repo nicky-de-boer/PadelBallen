@@ -14,7 +14,7 @@ const kinds = (["koker", "multipack", "doos"] as PackKind[]).filter((k) => all.s
 const shopsCount = new Set(all.map((o) => o.shop)).size;
 const worst = Math.max(...all.filter((o) => o.inStock).map((o) => o.perBall));
 const related = products
-  .filter((q) => q.id !== p.id && (q.brand === p.brand || q.character === p.character))
+  .filter((q) => q.id !== p.id && (q.brand === p.brand))
   .slice(0, 4)
   .map((q) => ({ q, b: bestOffer(q.id) }));
 ---
@@ -28,12 +28,10 @@ const related = products
         <div class="brand">{p.brand}</div>
         <h1>{p.name}</h1>
         <div class="tags">
-          <span class:list={["tag", p.type]}>{typeLabel(p.type)}</span>
-          <span class="tag">{p.character}</span>
+          <span class="tag">{typeLabel(p.type)}</span>
           <span class="tag">{p.ballsPerTube} ballen per koker</span>
         </div>
-        <p>{p.description}</p>
-        <div class="meta"><span class="stars">{"★".repeat(Math.round(p.rating))}{"☆".repeat(5 - Math.round(p.rating))} <span>{p.rating} ({p.reviews} reviews)</span></span></div>
+        <p>{p.name} is een gasgevulde padelbal van {p.brand}. Hieronder zie je alle prijzen die we bij {shopsCount} {shopsCount === 1 ? "webwinkel" : "webwinkels"} hebben gevonden, omgerekend naar de prijs per bal.</p>
       </div>
       <div class="pd-best">
         <div class="lbl">Laagste prijs</div>
@@ -51,18 +49,16 @@ const related = products
         {kinds.map((k) => <button type="button" data-k={k} aria-pressed="false">{packKindLabel[k]}</button>)}
       </div>
       <table class="otable">
-        <thead><tr><th>Winkel</th><th>Verpakking</th><th class="r">Prijs</th><th class="r">Per bal</th><th class="hide-sm">Verzending</th><th></th></tr></thead>
+        <thead><tr><th>Winkel</th><th>Verpakking</th><th class="r">Prijs</th><th class="r">Per bal</th><th></th></tr></thead>
         <tbody>
           {all.map((o, i) => {
             const s = shopById.get(o.shop)!;
-            const ship = s.shipping === 0 || o.price >= s.freeFrom ? "Gratis" : `${euro(s.shipping)} (gratis vanaf ${euro(s.freeFrom)})`;
             return (
               <tr class:list={{ top: o === best, "is-oos": !o.inStock }} data-k={o.packKind}>
                 <td><div class="shopname"><span class="shopdot" style={`background:${s.color}`}>{s.name[0].toUpperCase()}</span>{s.name}</div></td>
                 <td class="hide-sm">{o.packLabel}</td>
                 <td class="r tabular">{o.fromPrice && <s class="oos">{euro(o.fromPrice)}</s>} <b>{euro(o.price)}</b></td>
                 <td class="r tabular"><b>{euro(o.perBall)}</b>{o === best && <div style="color:var(--deal);font-size:12px;font-weight:800">LAAGSTE</div>}</td>
-                <td class="hide-sm" style="font-size:14px;color:var(--ink-2)">{ship}</td>
                 <td class="r btncell">{o.inStock
                   ? <a class="btn btn-deal" href={o.url} target="_blank" rel="sponsored nofollow noopener">Naar winkel ↗</a>
                   : <span class="oos">Niet op voorraad</span>}</td>
@@ -71,7 +67,7 @@ const related = products
           })}
         </tbody>
       </table>
-      <p class="oos" style="margin-top:8px">Prijzen bijgewerkt op {formatDate(best.updated)}. Prijzen en voorraad kunnen bij de winkel afwijken.</p>
+      <p class="oos" style="margin-top:8px">Prijzen gecontroleerd op {formatDate(best.updated)}, exclusief eventuele verzendkosten. Prijzen en voorraad kunnen bij de winkel afwijken.</p>
     </section>
 
     <section class="section">
@@ -79,7 +75,6 @@ const related = products
       <div class="specs">
         <div class="spec"><small>Merk</small><b>{p.brand}</b></div>
         <div class="spec"><small>Type</small><b>{typeLabel(p.type)}</b></div>
-        <div class="spec"><small>Karakter</small><b>{p.character}</b></div>
         <div class="spec"><small>Ballen per koker</small><b>{p.ballsPerTube}</b></div>
         <div class="spec"><small>Aantal winkels</small><b>{shopsCount}</b></div>
       </div>

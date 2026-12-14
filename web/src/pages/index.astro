@@ -1,7 +1,7 @@
 ---
 import Base from "../layouts/Base.astro";
 import Ball from "../components/Ball.astro";
-import { products, offers, shops, brands, offersFor, bestOffer, shopById, euro, typeLabel, url, packKindLabel } from "../lib/data";
+import { products, offers, shops, brands, offersFor, bestOffer, shopById, euro, url, packKindLabel, lastUpdated, formatDate } from "../lib/data";
 
 const rows = products
   .map((p) => ({ p, best: bestOffer(p.id), all: offersFor(p.id) }))
@@ -10,7 +10,7 @@ const rows = products
 const cheapest = rows[0].best.perBall;
 const brandCount = (b: string) => products.filter((p) => p.brand === b).length;
 const shopCount = (s: string) => new Set(offers.filter((o) => o.shop === s).map((o) => o.productId)).size;
-const stars = (r: number) => "★".repeat(Math.round(r)) + "☆".repeat(5 - Math.round(r));
+const packBalls = (k: string) => [...new Set(offers.filter((o) => o.packKind === k).map((o) => o.packBalls))].sort((a, b) => a - b).join(", ");
 ---
 <Base title="Padelballen vergelijken: vind de laagste prijs per bal">
   <section class="hero">
@@ -24,7 +24,7 @@ const stars = (r: number) => "★".repeat(Math.round(r)) + "☆".repeat(5 - Math
     <div class="wrap">
       <div>
         <h1>Padelballen kopen? <em>Betaal nooit te veel</em> per bal.</h1>
-        <p>We vergelijken elke dag de prijzen van {products.length} padelballen bij {shops.length} webwinkels. Van losse koker tot voordeeldoos, je ziet direct wat één bal echt kost.</p>
+        <p>We vergelijken de prijzen van {products.length} padelballen bij {shops.length} webwinkels. Van losse koker tot voordeeldoos, je ziet direct wat één bal echt kost.</p>
       </div>
       <div class="hero-stats">
         <div class="stat"><b class="tabular">{euro(cheapest)}</b><small>laagste prijs per bal</small></div>
@@ -39,20 +39,12 @@ const stars = (r: number) => "★".repeat(Math.round(r)) + "☆".repeat(5 - Math
       <details id="fdetails">
         <summary>Filters <span class="count"><span id="active"></span> <span class="chev">▾</span></span></summary>
 
-        <div class="fgroup">
-          <h3>Type bal</h3>
-          <div class="seg">
-            <label><input type="radio" name="type" value="" checked />Alle</label>
-            <label><input type="radio" name="type" value="gas" />Gas</label>
-            <label><input type="radio" name="type" value="drukloos" />Drukloos</label>
-          </div>
-        </div>
 
         <div class="fgroup">
           <h3>Verpakking</h3>
           {(["koker", "multipack", "doos"] as const).map((k) => (
             <label class="check"><input type="checkbox" name="pack" value={k} />{packKindLabel[k]}
-              <span class="n">{k === "koker" ? "3–4" : k === "multipack" ? "12" : "72"} ballen</span></label>
+              <span class="n">{packBalls(k)} ballen</span></label>
           ))}
         </div>
 
@@ -81,12 +73,11 @@ const stars = (r: number) => "★".repeat(Math.round(r)) + "☆".repeat(5 - Math
       <div class="toolbar">
         <div>
           <h2><span id="count">{rows.length}</span> padelballen</h2>
-          <div class="sub">Gesorteerd op de laagste prijs per bal, inclusief alle verpakkingen</div>
+          <div class="sub">Gesorteerd op de laagste prijs per bal · prijzen gecontroleerd op {formatDate(lastUpdated)}</div>
         </div>
         <select id="sort" aria-label="Sorteren">
           <option value="perBall">Laagste prijs per bal</option>
           <option value="price">Laagste totaalprijs</option>
-          <option value="rating">Best beoordeeld</option>
           <option value="name">Naam (A–Z)</option>
         </select>
       </div>
@@ -96,19 +87,14 @@ const stars = (r: number) => "★".repeat(Math.round(r)) + "☆".repeat(5 - Math
           const shop = shopById.get(best.shop)!;
           const data = all.map((o) => ({ s: o.shop, n: shopById.get(o.shop)!.name, k: o.packKind, l: o.packLabel, pb: o.perBall, p: o.price, f: o.fromPrice, st: o.inStock, u: o.url }));
           return (
-            <article class:list={["card", { "is-best": i === 0 }]} data-brand={p.brand} data-type={p.type} data-rating={p.rating} data-name={p.name} data-offers={JSON.stringify(data)}>
+            <article class:list={["card", { "is-best": i === 0 }]} data-brand={p.brand} data-name={p.name} data-offers={JSON.stringify(data)}>
               <span class="badge-best" hidden={i !== 0}>Beste deal</span>
               <a href={url(`/bal/${p.slug}`)}><Ball class="ball" color={p.color} size={76} /></a>
               <div>
                 <div class="brand">{p.brand}</div>
                 <h3><a href={url(`/bal/${p.slug}`)}>{p.model}</a></h3>
                 <div class="meta">
-                  <span class="stars" title={`${p.rating} van 5`}>{stars(p.rating)} <span>({p.reviews})</span></span>
-                  <span><b data-shops>{new Set(all.map((o) => o.shop)).size}</b> winkels</span>
-                </div>
-                <div class="tags">
-                  <span class:list={["tag", p.type]}>{typeLabel(p.type)}</span>
-                  <span class="tag">{p.character}</span>
+                  {(() => { const n = new Set(all.map((o) => o.shop)).size; return <span><b>{n}</b> {n === 1 ? "winkel" : "winkels"}</span>; })()}
                 </div>
               </div>
               <div class="price">
@@ -119,7 +105,7 @@ const stars = (r: number) => "★".repeat(Math.round(r)) + "☆".repeat(5 - Math
                   </div>
                 </div>
                 <div class="btns">
-                  <a class="btn btn-ghost" href={url(`/bal/${p.slug}`)}>Vergelijk {all.length} prijzen</a>
+                  <a class="btn btn-ghost" href={url(`/bal/${p.slug}`)}>{all.length === 1 ? "Details" : `Vergelijk ${all.length} prijzen`}</a>
                   <a class="btn btn-deal" data-link href={best.url} target="_blank" rel="sponsored nofollow noopener">Naar winkel ↗</a>
                 </div>
               </div>
@@ -152,7 +138,6 @@ const stars = (r: number) => "★".repeat(Math.round(r)) + "☆".repeat(5 - Math
 
   function apply() {
     const fd = new FormData(form);
-    const type = fd.get("type") as string;
     const brandsSel = fd.getAll("brand") as string[];
     const shopsSel = fd.getAll("shop") as string[];
     const packs = fd.getAll("pack") as string[];
@@ -160,7 +145,7 @@ const stars = (r: number) => "★".repeat(Math.round(r)) + "☆".repeat(5 - Math
     const visible: { c: HTMLElement; o: O }[] = [];
 
     for (const c of cards) {
-      let ok = (!type || c.dataset.type === type) && (!brandsSel.length || brandsSel.includes(c.dataset.brand!));
+      let ok = (!brandsSel.length || brandsSel.includes(c.dataset.brand!));
       const eligible = parsed.get(c)!.filter((o) => (!shopsSel.length || shopsSel.includes(o.s)) && (!packs.length || packs.includes(o.k)) && (!stock || o.st));
       if (!eligible.length) ok = false;
       c.hidden = !ok;
@@ -180,7 +165,6 @@ const stars = (r: number) => "★".repeat(Math.round(r)) + "☆".repeat(5 - Math
     const s = sortSel.value;
     visible.sort((a, b) =>
       s === "price" ? a.o.p - b.o.p :
-      s === "rating" ? Number(b.c.dataset.rating) - Number(a.c.dataset.rating) :
       s === "name" ? a.c.dataset.name!.localeCompare(b.c.dataset.name!) :
       a.o.pb - b.o.pb);
     visible.forEach(({ c }) => results.appendChild(c));
@@ -192,7 +176,7 @@ const stars = (r: number) => "★".repeat(Math.round(r)) + "☆".repeat(5 - Math
       c.querySelector<HTMLElement>(".badge-best")!.hidden = !best;
     }
     document.getElementById("count")!.textContent = String(visible.length);
-    const active = (type ? 1 : 0) + brandsSel.length + shopsSel.length + packs.length;
+    const active = brandsSel.length + shopsSel.length + packs.length;
     document.getElementById("active")!.textContent = active ? `${active} actief` : "";
     document.getElementById("empty")!.hidden = visible.length > 0;
 

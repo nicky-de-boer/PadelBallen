@@ -4,14 +4,13 @@ Vergelijker voor de laagste prijs per padelbal bij de grote Nederlandse webwinke
 
 ## Nieuwe site (`web/`)
 
-Statische site gebouwd met [Astro](https://astro.build). Alle data staat in `web/src/data/` en is op dit moment **dummy data**.
+Statische site gebouwd met [Astro](https://astro.build). Prijzen staan in `web/src/data/source.mjs` (handmatig gecontroleerd). Na een wijziging: `node scripts/build-data.mjs`.
 
 ```bash
 cd web
 npm install
 npm run dev        # lokaal op http://localhost:4321
 npm run build      # bouwt naar web/dist
-node scripts/generate-dummy-data.mjs   # dummy data opnieuw genereren
 ```
 
 Bij elke push naar `main` publiceert `.github/workflows/pages.yml` de site op GitHub Pages.
