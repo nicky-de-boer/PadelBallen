@@ -6,7 +6,7 @@ import { readFileSync, writeFileSync, existsSync } from "node:fs";
 
 const feedsFile = new URL("../src/data/feeds.json", import.meta.url);
 const outFile = new URL("../src/data/feed-offers.json", import.meta.url);
-const feeds = JSON.parse(readFileSync(feedsFile, "utf8")).filter((f) => f.url);
+const feeds = JSON.parse(readFileSync(feedsFile, "utf8")).filter((f) => f.url || f.network === "bol");
 const previous = existsSync(outFile) ? JSON.parse(readFileSync(outFile, "utf8")) : { feeds: {} };
 
 const BALL = /\bpadel\s*-?\s*ball(en|s)?\b|\bpadelbal(len)?\b/i;
@@ -50,7 +50,49 @@ function parseDaisycon(json) {
   }));
 }
 
+// bol: Marketing Catalog API (https://api.bol.com/marketing/docs/catalog-api/)
+// Vereist BOL_CLIENT_ID en BOL_CLIENT_SECRET als omgevingsvariabelen (GitHub Secrets).
+async function fetchBol(feed) {
+  const id = process.env.BOL_CLIENT_ID, secret = process.env.BOL_CLIENT_SECRET;
+  if (!id || !secret) throw new Error("BOL_CLIENT_ID/BOL_CLIENT_SECRET ontbreken");
+  if (!feed.siteId) throw new Error("siteId ontbreekt in feeds.json");
+  const tokenRes = await fetch("https://login.bol.com/token?grant_type=client_credentials", {
+    method: "POST",
+    headers: { Authorization: `Basic ${Buffer.from(`${id}:${secret}`).toString("base64")}`, Accept: "application/json", "Content-Length": "0" },
+  });
+  if (!tokenRes.ok) throw new Error(`token HTTP ${tokenRes.status}`);
+  const { access_token } = await tokenRes.json();
+  const items = new Map();
+  for (const term of feed.searchTerms ?? ["padelballen"]) {
+    for (let page = 1; page <= (feed.maxPages ?? 3); page++) {
+      const q = new URLSearchParams({ "search-term": term, "country-code": "NL", page: String(page), "page-size": "50", "include-offer": "true", "include-image": "true" });
+      const res = await fetch(`https://api.bol.com/marketing/catalog/v1/products/search?${q}`, {
+        headers: { Authorization: `Bearer ${access_token}`, Accept: "application/json", "Accept-Language": "nl" },
+      });
+      if (!res.ok) throw new Error(`search HTTP ${res.status}`);
+      const data = await res.json();
+      for (const r of data.results ?? []) if (r.offer?.price) items.set(r.ean ?? r.bolProductId, r);
+      if (page >= (data.totalPages ?? 1)) break;
+      await new Promise((r) => setTimeout(r, 300));
+    }
+  }
+  const link = (url, name) => `https://partner.bol.com/click/click?${new URLSearchParams({ p: "2", t: "url", s: String(feed.siteId), f: "TXL", url, name: name.slice(0, 60) })}`;
+  return [...items.values()].map((r) => ({
+    title: (r.title ?? "").trim(),
+    brand: "",
+    description: r.description ?? "",
+    category: (r.gpc ?? []).map((g) => g.name).join(" "),
+    price: Number(r.offer.price),
+    fromPrice: Number(r.offer.strikethroughPrice) || null,
+    inStock: true,
+    url: link(r.url, r.title ?? ""),
+    image: r.image?.url ?? null,
+    ean: r.ean ?? null,
+  }));
+}
+
 const parsers = { daisycon: parseDaisycon };
+const fetchers = { bol: fetchBol };
 
 if (import.meta.url === `file://${process.argv[1]}`) await main();
 
@@ -60,9 +102,14 @@ const result = { generated: today, feeds: { ...previous.feeds } };
 
 for (const feed of feeds) {
   try {
-    const res = await fetch(feed.url, { headers: { "user-agent": "padelballen-importer" } });
-    if (!res.ok || res.status === 204) throw new Error(`HTTP ${res.status}`);
-    const items = parsers[feed.network](await res.json());
+    let items;
+    if (fetchers[feed.network]) {
+      items = await fetchers[feed.network](feed);
+    } else {
+      const res = await fetch(feed.url, { headers: { "user-agent": "padelballen-importer" } });
+      if (!res.ok || res.status === 204) throw new Error(`HTTP ${res.status}`);
+      items = parsers[feed.network](await res.json());
+    }
     const offers = [];
     let skipped = 0;
     for (const it of items) {
