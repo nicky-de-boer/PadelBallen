@@ -1,0 +1,41 @@
+---
+import Base from "../../layouts/Base.astro";
+import ArticleFooter from "../../components/ArticleFooter.astro";
+import { euro, url, cheapestPerKind, formatDate, lastUpdated } from "../../lib/data";
+const koker = cheapestPerKind("koker");
+const multi = cheapestPerKind("multipack");
+const faq = [
+  { q: "Hoeveel padelballen heb ik nodig?", a: "Voor een potje heb je één koker van 3 ballen nodig. Speel je elke week, dan is een multipack van 3 tot 5 kokers handig." },
+  { q: "Hoe vaak moet ik nieuwe ballen kopen?", a: "Zodra de ballen merkbaar minder hoog stuiteren of dof aanvoelen. Voor recreatieve spelers is dat meestal na een paar speelsessies." },
+  { q: "Kan ik tennisballen gebruiken?", a: "Liever niet. Tennisballen hebben meer druk en stuiteren hoger, waardoor het spel anders aanvoelt dan bedoeld." },
+];
+---
+<Base title="Padelballen voor beginners: waar let je op? | Padelbalaanbiedingen" description="Net begonnen met padel? Zo kies je padelballen die lang meegaan zonder dat je te veel betaalt." jsonld={{
+  "@context": "https://schema.org", "@type": "FAQPage",
+  mainEntity: faq.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
+}}>
+  <article class="wrap article">
+    <div class="crumbs" style="padding-top:0"><a href={url("/")}>Padelballen</a> › <a href={url("/gids")}>Gidsen</a> › Beginners</div>
+    <h1>Padelballen voor beginners: waar let je op?</h1>
+    <p class="muted">Prijzen bijgewerkt op {formatDate(lastUpdated)}</p>
+    <p class="lead">Als beginner hoef je geen dure wedstrijdballen te kopen. Met een paar simpele keuzes speel je prima en betaal je veel minder per bal.</p>
+
+    <h2>1. Kies gasgevulde ballen</h2>
+    <p>Bijna alle clubs spelen met gasgevulde ballen. Die stuiteren zoals je dat op de baan verwacht. Drukloze ballen gaan langer mee, maar voelen zwaarder en worden vooral voor training gebruikt.</p>
+
+    <h2>2. Je hebt geen topbal nodig</h2>
+    <p>Het verschil tussen een club- of teambal en een topbal merk je pas als je technisch sterker wordt. Begin met een betaalbare bal en kijk of je het verschil mist.</p>
+
+    <h2>3. Koop per meerdere kokers</h2>
+    <p>Een losse koker kost nu vanaf <b>{koker ? euro(koker) : "–"} per bal</b>, een multipack vanaf <b>{multi ? euro(multi) : "–"} per bal</b>. Speel je regelmatig, dan bespaar je met een multipack meteen. Een hele doos is voor beginners vaak te veel: ook ongeopende ballen verliezen na een paar maanden wat druk.</p>
+
+    <h2>4. Laat je ballen niet in de auto liggen</h2>
+    <p>Hitte en kou zijn slecht voor de druk. Bewaar ballen binnen en open een nieuwe koker pas als je gaat spelen.</p>
+
+    <h2>Veelgestelde vragen</h2>
+    {faq.map((f) => <details class="faq"><summary>{f.q}</summary><p>{f.a}</p></details>)}
+
+    <p style="margin-top:20px">Klaar om te kopen? <a href={url("/?pack=multipack")}>Bekijk de goedkoopste multipacks</a>.</p>
+    <ArticleFooter current="padelballen-voor-beginners" />
+  </article>
+</Base>

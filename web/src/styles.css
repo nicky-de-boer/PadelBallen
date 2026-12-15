@@ -205,3 +205,7 @@ details.faq summary { font-weight: 750; cursor: pointer; }
 details.faq p { margin: 8px 0 0; }
 @media (max-width: 640px) { .pricebox { grid-template-columns: 1fr; } }
 .specs:has(.brandtile) { grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); }
+.logo .tld { color: var(--muted); font-weight: 700; font-size: 15px; margin-left: 1px; }
+.logo span + .tld { align-self: flex-end; margin-bottom: 3px; }
+.logo { gap: 0; }
+.logo svg { margin-right: 10px; }

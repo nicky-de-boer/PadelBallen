@@ -1,0 +1,13 @@
+---
+import { articles, url } from "../lib/data";
+interface Props { current: string }
+const others = articles.filter((a) => a.slug !== Astro.props.current);
+---
+<section class="section">
+  <h2>Lees ook</h2>
+  <div class="specs">
+    {others.map((a) => <a class="spec" style="text-decoration:none;color:inherit" href={url(`/gids/${a.slug}`)}><b>{a.title}</b><small style="margin-top:4px">{a.intro}</small></a>)}
+    <a class="spec" style="text-decoration:none;color:inherit" href={url("/koopgids")}><b>Koopgids padelballen</b><small style="margin-top:4px">Alles over gasgevuld of drukloos, speed of control en koker of doos.</small></a>
+  </div>
+  <p style="margin-top:18px"><a class="btn btn-deal" href={url("/")}>Vergelijk alle padelballen →</a></p>
+</section>

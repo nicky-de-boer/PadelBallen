@@ -24,17 +24,21 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={new URL(url("og.png"), Astro.site)} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
     {jsonld && <script type="application/ld+json" set:html={JSON.stringify(jsonld)} />}
     {umamiWebsiteId && <script is:inline defer src={umamiScript} data-website-id={umamiWebsiteId} data-domains="padelbalaanbiedingen.nl"></script>}
   </head>
   <body>
     <header class="site-header">
       <div class="wrap">
-        <a class="logo" href={url("/")}><Ball size={30} />Padelballen<span>Vergelijker</span></a>
+        <a class="logo" href={url("/")}><Ball size={30} />Padelbal<span>aanbiedingen</span><small class="tld">.nl</small></a>
         <nav class="nav">
           <a href={url("/")}>Alle ballen</a>
           <a href={url("/merken")}>Merken</a>
-          <a href={url("/koopgids")}>Koopgids</a>
+          <a href={url("/gids")}>Gidsen</a>
           <a href={url("/over")}>Hoe werkt het?</a>
         </nav>
       </div>
@@ -43,7 +47,7 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
     <footer class="site-footer">
       <div class="wrap">
         <div>
-          <h4>PadelballenVergelijker</h4>
+          <h4>Padelbalaanbiedingen.nl</h4>
           <p>Wij vergelijken de prijzen van padelballen bij Nederlandse webwinkels. Prijzen laatst gecontroleerd op {formatDate(lastUpdated)}. De prijs bij de winkel is altijd leidend.</p>
         </div>
         <div>
@@ -52,6 +56,8 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
           <a href={url("/?pack=doos")}>Voordeeldozen</a>
           <a href={url("/merken")}>Alle merken</a>
           <a href={url("/koopgids")}>Koopgids padelballen</a>
+          <a href={url("/gids/beste-padelballen")}>Beste padelballen</a>
+          <a href={url("/gids/padelballen-voor-beginners")}>Voor beginners</a>
         </div>
         <div>
           <h4>Over</h4>

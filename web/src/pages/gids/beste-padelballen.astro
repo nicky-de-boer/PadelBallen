@@ -1,0 +1,42 @@
+---
+import Base from "../../layouts/Base.astro";
+import BallLink from "../../components/BallLink.astro";
+import ArticleFooter from "../../components/ArticleFooter.astro";
+import { products, bestOffer, euro, url, formatDate, lastUpdated, shopById } from "../../lib/data";
+
+const ranked = products.map((p) => ({ p, b: bestOffer(p.id) })).sort((a, b) => a.b.perBall - b.b.perBall);
+const cheapest = ranked[0];
+const wedstrijd = ["head-pro-s", "bullpadel-premium-pro", "wilson-premier-padel", "adidas-speed-rx", "babolat-ace", "bullpadel-next-pro"]
+  .map((s) => ranked.find((r) => r.p.slug === s)).filter(Boolean) as typeof ranked;
+const bestValue = [...wedstrijd].sort((a, b) => a.b.perBall - b.b.perBall)[0];
+---
+<Base title="Beste padelballen van 2027: onze keuze per budget | Padelbalaanbiedingen" description={`De populairste padelballen met actuele prijzen. Nu al vanaf ${euro(cheapest.b.perBall)} per bal.`}>
+  <article class="wrap article">
+    <div class="crumbs" style="padding-top:0"><a href={url("/")}>Padelballen</a> › <a href={url("/gids")}>Gidsen</a> › Beste padelballen</div>
+    <h1>Beste padelballen van 2027: onze keuze per budget</h1>
+    <p class="muted">Prijzen bijgewerkt op {formatDate(lastUpdated)}</p>
+    <p class="lead">Er is niet één beste padelbal. Een fanatieke wedstrijdspeler zoekt iets anders dan iemand die twee keer per maand met vrienden speelt. Daarom zetten we de keuzes per budget op een rij, met de actuele laagste prijs per bal.</p>
+
+    <h2>Beste prijs-kwaliteit: {bestValue.p.name}</h2>
+    <p>Van de bekende wedstrijdballen is de <BallLink slug={bestValue.p.slug} /> op dit moment het voordeligst per bal. De goedkoopste optie is een {bestValue.b.packLabel.toLowerCase()} bij {shopById.get(bestValue.b.shop)!.name}. Speel je vaak, dan is dit de bal waar je het meest wedstrijdgevoel per euro krijgt.</p>
+
+    <h2>Populaire wedstrijdballen</h2>
+    <p>Deze ballen zie je veel in clubs en competities. Ze voelen levendig en zijn gemaakt voor serieus spel:</p>
+    <ul>
+      {wedstrijd.map((r) => <li><BallLink slug={r.p.slug} /></li>)}
+    </ul>
+    <p>De verschillen zitten vooral in het gevoel. Speed-varianten zoals de Head Pro S+ en Adidas Speed RX voelen sneller aan. Zoek je meer controle, dan zijn ballen als de Bullpadel Next Pro een goede keuze. Probeer eerst een losse koker voordat je een doos koopt.</p>
+
+    <h2>Voordeligst voor training en recreatief spel: {cheapest.p.name}</h2>
+    <p>Wil je vooral veel spelen voor weinig geld, dan is de <BallLink slug={cheapest.p.slug} /> nu de goedkoopste bal in onze vergelijking. Voor training, ballenmanden en een potje met vrienden is dat meer dan genoeg.</p>
+
+    <h2>Hoe kies je?</h2>
+    <ul>
+      <li><b>Wedstrijden en competitie:</b> kies een van de populaire wedstrijdballen hierboven, liefst dezelfde als je club gebruikt.</li>
+      <li><b>Wekelijks spelen:</b> een multipack van een middenklasse bal geeft de beste balans.</li>
+      <li><b>Training of beginner:</b> ga voor de laagste prijs per bal. Je merkt het verschil met een topbal nauwelijks.</li>
+    </ul>
+    <p>Meer weten over gasgevuld of drukloos en koker of doos? Lees de <a href={url("/koopgids")}>koopgids</a>.</p>
+    <ArticleFooter current="beste-padelballen" />
+  </article>
+</Base>
