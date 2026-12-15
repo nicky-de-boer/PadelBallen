@@ -178,5 +178,65 @@
     "type": "gas",
     "ballsPerTube": 3,
     "color": "#f0ff5c"
+  },
+  {
+    "id": "dunlop-eco",
+    "slug": "dunlop-eco",
+    "brand": "Dunlop",
+    "model": "Eco",
+    "name": "Dunlop Eco",
+    "type": "gas",
+    "ballsPerTube": 3,
+    "color": "#fff04a"
+  },
+  {
+    "id": "wilson-x3",
+    "slug": "wilson-x3",
+    "brand": "Wilson",
+    "model": "X3",
+    "name": "Wilson X3",
+    "type": "gas",
+    "ballsPerTube": 3,
+    "color": "#dcf53c"
+  },
+  {
+    "id": "siux-neo",
+    "slug": "siux-neo",
+    "brand": "Siux",
+    "model": "Neo",
+    "name": "Siux Neo",
+    "type": "gas",
+    "ballsPerTube": 3,
+    "color": "#f0ff5c"
+  },
+  {
+    "id": "tecnifibre-x-one",
+    "slug": "tecnifibre-x-one",
+    "brand": "Tecnifibre",
+    "model": "X-One",
+    "name": "Tecnifibre X-One",
+    "type": "gas",
+    "ballsPerTube": 3,
+    "color": "#e8f84a"
+  },
+  {
+    "id": "pallap-competition-01",
+    "slug": "pallap-competition-01",
+    "brand": "Pallap",
+    "model": "Competition 01",
+    "name": "Pallap Competition 01",
+    "type": "gas",
+    "ballsPerTube": 3,
+    "color": "#e4ff3a"
+  },
+  {
+    "id": "joma-tournament",
+    "slug": "joma-tournament",
+    "brand": "Joma",
+    "model": "Tournament",
+    "name": "Joma Tournament",
+    "type": "gas",
+    "ballsPerTube": 3,
+    "color": "#fae84a"
   }
 ]

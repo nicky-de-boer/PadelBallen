@@ -24,7 +24,7 @@ const data = all.map((o) => ({ s: o.shop, n: shopById.get(o.shop)!.name, k: o.pa
     </div>
     <div class="btns">
       <a class="btn btn-ghost" href={url(`/bal/${p.slug}`)}>{all.length === 1 ? "Details" : `Vergelijk ${all.length} prijzen`}</a>
-      <a class="btn btn-deal" data-link href={best.url} target="_blank" rel="sponsored nofollow noopener">Naar winkel ↗</a>
+      <a class="btn btn-deal" data-link href={best.url} target="_blank" rel="sponsored nofollow noopener" data-umami-event="naar-winkel" data-umami-event-product={p.name} data-umami-event-winkel={shop.name} data-umami-event-plek="overzicht">Naar winkel ↗</a>
     </div>
   </div>
 </article>

@@ -4,5 +4,14 @@
     "name": "Padeldiscount",
     "network": "daisycon",
     "url": ""
+  },
+  {
+    "shop": "bol",
+    "name": "bol",
+    "network": "bol",
+    "color": "#0000a4",
+    "siteId": "1571303",
+    "searchTerms": ["padelballen", "padel ballen"],
+    "maxPages": 3
   }
 ]

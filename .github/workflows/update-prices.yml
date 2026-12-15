@@ -26,6 +26,9 @@ jobs:
         with:
           node-version: 22
       - run: npm run data
+        env:
+          BOL_CLIENT_ID: ${{ secrets.BOL_CLIENT_ID }}
+          BOL_CLIENT_SECRET: ${{ secrets.BOL_CLIENT_SECRET }}
       - name: Wijzigingen committen
         run: |
           if git diff --quiet -- src/data; then
