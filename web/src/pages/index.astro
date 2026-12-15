@@ -130,7 +130,9 @@ const packBalls = (k: string) => [...new Set(offers.filter((o) => o.packKind ===
       const from = c.querySelector<HTMLElement>("[data-from]")!;
       from.hidden = !best.f;
       from.textContent = best.f ? fmt.format(best.f) : "";
-      c.querySelector<HTMLAnchorElement>("[data-link]")!.href = best.u;
+      const link = c.querySelector<HTMLAnchorElement>("[data-link]")!;
+      link.href = best.u;
+      link.dataset.umamiEventWinkel = best.n;
       visible.push({ c, o: best });
     }
 

@@ -2,6 +2,7 @@
 import "../styles.css";
 import Ball from "../components/Ball.astro";
 import { url, lastUpdated, formatDate } from "../lib/data";
+import { umamiWebsiteId, umamiScript } from "../site.config";
 interface Props { title: string; description?: string; jsonld?: object }
 const { title, description = "Vergelijk padelballen bij Nederlandse webwinkels en vind de laagste prijs per bal.", jsonld } = Astro.props;
 const canonical = new URL(Astro.url.pathname, Astro.site);
@@ -24,6 +25,7 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical} />
     {jsonld && <script type="application/ld+json" set:html={JSON.stringify(jsonld)} />}
+    {umamiWebsiteId && <script is:inline defer src={umamiScript} data-website-id={umamiWebsiteId} data-domains="padelbalaanbiedingen.nl"></script>}
   </head>
   <body>
     <header class="site-header">

@@ -40,9 +40,15 @@ export const products = [
     ["padelshop", 3, 5.95, PS + "padelballen-1-blik/products/bullpadel-premium-pro-padel-balls-1-can", { from: 6.95 }],
     ["padelshop", 9, 15.95, PS + "padelballen-3x3/products/dunlop-premium-pro-3x3-pc", { from: 17.85 }],
     ["padelshop", 72, 119.95, PS + "padelballen-doos/products/bullpadel-premium-pro-24x3-st", { from: 142.95 }],
+    ["padelreference", 3, 4.9, PR + "padelballen/p/bullpadel-premium-pro"],
+    ["padelreference", 9, 14.5, PR + "padelbollar/p/3-kokers-bullpadel-premium-pro-ballen"],
   ] },
   { brand: "Bullpadel", model: "Next Pro", offers: [
     ["padelshop", 9, 18.95, PS + "padelballen-3x3/products/bullpadel-next-pro-3x3-pc", { from: 20.85 }],
+    ["padelreference", 3, 5.2, PR + "padelballen/p/bullpadel-next-pro-padelballen"],
+    ["padelreference", 9, 15.6, PR + "padelballen/p/3-kokers-bullpadel-next-pro-padelballen"],
+    ["padelreference", 15, 28.4, PR + "padelballen/p/5-kokers-bullpadel-next-pro-padelballen"],
+    ["padelreference", 30, 56.9, PR + "padel-balls/p/10-kokers-bullpadel-next-pro-padelballen"],
   ] },
   { brand: "Bullpadel", model: "Next", offers: [
     ["padelshop", 3, 5.5, PS + "padelballen-1-blik/products/bullpadel-next-padel-balls-1-can-1", { from: 5.95 }],
@@ -54,6 +60,10 @@ export const products = [
   { brand: "Wilson", model: "Premier Padel", offers: [
     ["decathlon", 3, 6.49, D + "gasgevulde-padelballen-premier-padel-koker-met-3-ballen/365147/m8940946"],
     ["padelshop", 3, 7.95, PS + "wilson-padelballen", { from: 8.95 }],
+    ["padelreference", 3, 6.4, PR + "padelballen/p/wilson-premier-padel-padel-ballen"],
+    ["padelreference", 9, 19.0, PR + "palle-da-padel/p/3-kokers-wilson-premier-padel"],
+    ["padelreference", 15, 34.5, PR + "padel-balls/p/5-kokers-wilson-premier-padel"],
+    ["padelreference", 30, 68.9, PR + "padelballen/p/10-kokers-wilson-premier-padel"],
   ] },
   { brand: "Adidas", model: "Speed RX", offers: [
     ["decathlon", 3, 5.49, D + "gasgevulde-padelballen-speed-rx-koker-met-3-ballen/X8836439/m8836439"],
@@ -66,6 +76,8 @@ export const products = [
     ["padelshop", 3, 6.95, PS + "padelballen-1-blik/products/babolat-ace-padel-balls-1-can", { from: 8.95 }],
     ["padelshop", 9, 15.95, PS + "padelballen-3x3/products/babolat-ace-padel-3x3-pc", { from: 17.85 }],
     ["padelshop", 72, 129.95, PS + "padelballen-doos/products/babolat-ace-padel-24x3-st", { from: 180 }],
+    ["padelreference", 9, 17.7, PR + "padelballen/p/3-kokers-babolat-ace-padelballen"],
+    ["padelreference", 15, 29.9, PR + "padelballen/p/5-kokers-babolat-ace-padelballen"],
   ] },
   { brand: "Babolat", model: "Court", offers: [
     ["padelshop", 3, 4.95, PS + "padelballen-1-blik/products/babolat-court-padel-balls", { from: 6.5 }],
@@ -93,6 +105,8 @@ export const products = [
     ["padelshop", 3, 8.95, PS + "padelballen-1-blik/products/dunlop-fort-padel-balls-1-can", { from: 9.95 }],
     ["padelshop", 9, 19.95, PS + "padelballen-3x3/products/dunlop-fort-padel-balls-3x3-pc", { from: 22.35 }],
     ["padelshop", 72, 134.95, PS + "padelballen-doos/products/dunlop-fort-padel-24x3-st", { from: 215.95 }],
+    ["padelreference", 3, 5.9, PR + "padelballen/p/dunlop-fort-padel"],
+    ["padelreference", 9, 17.9, PR + "padelbollar/p/3-kokers-dunlop-fort-padelballen"],
   ] },
   { brand: "Black Crown", model: "Pro", color: "#f0ff5c", offers: [
     ["padelshop", 9, 15.95, PS + "padelballen-3x3/products/black-crown-pro-padel-ball-3x3-pc", { from: 17.85 }],
@@ -102,5 +116,36 @@ export const products = [
     ["padelshop", 3, 5.45, PS + "padelballen-1-blik/products/black-crown-one-padel-balls-1-can"],
     ["padelshop", 9, 15.95, PS + "padelballen-3x3/products/black-crown-one-3x3-pc", { from: 17.85 }],
     ["padelshop", 72, 119.95, PS + "padelballen-doos/products/black-crown-one-padel-ball-24x3-st", { from: 130 }],
+    ["padelreference", 3, 5.95, PR + "padelballen/p/buis-met-3-black-crown-one-ballen"],
+  ] },
+  { brand: "Dunlop", model: "Eco", color: "#fff04a", offers: [
+    ["padelshop", 3, 9.95, PS + "padelballen-1-blik/products/dunlop-eco-padel-balls-1-can", { from: 11.95 }],
+    ["padelshop", 9, 21.95, PS + "padelballen-3x3/products/dunlop-eco-padel-3x3-pc", { from: 23.85 }],
+    ["padelshop", 72, 129.95, PS + "padelballen-doos/products/dunlop-eco-padel-24x3-st", { from: 215.95, soldOut: true }],
+    ["padelreference", 9, 23.9, PR + "padelballe/p/3-kokers-dunlop-eco-padelballen"],
+  ] },
+  { brand: "Wilson", model: "X3", offers: [
+    ["padelreference", 3, 6.3, PR + "padelballen/p/wilson-padelballen-x3"],
+    ["padelreference", 9, 16.8, PR + "padelballen/p/3-kokers-wilson-x3-padelballen"],
+    ["padelreference", 15, 28.4, PR + "padelballen/p/5-kokers-wilson-x3-padelballen"],
+    ["padelreference", 30, 59.9, PR + "padelballen/p/10-kokers-wilson-x3-padelballen"],
+  ] },
+  { brand: "Siux", model: "Neo", color: "#f0ff5c", offers: [
+    ["padelreference", 3, 5.6, PR + "padelballen/p/siux-neo-padelballen"],
+    ["padelreference", 9, 15.4, PR + "padelballen/p/3-kokers-siux-neo-padelballen"],
+    ["padelreference", 15, 26.5, PR + "padelballen/p/5-kokers-siux-neo-padelballen"],
+  ] },
+  { brand: "Tecnifibre", model: "X-One", color: "#e8f84a", offers: [
+    ["padelreference", 3, 6.9, PR + "padelballen/p/tecnifibre-x-one"],
+    ["padelreference", 15, 31.9, PR + "pelotas-de-padel/p/tecnifibre-x-one-x5"],
+    ["padelreference", 30, 61.9, PR + "padelballen/p/tecnifibre-x-one-x10"],
+  ] },
+  { brand: "Pallap", model: "Competition 01", color: "#e4ff3a", offers: [
+    ["padelreference", 3, 6.9, PR + "padelballen/p/pallap-competition-01"],
+    ["padelreference", 9, 20.9, PR + "padelballen/p/3-bussen-pallap-competition-01-padelballen"],
+    ["padelreference", 15, 33.9, PR + "padelballen/p/5-bussen-pallap-competition-01-padelballen"],
+  ] },
+  { brand: "Joma", model: "Tournament", color: "#fae84a", offers: [
+    ["padelreference", 3, 6.5, PR + "padelballen/p/joma-tournament-padelballen"],
   ] },
 ];

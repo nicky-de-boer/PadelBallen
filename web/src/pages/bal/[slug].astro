@@ -51,7 +51,7 @@ const related = products
         <div class="per tabular">{euro(best.perBall)} <small style="font-size:15px;font-weight:600;color:var(--muted)">per bal</small></div>
         <div class="detail tabular">{best.packLabel} voor <b>{euro(best.price)}</b> bij <b>{bestShop.name}</b></div>
         {worst > best.perBall && <div class="detail" style="margin-top:6px;color:var(--deal);font-weight:700">Tot {Math.round((1 - best.perBall / worst) * 100)}% goedkoper dan de duurste winkel</div>}
-        <a class="btn btn-deal" href={best.url} target="_blank" rel="sponsored nofollow noopener">Bekijk bij {bestShop.name} ↗</a>
+        <a class="btn btn-deal" href={best.url} target="_blank" rel="sponsored nofollow noopener" data-umami-event="naar-winkel" data-umami-event-product={p.name} data-umami-event-winkel={bestShop.name} data-umami-event-plek="product-top">Bekijk bij {bestShop.name} ↗</a>
       </div>
     </section>
 
@@ -73,7 +73,7 @@ const related = products
                 <td class="r tabular">{o.fromPrice && <s class="oos">{euro(o.fromPrice)}</s>} <b>{euro(o.price)}</b></td>
                 <td class="r tabular"><b>{euro(o.perBall)}</b>{o === best && <div style="color:var(--deal);font-size:12px;font-weight:800">LAAGSTE</div>}</td>
                 <td class="r btncell">{o.inStock
-                  ? <a class="btn btn-deal" href={o.url} target="_blank" rel="sponsored nofollow noopener">Naar winkel ↗</a>
+                  ? <a class="btn btn-deal" href={o.url} target="_blank" rel="sponsored nofollow noopener" data-umami-event="naar-winkel" data-umami-event-product={p.name} data-umami-event-winkel={s.name} data-umami-event-plek="product-tabel">Naar winkel ↗</a>
                   : <span class="oos">Niet op voorraad</span>}</td>
               </tr>
             );

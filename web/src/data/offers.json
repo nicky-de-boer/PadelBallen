@@ -220,6 +220,28 @@
     "packLabel": "Doos (72 ballen)"
   },
   {
+    "productId": "bullpadel-premium-pro",
+    "shop": "padelreference",
+    "packBalls": 3,
+    "price": 4.9,
+    "fromPrice": null,
+    "inStock": true,
+    "url": "https://www.padelreference.com/nl/padelballen/p/bullpadel-premium-pro",
+    "updated": "2026-12-14",
+    "packLabel": "1 koker (3 ballen)"
+  },
+  {
+    "productId": "bullpadel-premium-pro",
+    "shop": "padelreference",
+    "packBalls": 9,
+    "price": 14.5,
+    "fromPrice": null,
+    "inStock": true,
+    "url": "https://www.padelreference.com/nl/padelbollar/p/3-kokers-bullpadel-premium-pro-ballen",
+    "updated": "2026-12-14",
+    "packLabel": "3 kokers (9 ballen)"
+  },
+  {
     "productId": "bullpadel-next-pro",
     "shop": "padelshop",
     "packBalls": 9,
@@ -229,6 +251,50 @@
     "url": "https://padelshop.com/nl/collections/padelballen-3x3/products/bullpadel-next-pro-3x3-pc",
     "updated": "2026-12-14",
     "packLabel": "3 kokers (9 ballen)"
+  },
+  {
+    "productId": "bullpadel-next-pro",
+    "shop": "padelreference",
+    "packBalls": 3,
+    "price": 5.2,
+    "fromPrice": null,
+    "inStock": true,
+    "url": "https://www.padelreference.com/nl/padelballen/p/bullpadel-next-pro-padelballen",
+    "updated": "2026-12-14",
+    "packLabel": "1 koker (3 ballen)"
+  },
+  {
+    "productId": "bullpadel-next-pro",
+    "shop": "padelreference",
+    "packBalls": 9,
+    "price": 15.6,
+    "fromPrice": null,
+    "inStock": true,
+    "url": "https://www.padelreference.com/nl/padelballen/p/3-kokers-bullpadel-next-pro-padelballen",
+    "updated": "2026-12-14",
+    "packLabel": "3 kokers (9 ballen)"
+  },
+  {
+    "productId": "bullpadel-next-pro",
+    "shop": "padelreference",
+    "packBalls": 15,
+    "price": 28.4,
+    "fromPrice": null,
+    "inStock": true,
+    "url": "https://www.padelreference.com/nl/padelballen/p/5-kokers-bullpadel-next-pro-padelballen",
+    "updated": "2026-12-14",
+    "packLabel": "5 kokers (15 ballen)"
+  },
+  {
+    "productId": "bullpadel-next-pro",
+    "shop": "padelreference",
+    "packBalls": 30,
+    "price": 56.9,
+    "fromPrice": null,
+    "inStock": true,
+    "url": "https://www.padelreference.com/nl/padel-balls/p/10-kokers-bullpadel-next-pro-padelballen",
+    "updated": "2026-12-14",
+    "packLabel": "10 kokers (30 ballen)"
   },
   {
     "productId": "bullpadel-next",
@@ -284,6 +350,50 @@
     "url": "https://padelshop.com/nl/collections/wilson-padelballen",
     "updated": "2026-12-14",
     "packLabel": "1 koker (3 ballen)"
+  },
+  {
+    "productId": "wilson-premier-padel",
+    "shop": "padelreference",
+    "packBalls": 3,
+    "price": 6.4,
+    "fromPrice": null,
+    "inStock": true,
+    "url": "https://www.padelreference.com/nl/padelballen/p/wilson-premier-padel-padel-ballen",
+    "updated": "2026-12-14",
+    "packLabel": "1 koker (3 ballen)"
+  },
+  {
+    "productId": "wilson-premier-padel",
+    "shop": "padelreference",
+    "packBalls": 9,
+    "price": 19,
+    "fromPrice": null,
+    "inStock": true,
+    "url": "https://www.padelreference.com/nl/palle-da-padel/p/3-kokers-wilson-premier-padel",
+    "updated": "2026-12-14",
+    "packLabel": "3 kokers (9 ballen)"
+  },
+  {
+    "productId": "wilson-premier-padel",
+    "shop": "padelreference",
+    "packBalls": 15,
+    "price": 34.5,
+    "fromPrice": null,
+    "inStock": true,
+    "url": "https://www.padelreference.com/nl/padel-balls/p/5-kokers-wilson-premier-padel",
+    "updated": "2026-12-14",
+    "packLabel": "5 kokers (15 ballen)"
+  },
+  {
+    "productId": "wilson-premier-padel",
+    "shop": "padelreference",
+    "packBalls": 30,
+    "price": 68.9,
+    "fromPrice": null,
+    "inStock": true,
+    "url": "https://www.padelreference.com/nl/padelballen/p/10-kokers-wilson-premier-padel",
+    "updated": "2026-12-14",
+    "packLabel": "10 kokers (30 ballen)"
   },
   {
     "productId": "adidas-speed-rx",
@@ -372,6 +482,28 @@
     "url": "https://padelshop.com/nl/collections/padelballen-doos/products/babolat-ace-padel-24x3-st",
     "updated": "2026-12-14",
     "packLabel": "Doos (72 ballen)"
+  },
+  {
+    "productId": "babolat-ace",
+    "shop": "padelreference",
+    "packBalls": 9,
+    "price": 17.7,
+    "fromPrice": null,
+    "inStock": true,
+    "url": "https://www.padelreference.com/nl/padelballen/p/3-kokers-babolat-ace-padelballen",
+    "updated": "2026-12-14",
+    "packLabel": "3 kokers (9 ballen)"
+  },
+  {
+    "productId": "babolat-ace",
+    "shop": "padelreference",
+    "packBalls": 15,
+    "price": 29.9,
+    "fromPrice": null,
+    "inStock": true,
+    "url": "https://www.padelreference.com/nl/padelballen/p/5-kokers-babolat-ace-padelballen",
+    "updated": "2026-12-14",
+    "packLabel": "5 kokers (15 ballen)"
   },
   {
     "productId": "babolat-court",
@@ -539,6 +671,28 @@
     "packLabel": "Doos (72 ballen)"
   },
   {
+    "productId": "dunlop-fort",
+    "shop": "padelreference",
+    "packBalls": 3,
+    "price": 5.9,
+    "fromPrice": null,
+    "inStock": true,
+    "url": "https://www.padelreference.com/nl/padelballen/p/dunlop-fort-padel",
+    "updated": "2026-12-14",
+    "packLabel": "1 koker (3 ballen)"
+  },
+  {
+    "productId": "dunlop-fort",
+    "shop": "padelreference",
+    "packBalls": 9,
+    "price": 17.9,
+    "fromPrice": null,
+    "inStock": true,
+    "url": "https://www.padelreference.com/nl/padelbollar/p/3-kokers-dunlop-fort-padelballen",
+    "updated": "2026-12-14",
+    "packLabel": "3 kokers (9 ballen)"
+  },
+  {
     "productId": "black-crown-pro",
     "shop": "padelshop",
     "packBalls": 9,
@@ -592,5 +746,214 @@
     "url": "https://padelshop.com/nl/collections/padelballen-doos/products/black-crown-one-padel-ball-24x3-st",
     "updated": "2026-12-14",
     "packLabel": "Doos (72 ballen)"
+  },
+  {
+    "productId": "black-crown-one",
+    "shop": "padelreference",
+    "packBalls": 3,
+    "price": 5.95,
+    "fromPrice": null,
+    "inStock": true,
+    "url": "https://www.padelreference.com/nl/padelballen/p/buis-met-3-black-crown-one-ballen",
+    "updated": "2026-12-14",
+    "packLabel": "1 koker (3 ballen)"
+  },
+  {
+    "productId": "dunlop-eco",
+    "shop": "padelshop",
+    "packBalls": 3,
+    "price": 9.95,
+    "fromPrice": 11.95,
+    "inStock": true,
+    "url": "https://padelshop.com/nl/collections/padelballen-1-blik/products/dunlop-eco-padel-balls-1-can",
+    "updated": "2026-12-14",
+    "packLabel": "1 koker (3 ballen)"
+  },
+  {
+    "productId": "dunlop-eco",
+    "shop": "padelshop",
+    "packBalls": 9,
+    "price": 21.95,
+    "fromPrice": 23.85,
+    "inStock": true,
+    "url": "https://padelshop.com/nl/collections/padelballen-3x3/products/dunlop-eco-padel-3x3-pc",
+    "updated": "2026-12-14",
+    "packLabel": "3 kokers (9 ballen)"
+  },
+  {
+    "productId": "dunlop-eco",
+    "shop": "padelshop",
+    "packBalls": 72,
+    "price": 129.95,
+    "fromPrice": 215.95,
+    "inStock": false,
+    "url": "https://padelshop.com/nl/collections/padelballen-doos/products/dunlop-eco-padel-24x3-st",
+    "updated": "2026-12-14",
+    "packLabel": "Doos (72 ballen)"
+  },
+  {
+    "productId": "dunlop-eco",
+    "shop": "padelreference",
+    "packBalls": 9,
+    "price": 23.9,
+    "fromPrice": null,
+    "inStock": true,
+    "url": "https://www.padelreference.com/nl/padelballe/p/3-kokers-dunlop-eco-padelballen",
+    "updated": "2026-12-14",
+    "packLabel": "3 kokers (9 ballen)"
+  },
+  {
+    "productId": "wilson-x3",
+    "shop": "padelreference",
+    "packBalls": 3,
+    "price": 6.3,
+    "fromPrice": null,
+    "inStock": true,
+    "url": "https://www.padelreference.com/nl/padelballen/p/wilson-padelballen-x3",
+    "updated": "2026-12-14",
+    "packLabel": "1 koker (3 ballen)"
+  },
+  {
+    "productId": "wilson-x3",
+    "shop": "padelreference",
+    "packBalls": 9,
+    "price": 16.8,
+    "fromPrice": null,
+    "inStock": true,
+    "url": "https://www.padelreference.com/nl/padelballen/p/3-kokers-wilson-x3-padelballen",
+    "updated": "2026-12-14",
+    "packLabel": "3 kokers (9 ballen)"
+  },
+  {
+    "productId": "wilson-x3",
+    "shop": "padelreference",
+    "packBalls": 15,
+    "price": 28.4,
+    "fromPrice": null,
+    "inStock": true,
+    "url": "https://www.padelreference.com/nl/padelballen/p/5-kokers-wilson-x3-padelballen",
+    "updated": "2026-12-14",
+    "packLabel": "5 kokers (15 ballen)"
+  },
+  {
+    "productId": "wilson-x3",
+    "shop": "padelreference",
+    "packBalls": 30,
+    "price": 59.9,
+    "fromPrice": null,
+    "inStock": true,
+    "url": "https://www.padelreference.com/nl/padelballen/p/10-kokers-wilson-x3-padelballen",
+    "updated": "2026-12-14",
+    "packLabel": "10 kokers (30 ballen)"
+  },
+  {
+    "productId": "siux-neo",
+    "shop": "padelreference",
+    "packBalls": 3,
+    "price": 5.6,
+    "fromPrice": null,
+    "inStock": true,
+    "url": "https://www.padelreference.com/nl/padelballen/p/siux-neo-padelballen",
+    "updated": "2026-12-14",
+    "packLabel": "1 koker (3 ballen)"
+  },
+  {
+    "productId": "siux-neo",
+    "shop": "padelreference",
+    "packBalls": 9,
+    "price": 15.4,
+    "fromPrice": null,
+    "inStock": true,
+    "url": "https://www.padelreference.com/nl/padelballen/p/3-kokers-siux-neo-padelballen",
+    "updated": "2026-12-14",
+    "packLabel": "3 kokers (9 ballen)"
+  },
+  {
+    "productId": "siux-neo",
+    "shop": "padelreference",
+    "packBalls": 15,
+    "price": 26.5,
+    "fromPrice": null,
+    "inStock": true,
+    "url": "https://www.padelreference.com/nl/padelballen/p/5-kokers-siux-neo-padelballen",
+    "updated": "2026-12-14",
+    "packLabel": "5 kokers (15 ballen)"
+  },
+  {
+    "productId": "tecnifibre-x-one",
+    "shop": "padelreference",
+    "packBalls": 3,
+    "price": 6.9,
+    "fromPrice": null,
+    "inStock": true,
+    "url": "https://www.padelreference.com/nl/padelballen/p/tecnifibre-x-one",
+    "updated": "2026-12-14",
+    "packLabel": "1 koker (3 ballen)"
+  },
+  {
+    "productId": "tecnifibre-x-one",
+    "shop": "padelreference",
+    "packBalls": 15,
+    "price": 31.9,
+    "fromPrice": null,
+    "inStock": true,
+    "url": "https://www.padelreference.com/nl/pelotas-de-padel/p/tecnifibre-x-one-x5",
+    "updated": "2026-12-14",
+    "packLabel": "5 kokers (15 ballen)"
+  },
+  {
+    "productId": "tecnifibre-x-one",
+    "shop": "padelreference",
+    "packBalls": 30,
+    "price": 61.9,
+    "fromPrice": null,
+    "inStock": true,
+    "url": "https://www.padelreference.com/nl/padelballen/p/tecnifibre-x-one-x10",
+    "updated": "2026-12-14",
+    "packLabel": "10 kokers (30 ballen)"
+  },
+  {
+    "productId": "pallap-competition-01",
+    "shop": "padelreference",
+    "packBalls": 3,
+    "price": 6.9,
+    "fromPrice": null,
+    "inStock": true,
+    "url": "https://www.padelreference.com/nl/padelballen/p/pallap-competition-01",
+    "updated": "2026-12-14",
+    "packLabel": "1 koker (3 ballen)"
+  },
+  {
+    "productId": "pallap-competition-01",
+    "shop": "padelreference",
+    "packBalls": 9,
+    "price": 20.9,
+    "fromPrice": null,
+    "inStock": true,
+    "url": "https://www.padelreference.com/nl/padelballen/p/3-bussen-pallap-competition-01-padelballen",
+    "updated": "2026-12-14",
+    "packLabel": "3 kokers (9 ballen)"
+  },
+  {
+    "productId": "pallap-competition-01",
+    "shop": "padelreference",
+    "packBalls": 15,
+    "price": 33.9,
+    "fromPrice": null,
+    "inStock": true,
+    "url": "https://www.padelreference.com/nl/padelballen/p/5-bussen-pallap-competition-01-padelballen",
+    "updated": "2026-12-14",
+    "packLabel": "5 kokers (15 ballen)"
+  },
+  {
+    "productId": "joma-tournament",
+    "shop": "padelreference",
+    "packBalls": 3,
+    "price": 6.5,
+    "fromPrice": null,
+    "inStock": true,
+    "url": "https://www.padelreference.com/nl/padelballen/p/joma-tournament-padelballen",
+    "updated": "2026-12-14",
+    "packLabel": "1 koker (3 ballen)"
   }
 ]
