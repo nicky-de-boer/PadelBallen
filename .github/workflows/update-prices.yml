@@ -1,0 +1,39 @@
+name: Prijzen bijwerken
+
+# Haalt elke ochtend de affiliate-feeds op, bouwt de prijsdata opnieuw en
+# commit de wijzigingen naar main. Render zet de site daarna automatisch live.
+on:
+  schedule:
+    - cron: "15 4 * * *" # 05:15 Nederlandse wintertijd
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-prices
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: web
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm run data
+      - name: Wijzigingen committen
+        run: |
+          if git diff --quiet -- src/data; then
+            echo "Geen prijswijzigingen."
+            exit 0
+          fi
+          git config user.name "prijzen-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add src/data
+          git commit -m "Prijzen bijgewerkt $(date -u +%Y-%m-%d)"
+          git push
