@@ -53,3 +53,15 @@ export const brandStats = (brand: string) => {
   const min = Math.min(...(inStock.length ? inStock : os).map((o) => o.perBall));
   return { products: ps, offers: os, minPerBall: min, shopCount: new Set(os.map((o) => o.shop)).size };
 };
+
+export const productBySlug = (slug: string) => products.find((p) => p.slug === slug);
+export const cheapestPerKind = (kind: PackKind) => {
+  const os = offers.filter((o) => o.packKind === kind && o.inStock);
+  return os.length ? Math.min(...os.map((o) => o.perBall)) : null;
+};
+
+export const articles = [
+  { slug: "beste-padelballen", title: "Beste padelballen van 2027: onze keuze per budget", intro: "De populairste wedstrijdballen, de beste prijs-kwaliteit en de voordeligste trainingsbal, met actuele prijzen." },
+  { slug: "padelballen-voor-beginners", title: "Padelballen voor beginners: waar let je op?", intro: "Net begonnen met padel? Zo kies je ballen die lang meegaan zonder dat je te veel betaalt." },
+  { slug: "drukloze-padelballen", title: "Drukloze padelballen: wanneer zijn ze slim?", intro: "Wat is het verschil met gasgevulde ballen en voor wie zijn drukloze ballen een goede keuze?" },
+];

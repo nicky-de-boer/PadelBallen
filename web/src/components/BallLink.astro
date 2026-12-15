@@ -1,0 +1,8 @@
+---
+// Inline link naar een bal met actuele laagste prijs per bal.
+import { productBySlug, bestOffer, euro, url } from "../lib/data";
+interface Props { slug: string }
+const p = productBySlug(Astro.props.slug);
+const b = p ? bestOffer(p.id) : null;
+---
+{p && b ? <a href={url(`/bal/${p.slug}`)}>{p.name}</a><span class="tabular"> (vanaf {euro(b.perBall)} per bal)</span> : <slot />}

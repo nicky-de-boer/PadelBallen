@@ -23,7 +23,7 @@ const faq = [
   mainEntity: faq.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
 }}>
   <div class="wrap article">
-    <div class="crumbs" style="padding-top:0"><a href={url("/")}>Padelballen</a> › Koopgids</div>
+    <div class="crumbs" style="padding-top:0"><a href={url("/")}>Padelballen</a> › <a href={url("/gids")}>Gidsen</a> › Koopgids</div>
     <h1>Koopgids padelballen</h1>
     <p class="lead">Padelballen lijken allemaal op elkaar, maar de verschillen in prijs per bal zijn groot. In deze gids lees je waar je op let en hoe je het voordeligst koopt.</p>
 
@@ -73,6 +73,13 @@ const faq = [
 
     <h2 id="faq">Veelgestelde vragen</h2>
     {faq.map((f) => <details class="faq"><summary>{f.q}</summary><p>{f.a}</p></details>)}
+
+    <h2>Meer lezen</h2>
+    <ul>
+      <li><a href={url("/gids/beste-padelballen")}>Beste padelballen van 2027</a></li>
+      <li><a href={url("/gids/padelballen-voor-beginners")}>Padelballen voor beginners</a></li>
+      <li><a href={url("/gids/drukloze-padelballen")}>Drukloze padelballen</a></li>
+    </ul>
 
     <h2>Vergelijk per merk</h2>
     <div class="chips">{brands.map((b) => <a class="chip" href={url(`/merk/${brandSlug(b)}`)}>{b}</a>)}</div>

@@ -1,0 +1,14 @@
+---
+import Base from "../../layouts/Base.astro";
+import { articles, url } from "../../lib/data";
+---
+<Base title="Gidsen over padelballen | Padelbalaanbiedingen" description="Artikelen en koopgidsen over padelballen: welke bal kies je en hoe betaal je het minst per bal?">
+  <div class="wrap article">
+    <div class="crumbs" style="padding-top:0"><a href={url("/")}>Padelballen</a> › Gidsen</div>
+    <h1>Gidsen over padelballen</h1>
+    <div class="specs" style="grid-template-columns:1fr">
+      <a class="spec" style="text-decoration:none;color:inherit" href={url("/koopgids")}><b>Koopgids padelballen</b><small style="margin-top:4px">Alles over gasgevuld of drukloos, speed of control en koker of doos.</small></a>
+      {articles.map((a) => <a class="spec" style="text-decoration:none;color:inherit" href={url(`/gids/${a.slug}`)}><b>{a.title}</b><small style="margin-top:4px">{a.intro}</small></a>)}
+    </div>
+  </div>
+</Base>

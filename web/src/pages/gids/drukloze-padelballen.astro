@@ -1,0 +1,34 @@
+---
+import Base from "../../layouts/Base.astro";
+import ArticleFooter from "../../components/ArticleFooter.astro";
+import { products, url } from "../../lib/data";
+const drukloos = products.filter((p) => p.type === "drukloos");
+---
+<Base title="Drukloze padelballen: wanneer zijn ze slim? | Padelbalaanbiedingen" description="Wat is het verschil tussen drukloze en gasgevulde padelballen, en voor wie zijn drukloze ballen een goede keuze?">
+  <article class="wrap article">
+    <div class="crumbs" style="padding-top:0"><a href={url("/")}>Padelballen</a> › <a href={url("/gids")}>Gidsen</a> › Drukloze padelballen</div>
+    <h1>Drukloze padelballen: wanneer zijn ze slim?</h1>
+    <p class="lead">Drukloze padelballen hebben geen gas in de kern. Ze halen hun stuit uit het rubber zelf en blijven daardoor maanden hetzelfde aanvoelen.</p>
+
+    <h2>Het verschil met gasgevulde ballen</h2>
+    <ul>
+      <li><b>Gasgevuld:</b> levendig en snel, maar verliest druk zodra de koker open is. De standaard voor wedstrijden en de meeste clubs.</li>
+      <li><b>Drukloos:</b> voelt zwaarder en trager, maar blijft lang constant. Er is geen koker nodig om ze goed te houden.</li>
+    </ul>
+
+    <h2>Voor wie zijn drukloze ballen geschikt?</h2>
+    <ul>
+      <li><b>Trainers en clubs</b> met een ballenmand of ballenmachine, waar honderden ballen lang mee moeten.</li>
+      <li><b>Spelers die weinig spelen</b> en niet willen dat een geopende koker na een paar weken plat is.</li>
+      <li><b>Hoge luchtvochtigheid of wisselende temperaturen</b>, bijvoorbeeld bij buitenbanen.</li>
+    </ul>
+
+    <h2>Wanneer kies je beter voor gasgevuld?</h2>
+    <p>Speel je wedstrijden of competitie, kies dan gasgevulde ballen. Die gedragen zich zoals je tegenstanders en je club gewend zijn. Drukloze ballen kunnen ook zwaarder zijn voor je arm als je er lang mee speelt.</p>
+
+    {drukloos.length === 0
+      ? <p>We hebben op dit moment nog geen drukloze ballen in de vergelijking. Zodra winkels ze aanbieden via hun productfeeds, verschijnen ze automatisch. Tot die tijd vind je in <a href={url("/")}>de vergelijker</a> de voordeligste gasgevulde ballen.</p>
+      : <p>Bekijk de drukloze ballen in <a href={url("/")}>de vergelijker</a>.</p>}
+    <ArticleFooter current="drukloze-padelballen" />
+  </article>
+</Base>
