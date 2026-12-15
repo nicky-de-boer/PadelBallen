@@ -4,7 +4,7 @@ Vergelijker voor de laagste prijs per padelbal bij de grote Nederlandse webwinke
 
 ## Nieuwe site (`web/`)
 
-Statische site gebouwd met [Astro](https://astro.build). Prijzen staan in `web/src/data/source.mjs` (handmatig gecontroleerd). Na een wijziging: `node scripts/build-data.mjs`.
+Statische site gebouwd met [Astro](https://astro.build). Prijzen komen uit twee bronnen: `web/src/data/source.mjs` (handmatig gecontroleerd) en affiliate-feeds uit `web/src/data/feeds.json`. `npm run data` haalt de feeds op en bouwt de prijsdata opnieuw; de workflow `update-prices.yml` doet dat elke ochtend automatisch.
 
 ```bash
 cd web

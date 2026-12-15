@@ -3,594 +3,594 @@
     "productId": "head-pro-s",
     "shop": "decathlon",
     "packBalls": 3,
-    "packLabel": "1 koker (3 ballen)",
     "price": 6.49,
     "fromPrice": null,
     "inStock": true,
     "url": "https://www.decathlon.nl/p/gasgevulde-padelballen-pro-s-koker-van-3-ballen/352468/c9m8942802",
-    "updated": "2026-12-14"
+    "updated": "2026-12-14",
+    "packLabel": "1 koker (3 ballen)"
   },
   {
     "productId": "head-pro-s",
     "shop": "decathlon",
     "packBalls": 72,
-    "packLabel": "Doos (72 ballen)",
     "price": 119.99,
     "fromPrice": null,
     "inStock": true,
     "url": "https://www.decathlon.nl/p/gasgevulde-padelballen-pro-s-doos-met-24-kokers-met-elk-3-ballen/356348/m8961091",
-    "updated": "2026-12-14"
+    "updated": "2026-12-14",
+    "packLabel": "Doos (72 ballen)"
   },
   {
     "productId": "head-pro-s",
     "shop": "padelreference",
     "packBalls": 9,
-    "packLabel": "3 kokers (9 ballen)",
     "price": 15.9,
     "fromPrice": null,
     "inStock": true,
     "url": "https://www.padelreference.com/nl/padelballen/p/3-kokers-head-pro-s-plus-ballen",
-    "updated": "2026-12-14"
+    "updated": "2026-12-14",
+    "packLabel": "3 kokers (9 ballen)"
   },
   {
     "productId": "head-pro-s",
     "shop": "padelshop",
     "packBalls": 72,
-    "packLabel": "Doos (72 ballen)",
     "price": 129.95,
     "fromPrice": 166.95,
     "inStock": false,
     "url": "https://padelshop.com/nl/collections/padelballen-doos/products/head-padel-pro-s-24x3-pc",
-    "updated": "2026-12-14"
+    "updated": "2026-12-14",
+    "packLabel": "Doos (72 ballen)"
   },
   {
     "productId": "head-pro",
     "shop": "decathlon",
     "packBalls": 3,
-    "packLabel": "1 koker (3 ballen)",
     "price": 6.49,
     "fromPrice": null,
     "inStock": true,
     "url": "https://www.decathlon.nl/p/gasgevulde-padelballen-pro-koker-van-3-ballen/354912/m8942797",
-    "updated": "2026-12-14"
+    "updated": "2026-12-14",
+    "packLabel": "1 koker (3 ballen)"
   },
   {
     "productId": "head-pro",
     "shop": "decathlon",
     "packBalls": 72,
-    "packLabel": "Doos (72 ballen)",
     "price": 119.99,
     "fromPrice": null,
     "inStock": true,
     "url": "https://www.decathlon.nl/p/gasgevulde-padelballen-padel-pro-doos-met-24-kokers-met-elk-3-ballen/356305/m8961090",
-    "updated": "2026-12-14"
+    "updated": "2026-12-14",
+    "packLabel": "Doos (72 ballen)"
   },
   {
     "productId": "head-pro",
     "shop": "padelreference",
     "packBalls": 3,
-    "packLabel": "1 koker (3 ballen)",
     "price": 5.9,
     "fromPrice": null,
     "inStock": true,
     "url": "https://www.padelreference.com/nl/balles-de-padel/p/head-pro-plus-padelballen",
-    "updated": "2026-12-14"
+    "updated": "2026-12-14",
+    "packLabel": "1 koker (3 ballen)"
   },
   {
     "productId": "head-pro",
     "shop": "padelreference",
     "packBalls": 9,
-    "packLabel": "3 kokers (9 ballen)",
     "price": 15.9,
     "fromPrice": null,
     "inStock": true,
     "url": "https://www.padelreference.com/nl/padelballen/p/3-kokers-head-pro-plus-padelballen",
-    "updated": "2026-12-14"
+    "updated": "2026-12-14",
+    "packLabel": "3 kokers (9 ballen)"
   },
   {
     "productId": "head-pro",
     "shop": "padelreference",
     "packBalls": 15,
-    "packLabel": "5 kokers (15 ballen)",
     "price": 28.9,
     "fromPrice": null,
     "inStock": true,
     "url": "https://www.padelreference.com/nl/padelballen/p/5-kokers-head-pro-plus-padelballen",
-    "updated": "2026-12-14"
+    "updated": "2026-12-14",
+    "packLabel": "5 kokers (15 ballen)"
   },
   {
     "productId": "head-pro",
     "shop": "padelreference",
     "packBalls": 30,
-    "packLabel": "10 kokers (30 ballen)",
     "price": 57.9,
     "fromPrice": null,
     "inStock": true,
     "url": "https://www.padelreference.com/nl/padelballen/p/10-kokers-head-pro-plus-padelballen",
-    "updated": "2026-12-14"
+    "updated": "2026-12-14",
+    "packLabel": "10 kokers (30 ballen)"
   },
   {
     "productId": "head-pro",
     "shop": "padelshop",
     "packBalls": 72,
-    "packLabel": "Doos (72 ballen)",
     "price": 124.95,
     "fromPrice": 166.8,
     "inStock": true,
     "url": "https://padelshop.com/nl/collections/head-padelballen/products/head-padel-pro-s-balls-doos-padel-ballen",
-    "updated": "2026-12-14"
+    "updated": "2026-12-14",
+    "packLabel": "Doos (72 ballen)"
   },
   {
     "productId": "head-padel-team",
     "shop": "padelreference",
     "packBalls": 3,
-    "packLabel": "1 koker (3 ballen)",
     "price": 4.3,
     "fromPrice": null,
     "inStock": true,
     "url": "https://www.padelreference.com/nl/padel-balls/p/padelballen-head-padelteam",
-    "updated": "2026-12-14"
+    "updated": "2026-12-14",
+    "packLabel": "1 koker (3 ballen)"
   },
   {
     "productId": "head-padel-team",
     "shop": "padelreference",
     "packBalls": 9,
-    "packLabel": "3 kokers (9 ballen)",
     "price": 12.2,
     "fromPrice": null,
     "inStock": true,
     "url": "https://www.padelreference.com/nl/padelbollar/p/3-kokers-padelballen-head-padel-team",
-    "updated": "2026-12-14"
+    "updated": "2026-12-14",
+    "packLabel": "3 kokers (9 ballen)"
   },
   {
     "productId": "head-padel-team",
     "shop": "padelreference",
     "packBalls": 15,
-    "packLabel": "5 kokers (15 ballen)",
     "price": 23.6,
     "fromPrice": null,
     "inStock": true,
     "url": "https://www.padelreference.com/nl/padelballen/p/5-kokers-met-padelballen-head-padel-team",
-    "updated": "2026-12-14"
+    "updated": "2026-12-14",
+    "packLabel": "5 kokers (15 ballen)"
   },
   {
     "productId": "head-padel-team",
     "shop": "padelreference",
     "packBalls": 30,
-    "packLabel": "10 kokers (30 ballen)",
     "price": 43.9,
     "fromPrice": null,
     "inStock": true,
     "url": "https://www.padelreference.com/nl/padelballen/p/10-kokers-padelballen-head-padel-team",
-    "updated": "2026-12-14"
+    "updated": "2026-12-14",
+    "packLabel": "10 kokers (30 ballen)"
   },
   {
     "productId": "bullpadel-premium-pro",
     "shop": "decathlon",
     "packBalls": 3,
-    "packLabel": "1 koker (3 ballen)",
     "price": 5.49,
     "fromPrice": null,
     "inStock": true,
     "url": "https://www.decathlon.nl/p/gasgevulde-padelballen-premium-pro-koker-met-3-ballen/X8819028/m8819028",
-    "updated": "2026-12-14"
+    "updated": "2026-12-14",
+    "packLabel": "1 koker (3 ballen)"
   },
   {
     "productId": "bullpadel-premium-pro",
     "shop": "decathlon",
     "packBalls": 72,
-    "packLabel": "Doos (72 ballen)",
     "price": 109.99,
     "fromPrice": null,
     "inStock": true,
     "url": "https://www.decathlon.nl/p/gasgevulde-padelballen-premium-pro-doos-met-24-kokers-met-elk-3-ballen/X8849916/m8849916",
-    "updated": "2026-12-14"
+    "updated": "2026-12-14",
+    "packLabel": "Doos (72 ballen)"
   },
   {
     "productId": "bullpadel-premium-pro",
     "shop": "padelshop",
     "packBalls": 3,
-    "packLabel": "1 koker (3 ballen)",
     "price": 5.95,
     "fromPrice": 6.95,
     "inStock": true,
     "url": "https://padelshop.com/nl/collections/padelballen-1-blik/products/bullpadel-premium-pro-padel-balls-1-can",
-    "updated": "2026-12-14"
+    "updated": "2026-12-14",
+    "packLabel": "1 koker (3 ballen)"
   },
   {
     "productId": "bullpadel-premium-pro",
     "shop": "padelshop",
     "packBalls": 9,
-    "packLabel": "3 kokers (9 ballen)",
     "price": 15.95,
     "fromPrice": 17.85,
     "inStock": true,
     "url": "https://padelshop.com/nl/collections/padelballen-3x3/products/dunlop-premium-pro-3x3-pc",
-    "updated": "2026-12-14"
+    "updated": "2026-12-14",
+    "packLabel": "3 kokers (9 ballen)"
   },
   {
     "productId": "bullpadel-premium-pro",
     "shop": "padelshop",
     "packBalls": 72,
-    "packLabel": "Doos (72 ballen)",
     "price": 119.95,
     "fromPrice": 142.95,
     "inStock": true,
     "url": "https://padelshop.com/nl/collections/padelballen-doos/products/bullpadel-premium-pro-24x3-st",
-    "updated": "2026-12-14"
+    "updated": "2026-12-14",
+    "packLabel": "Doos (72 ballen)"
   },
   {
     "productId": "bullpadel-next-pro",
     "shop": "padelshop",
     "packBalls": 9,
-    "packLabel": "3 kokers (9 ballen)",
     "price": 18.95,
     "fromPrice": 20.85,
     "inStock": true,
     "url": "https://padelshop.com/nl/collections/padelballen-3x3/products/bullpadel-next-pro-3x3-pc",
-    "updated": "2026-12-14"
+    "updated": "2026-12-14",
+    "packLabel": "3 kokers (9 ballen)"
   },
   {
     "productId": "bullpadel-next",
     "shop": "padelshop",
     "packBalls": 3,
-    "packLabel": "1 koker (3 ballen)",
     "price": 5.5,
     "fromPrice": 5.95,
     "inStock": true,
     "url": "https://padelshop.com/nl/collections/padelballen-1-blik/products/bullpadel-next-padel-balls-1-can-1",
-    "updated": "2026-12-14"
+    "updated": "2026-12-14",
+    "packLabel": "1 koker (3 ballen)"
   },
   {
     "productId": "bullpadel-next",
     "shop": "padelshop",
     "packBalls": 9,
-    "packLabel": "3 kokers (9 ballen)",
     "price": 14.95,
     "fromPrice": 16.35,
     "inStock": true,
     "url": "https://padelshop.com/nl/collections/padelballen-3x3/products/bullpadel-next-padel-balls-3x3-pc",
-    "updated": "2026-12-14"
+    "updated": "2026-12-14",
+    "packLabel": "3 kokers (9 ballen)"
   },
   {
     "productId": "wilson-premier-padel-speed",
     "shop": "decathlon",
     "packBalls": 3,
-    "packLabel": "1 koker (3 ballen)",
     "price": 6.49,
     "fromPrice": null,
     "inStock": true,
     "url": "https://www.decathlon.nl/p/gasgevulde-padelballen-premier-padel-speed-koker-met-3-ballen/359246/m8919576",
-    "updated": "2026-12-14"
+    "updated": "2026-12-14",
+    "packLabel": "1 koker (3 ballen)"
   },
   {
     "productId": "wilson-premier-padel",
     "shop": "decathlon",
     "packBalls": 3,
-    "packLabel": "1 koker (3 ballen)",
     "price": 6.49,
     "fromPrice": null,
     "inStock": true,
     "url": "https://www.decathlon.nl/p/gasgevulde-padelballen-premier-padel-koker-met-3-ballen/365147/m8940946",
-    "updated": "2026-12-14"
+    "updated": "2026-12-14",
+    "packLabel": "1 koker (3 ballen)"
   },
   {
     "productId": "wilson-premier-padel",
     "shop": "padelshop",
     "packBalls": 3,
-    "packLabel": "1 koker (3 ballen)",
     "price": 7.95,
     "fromPrice": 8.95,
     "inStock": true,
     "url": "https://padelshop.com/nl/collections/wilson-padelballen",
-    "updated": "2026-12-14"
+    "updated": "2026-12-14",
+    "packLabel": "1 koker (3 ballen)"
   },
   {
     "productId": "adidas-speed-rx",
     "shop": "decathlon",
     "packBalls": 3,
-    "packLabel": "1 koker (3 ballen)",
     "price": 5.49,
     "fromPrice": null,
     "inStock": true,
     "url": "https://www.decathlon.nl/p/gasgevulde-padelballen-speed-rx-koker-met-3-ballen/X8836439/m8836439",
-    "updated": "2026-12-14"
+    "updated": "2026-12-14",
+    "packLabel": "1 koker (3 ballen)"
   },
   {
     "productId": "adidas-speed-rx",
     "shop": "padelshop",
     "packBalls": 3,
-    "packLabel": "1 koker (3 ballen)",
     "price": 6.95,
     "fromPrice": 7.95,
     "inStock": true,
     "url": "https://padelshop.com/nl/collections/padelballen-1-blik/products/adidas-speed-rx-padel-balls-1-can",
-    "updated": "2026-12-14"
+    "updated": "2026-12-14",
+    "packLabel": "1 koker (3 ballen)"
   },
   {
     "productId": "adidas-speed-rx",
     "shop": "padelshop",
     "packBalls": 9,
-    "packLabel": "3 kokers (9 ballen)",
     "price": 18.95,
     "fromPrice": 20.85,
     "inStock": true,
     "url": "https://padelshop.com/nl/collections/padelballen-3x3/products/adidas-speed-rx-3x3-pc",
-    "updated": "2026-12-14"
+    "updated": "2026-12-14",
+    "packLabel": "3 kokers (9 ballen)"
   },
   {
     "productId": "adidas-speed-rx",
     "shop": "padelshop",
     "packBalls": 72,
-    "packLabel": "Doos (72 ballen)",
     "price": 139.95,
     "fromPrice": 190.95,
     "inStock": false,
     "url": "https://padelshop.com/nl/collections/padelballen-doos/products/adidas-speed-rx-24x3-st",
-    "updated": "2026-12-14"
+    "updated": "2026-12-14",
+    "packLabel": "Doos (72 ballen)"
   },
   {
     "productId": "babolat-ace",
     "shop": "decathlon",
     "packBalls": 3,
-    "packLabel": "1 koker (3 ballen)",
     "price": 5.49,
     "fromPrice": null,
     "inStock": true,
     "url": "https://www.decathlon.nl/p/gasgevulde-padelballen-padel-ace-koker-van-3-ballen/365190/m8940947",
-    "updated": "2026-12-14"
+    "updated": "2026-12-14",
+    "packLabel": "1 koker (3 ballen)"
   },
   {
     "productId": "babolat-ace",
     "shop": "padelshop",
     "packBalls": 3,
-    "packLabel": "1 koker (3 ballen)",
     "price": 6.95,
     "fromPrice": 8.95,
     "inStock": true,
     "url": "https://padelshop.com/nl/collections/padelballen-1-blik/products/babolat-ace-padel-balls-1-can",
-    "updated": "2026-12-14"
+    "updated": "2026-12-14",
+    "packLabel": "1 koker (3 ballen)"
   },
   {
     "productId": "babolat-ace",
     "shop": "padelshop",
     "packBalls": 9,
-    "packLabel": "3 kokers (9 ballen)",
     "price": 15.95,
     "fromPrice": 17.85,
     "inStock": true,
     "url": "https://padelshop.com/nl/collections/padelballen-3x3/products/babolat-ace-padel-3x3-pc",
-    "updated": "2026-12-14"
+    "updated": "2026-12-14",
+    "packLabel": "3 kokers (9 ballen)"
   },
   {
     "productId": "babolat-ace",
     "shop": "padelshop",
     "packBalls": 72,
-    "packLabel": "Doos (72 ballen)",
     "price": 129.95,
     "fromPrice": 180,
     "inStock": true,
     "url": "https://padelshop.com/nl/collections/padelballen-doos/products/babolat-ace-padel-24x3-st",
-    "updated": "2026-12-14"
+    "updated": "2026-12-14",
+    "packLabel": "Doos (72 ballen)"
   },
   {
     "productId": "babolat-court",
     "shop": "padelshop",
     "packBalls": 3,
-    "packLabel": "1 koker (3 ballen)",
     "price": 4.95,
     "fromPrice": 6.5,
     "inStock": true,
     "url": "https://padelshop.com/nl/collections/padelballen-1-blik/products/babolat-court-padel-balls",
-    "updated": "2026-12-14"
+    "updated": "2026-12-14",
+    "packLabel": "1 koker (3 ballen)"
   },
   {
     "productId": "babolat-court",
     "shop": "padelshop",
     "packBalls": 9,
-    "packLabel": "3 kokers (9 ballen)",
     "price": 14.95,
     "fromPrice": 21.95,
     "inStock": true,
     "url": "https://padelshop.com/nl/collections/padelballen-3x3/products/babolat-court-padel-3x3-pc",
-    "updated": "2026-12-14"
+    "updated": "2026-12-14",
+    "packLabel": "3 kokers (9 ballen)"
   },
   {
     "productId": "babolat-court",
     "shop": "padelshop",
     "packBalls": 72,
-    "packLabel": "Doos (72 ballen)",
     "price": 109.95,
     "fromPrice": 156,
     "inStock": false,
     "url": "https://padelshop.com/nl/collections/padelballen-doos/products/babolat-court-padel-24x3-st",
-    "updated": "2026-12-14"
+    "updated": "2026-12-14",
+    "packLabel": "Doos (72 ballen)"
   },
   {
     "productId": "kuikma-pb-club",
     "shop": "decathlon",
     "packBalls": 3,
-    "packLabel": "1 koker (3 ballen)",
     "price": 4.49,
     "fromPrice": null,
     "inStock": true,
     "url": "https://www.decathlon.nl/p/gasgevulde-padelballen-pb-club-koker-van-3-ballen/347487/m8806720",
-    "updated": "2026-12-14"
+    "updated": "2026-12-14",
+    "packLabel": "1 koker (3 ballen)"
   },
   {
     "productId": "kuikma-pb-club",
     "shop": "decathlon",
     "packBalls": 72,
-    "packLabel": "Doos (72 ballen)",
     "price": 89.99,
     "fromPrice": null,
     "inStock": true,
     "url": "https://www.decathlon.nl/p/gasgevulde-padelballen-pb-club-doos-met-18-kokers-met-elk-4-ballen/347532/m8806716",
-    "updated": "2026-12-14"
+    "updated": "2026-12-14",
+    "packLabel": "Doos (72 ballen)"
   },
   {
     "productId": "kuikma-pb-speed",
     "shop": "decathlon",
     "packBalls": 3,
-    "packLabel": "1 koker (3 ballen)",
     "price": 4.99,
     "fromPrice": null,
     "inStock": true,
     "url": "https://www.decathlon.nl/p/gasgevulde-padelballen-pb-speed-koker-van-3-ballen/345162/c165m8788980",
-    "updated": "2026-12-14"
+    "updated": "2026-12-14",
+    "packLabel": "1 koker (3 ballen)"
   },
   {
     "productId": "kuikma-pb-speed",
     "shop": "decathlon",
     "packBalls": 9,
-    "packLabel": "3 kokers (9 ballen)",
     "price": 13.99,
     "fromPrice": null,
     "inStock": true,
     "url": "https://www.decathlon.nl/p/gasgevulde-padelballen-pb-speed-tripack/347273/m8804642",
-    "updated": "2026-12-14"
+    "updated": "2026-12-14",
+    "packLabel": "3 kokers (9 ballen)"
   },
   {
     "productId": "kuikma-pb-control",
     "shop": "decathlon",
     "packBalls": 3,
-    "packLabel": "1 koker (3 ballen)",
     "price": 4.99,
     "fromPrice": null,
     "inStock": true,
     "url": "https://www.decathlon.nl/p/gasgevulde-padelballen-pb-control-koker-van-3-ballen/342362/c165m8750703",
-    "updated": "2026-12-14"
+    "updated": "2026-12-14",
+    "packLabel": "1 koker (3 ballen)"
   },
   {
     "productId": "kuikma-pb-control",
     "shop": "decathlon",
     "packBalls": 9,
-    "packLabel": "3 kokers (9 ballen)",
     "price": 13.99,
     "fromPrice": null,
     "inStock": true,
     "url": "https://www.decathlon.nl/p/gasgevulde-padelballen-control-tripack/342411/c263m8750713",
-    "updated": "2026-12-14"
+    "updated": "2026-12-14",
+    "packLabel": "3 kokers (9 ballen)"
   },
   {
     "productId": "dunlop-pro",
     "shop": "padelshop",
     "packBalls": 3,
-    "packLabel": "1 koker (3 ballen)",
     "price": 5.95,
     "fromPrice": 7.95,
     "inStock": true,
     "url": "https://padelshop.com/nl/collections/padelballen-1-blik/products/dunlop-pro-padel-balls-1-can",
-    "updated": "2026-12-14"
+    "updated": "2026-12-14",
+    "packLabel": "1 koker (3 ballen)"
   },
   {
     "productId": "dunlop-pro",
     "shop": "padelshop",
     "packBalls": 9,
-    "packLabel": "3 kokers (9 ballen)",
     "price": 15.95,
     "fromPrice": 17.85,
     "inStock": true,
     "url": "https://padelshop.com/nl/collections/padelballen-3x3/products/dunlop-pro-padel-balls-3x3-pc",
-    "updated": "2026-12-14"
+    "updated": "2026-12-14",
+    "packLabel": "3 kokers (9 ballen)"
   },
   {
     "productId": "dunlop-pro",
     "shop": "padelshop",
     "packBalls": 72,
-    "packLabel": "Doos (72 ballen)",
     "price": 129.95,
     "fromPrice": 190.95,
     "inStock": true,
     "url": "https://padelshop.com/nl/collections/padelballen-doos/products/dunlop-pro-padel-24x3-st",
-    "updated": "2026-12-14"
+    "updated": "2026-12-14",
+    "packLabel": "Doos (72 ballen)"
   },
   {
     "productId": "dunlop-fort",
     "shop": "padelshop",
     "packBalls": 3,
-    "packLabel": "1 koker (3 ballen)",
     "price": 8.95,
     "fromPrice": 9.95,
     "inStock": true,
     "url": "https://padelshop.com/nl/collections/padelballen-1-blik/products/dunlop-fort-padel-balls-1-can",
-    "updated": "2026-12-14"
+    "updated": "2026-12-14",
+    "packLabel": "1 koker (3 ballen)"
   },
   {
     "productId": "dunlop-fort",
     "shop": "padelshop",
     "packBalls": 9,
-    "packLabel": "3 kokers (9 ballen)",
     "price": 19.95,
     "fromPrice": 22.35,
     "inStock": true,
     "url": "https://padelshop.com/nl/collections/padelballen-3x3/products/dunlop-fort-padel-balls-3x3-pc",
-    "updated": "2026-12-14"
+    "updated": "2026-12-14",
+    "packLabel": "3 kokers (9 ballen)"
   },
   {
     "productId": "dunlop-fort",
     "shop": "padelshop",
     "packBalls": 72,
-    "packLabel": "Doos (72 ballen)",
     "price": 134.95,
     "fromPrice": 215.95,
     "inStock": true,
     "url": "https://padelshop.com/nl/collections/padelballen-doos/products/dunlop-fort-padel-24x3-st",
-    "updated": "2026-12-14"
+    "updated": "2026-12-14",
+    "packLabel": "Doos (72 ballen)"
   },
   {
     "productId": "black-crown-pro",
     "shop": "padelshop",
     "packBalls": 9,
-    "packLabel": "3 kokers (9 ballen)",
     "price": 15.95,
     "fromPrice": 17.85,
     "inStock": true,
     "url": "https://padelshop.com/nl/collections/padelballen-3x3/products/black-crown-pro-padel-ball-3x3-pc",
-    "updated": "2026-12-14"
+    "updated": "2026-12-14",
+    "packLabel": "3 kokers (9 ballen)"
   },
   {
     "productId": "black-crown-pro",
     "shop": "padelshop",
     "packBalls": 72,
-    "packLabel": "Doos (72 ballen)",
     "price": 99.95,
     "fromPrice": 130,
     "inStock": true,
     "url": "https://padelshop.com/nl/collections/padelballen-doos/products/black-crown-pro-padel-ball-24x3-st",
-    "updated": "2026-12-14"
+    "updated": "2026-12-14",
+    "packLabel": "Doos (72 ballen)"
   },
   {
     "productId": "black-crown-one",
     "shop": "padelshop",
     "packBalls": 3,
-    "packLabel": "1 koker (3 ballen)",
     "price": 5.45,
     "fromPrice": null,
     "inStock": true,
     "url": "https://padelshop.com/nl/collections/padelballen-1-blik/products/black-crown-one-padel-balls-1-can",
-    "updated": "2026-12-14"
+    "updated": "2026-12-14",
+    "packLabel": "1 koker (3 ballen)"
   },
   {
     "productId": "black-crown-one",
     "shop": "padelshop",
     "packBalls": 9,
-    "packLabel": "3 kokers (9 ballen)",
     "price": 15.95,
     "fromPrice": 17.85,
     "inStock": true,
     "url": "https://padelshop.com/nl/collections/padelballen-3x3/products/black-crown-one-3x3-pc",
-    "updated": "2026-12-14"
+    "updated": "2026-12-14",
+    "packLabel": "3 kokers (9 ballen)"
   },
   {
     "productId": "black-crown-one",
     "shop": "padelshop",
     "packBalls": 72,
-    "packLabel": "Doos (72 ballen)",
     "price": 119.95,
     "fromPrice": 130,
     "inStock": true,
     "url": "https://padelshop.com/nl/collections/padelballen-doos/products/black-crown-one-padel-ball-24x3-st",
-    "updated": "2026-12-14"
+    "updated": "2026-12-14",
+    "packLabel": "Doos (72 ballen)"
   }
 ]
