@@ -16,5 +16,11 @@
     "name": "Padel Reference",
     "color": "#e4572e",
     "url": "https://www.padelreference.com/nl"
+  },
+  {
+    "id": "bol",
+    "name": "bol",
+    "color": "#0000a4",
+    "url": null
   }
 ]

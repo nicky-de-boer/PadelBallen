@@ -238,5 +238,155 @@
     "type": "gas",
     "ballsPerTube": 3,
     "color": "#fae84a"
+  },
+  {
+    "id": "head-one",
+    "slug": "head-one",
+    "brand": "Head",
+    "model": "One",
+    "name": "Head One",
+    "type": "gas",
+    "ballsPerTube": 3,
+    "color": "#dcf53c"
+  },
+  {
+    "id": "head-pro-s-officiele-world-tour",
+    "slug": "head-pro-s-officiele-world-tour",
+    "brand": "Head",
+    "model": "Pro S OfficiëLe World Tour",
+    "name": "Head Pro S OfficiëLe World Tour",
+    "type": "gas",
+    "ballsPerTube": 3,
+    "color": "#dcf53c"
+  },
+  {
+    "id": "head-pro-a",
+    "slug": "head-pro-a",
+    "brand": "Head",
+    "model": "Pro à",
+    "name": "Head Pro à",
+    "type": "gas",
+    "ballsPerTube": 3,
+    "color": "#dcf53c"
+  },
+  {
+    "id": "tecnifibre-team",
+    "slug": "tecnifibre-team",
+    "brand": "Tecnifibre",
+    "model": "Team",
+    "name": "Tecnifibre Team",
+    "type": "gas",
+    "ballsPerTube": 3,
+    "color": "#dcf53c"
+  },
+  {
+    "id": "head-pro-world-tour",
+    "slug": "head-pro-world-tour",
+    "brand": "Head",
+    "model": "Pro World Tour",
+    "name": "Head Pro World Tour",
+    "type": "gas",
+    "ballsPerTube": 3,
+    "color": "#dcf53c"
+  },
+  {
+    "id": "head-pro-s-a",
+    "slug": "head-pro-s-a",
+    "brand": "Head",
+    "model": "Pro S à",
+    "name": "Head Pro S à",
+    "type": "gas",
+    "ballsPerTube": 3,
+    "color": "#dcf53c"
+  },
+  {
+    "id": "head-of-cs",
+    "slug": "head-of-cs",
+    "brand": "Head",
+    "model": "Of Cs",
+    "name": "Head Of Cs",
+    "type": "gas",
+    "ballsPerTube": 3,
+    "color": "#dcf53c"
+  },
+  {
+    "id": "wilson-rush-snelle-duurzame",
+    "slug": "wilson-rush-snelle-duurzame",
+    "brand": "Wilson",
+    "model": "Rush Snelle & Duurzame",
+    "name": "Wilson Rush Snelle & Duurzame",
+    "type": "gas",
+    "ballsPerTube": 3,
+    "color": "#dcf53c"
+  },
+  {
+    "id": "dunlop-team-x",
+    "slug": "dunlop-team-x",
+    "brand": "Dunlop",
+    "model": "Team X",
+    "name": "Dunlop Team X",
+    "type": "gas",
+    "ballsPerTube": 3,
+    "color": "#dcf53c"
+  },
+  {
+    "id": "head-pro-duo-a",
+    "slug": "head-pro-duo-a",
+    "brand": "Head",
+    "model": "Pro Duo à",
+    "name": "Head Pro Duo à",
+    "type": "gas",
+    "ballsPerTube": 3,
+    "color": "#dcf53c"
+  },
+  {
+    "id": "wilson-rush",
+    "slug": "wilson-rush",
+    "brand": "Wilson",
+    "model": "Rush",
+    "name": "Wilson Rush",
+    "type": "gas",
+    "ballsPerTube": 3,
+    "color": "#dcf53c"
+  },
+  {
+    "id": "head-pro-s-duo-a",
+    "slug": "head-pro-s-duo-a",
+    "brand": "Head",
+    "model": "Pro S Duo à",
+    "name": "Head Pro S Duo à",
+    "type": "gas",
+    "ballsPerTube": 3,
+    "color": "#dcf53c"
+  },
+  {
+    "id": "drop-shot-speed-pro",
+    "slug": "drop-shot-speed-pro",
+    "brand": "Drop Shot",
+    "model": "Speed Pro",
+    "name": "Drop Shot Speed Pro",
+    "type": "gas",
+    "ballsPerTube": 3,
+    "color": "#dcf53c"
+  },
+  {
+    "id": "drop-shot-training-x-ballen",
+    "slug": "drop-shot-training-x-ballen",
+    "brand": "Drop Shot",
+    "model": "Training X Ballen",
+    "name": "Drop Shot Training X Ballen",
+    "type": "gas",
+    "ballsPerTube": 3,
+    "color": "#dcf53c"
+  },
+  {
+    "id": "wilson-of-performance",
+    "slug": "wilson-of-performance",
+    "brand": "Wilson",
+    "model": "Of Performance",
+    "name": "Wilson Of Performance",
+    "type": "gas",
+    "ballsPerTube": 3,
+    "color": "#dcf53c"
   }
 ]
