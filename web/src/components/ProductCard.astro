@@ -1,25 +1,25 @@
 ---
 import Ball from "./Ball.astro";
-import { shopById, euro, url, type Product, type Offer } from "../lib/data";
+import { shopById, euro, url, shipFor, speedLabel, type Product, type Offer } from "../lib/data";
 interface Props { p: Product; best: Offer; all: Offer[]; isBest?: boolean }
 const { p, best, all, isBest = false } = Astro.props;
 const shop = shopById.get(best.shop)!;
 const shopCount = new Set(all.map((o) => o.shop)).size;
-const data = all.map((o) => ({ s: o.shop, n: shopById.get(o.shop)!.name, k: o.packKind, l: o.packLabel, pb: o.perBall, p: o.price, f: o.fromPrice, st: o.inStock, u: o.url }));
+const data = all.map((o) => ({ s: o.shop, n: shopById.get(o.shop)!.name, k: o.packKind, l: o.packLabel, pb: o.perBall, p: o.price, sh: shipFor(o.shop, o.price), f: o.fromPrice, st: o.inStock, u: o.url }));
 ---
-<article class:list={["card", { "is-best": isBest }]} data-brand={p.brand} data-name={p.name} data-offers={JSON.stringify(data)}>
+<article class:list={["card", { "is-best": isBest }]} data-brand={p.brand} data-name={p.name} data-speed={p.speed ?? ""} data-fip={p.fip ? "1" : ""} data-offers={JSON.stringify(data)}>
   <span class="badge-best" hidden={!isBest}>Beste deal</span>
   <a href={url(`/bal/${p.slug}`)} aria-label={p.name}><Ball class="ball" color={p.color} size={76} /></a>
   <div>
     <div class="brand">{p.brand}</div>
     <h3><a href={url(`/bal/${p.slug}`)}>{p.model}</a></h3>
-    <div class="meta"><span><b>{shopCount}</b> {shopCount === 1 ? "winkel" : "winkels"}</span></div>
+    <div class="meta"><span><b>{shopCount}</b> {shopCount === 1 ? "winkel" : "winkels"}</span>{p.speed && <span class="mtag">{speedLabel[p.speed]}</span>}{p.fip && <span class="mtag" title="Goedgekeurd door de internationale padelbond (FIP)">FIP</span>}</div>
   </div>
   <div class="price">
     <div>
       <div class="per tabular"><span data-per>{euro(best.perBall)}</span> <small>per bal</small></div>
       <div class="detail tabular">
-        <span data-pack>{best.packLabel}</span> · <s data-from hidden={!best.fromPrice}>{best.fromPrice ? euro(best.fromPrice) : ""}</s> <b data-total>{euro(best.price)}</b> bij <span data-shop>{shop.name}</span>
+        <span data-pack>{best.packLabel}</span> · <s data-from hidden={!best.fromPrice}>{best.fromPrice ? euro(best.fromPrice) : ""}</s> <b data-total>{euro(best.price)}</b> bij <span data-shop>{shop.name}</span><span class="ship" data-ship hidden></span>
       </div>
     </div>
     <div class="btns">

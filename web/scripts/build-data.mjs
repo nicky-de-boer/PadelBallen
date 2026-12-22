@@ -9,6 +9,7 @@ import { checked, shops as manualShops, products as manualProducts } from "../sr
 const read = (f, fallback) => { const u = new URL(`../src/data/${f}`, import.meta.url); return existsSync(u) ? JSON.parse(readFileSync(u, "utf8")) : fallback; };
 const feedConfig = read("feeds.json", []);
 const feedData = read("feed-offers.json", { feeds: {} });
+const ballInfo = read("ball-info.json", {});
 
 const slugify = (s) => s.replace(/\+/g, " plus ").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/(^-|-$)/g, "");
 const norm = (s) => ` ${s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/\+/g, " plus ").replace(/[^a-z0-9]+/g, " ").trim()} `;
@@ -20,7 +21,7 @@ const packLabel = (balls, perTube) => {
 
 const shops = [...manualShops];
 for (const f of feedConfig) {
-  if (!shops.some((s) => s.id === f.shop)) shops.push({ id: f.shop, name: f.name, color: f.color ?? "#334155", url: f.homepage ?? null });
+  if (!shops.some((s) => s.id === f.shop)) shops.push({ id: f.shop, name: f.name, color: f.color ?? "#334155", url: f.homepage ?? null, shipping: f.shipping ?? { cost: null, freeFrom: null } });
 }
 const feedShops = new Set(Object.keys(feedData.feeds).filter((s) => feedData.feeds[s].offers?.length));
 
@@ -88,7 +89,8 @@ for (const o of offers) {
   if (!best.has(k) || o.price < best.get(k).price) best.set(k, o);
 }
 const finalOffers = [...best.values()].map((o) => ({ ...o, packLabel: packLabel(o.packBalls, products.get(o.productId).ballsPerTube) }));
-const finalProducts = [...products.values()].filter((p) => finalOffers.some((o) => o.productId === p.id));
+const finalProducts = [...products.values()].filter((p) => finalOffers.some((o) => o.productId === p.id))
+  .map((p) => ({ ...p, speed: ballInfo[p.id]?.speed ?? null, fip: ballInfo[p.id]?.fip ?? null }));
 const usedShops = shops.filter((s) => finalOffers.some((o) => o.shop === s.id));
 
 const write = (f, d) => writeFileSync(new URL(`../src/data/${f}`, import.meta.url), JSON.stringify(d, null, 2) + "\n");

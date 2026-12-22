@@ -1,7 +1,7 @@
 ---
 import Base from "../../layouts/Base.astro";
 import Ball from "../../components/Ball.astro";
-import { products, offersFor, bestOffer, shopById, euro, typeLabel, url, packKindLabel, formatDate, brandSlug, type PackKind } from "../../lib/data";
+import { products, offersFor, bestOffer, shopById, euro, typeLabel, url, packKindLabel, formatDate, brandSlug, shipFor, speedLabel, type PackKind } from "../../lib/data";
 
 export function getStaticPaths() {
   return products.map((p) => ({ params: { slug: p.slug }, props: { p } }));
@@ -43,6 +43,8 @@ const related = products
         <div class="tags">
           <span class="tag">{typeLabel(p.type)}</span>
           <span class="tag">{p.ballsPerTube} ballen per koker</span>
+          {p.speed && <span class="tag">{speedLabel[p.speed]}</span>}
+          {p.fip && <span class="tag" title="Goedgekeurd door de internationale padelbond (FIP)">FIP-goedgekeurd</span>}
         </div>
         <p>{p.name} is een gasgevulde padelbal van {p.brand}. Hieronder zie je alle prijzen die we bij {shopsCount} {shopsCount === 1 ? "webwinkel" : "webwinkels"} hebben gevonden, omgerekend naar de prijs per bal.</p>
       </div>
@@ -57,9 +59,12 @@ const related = products
 
     <section class="section">
       <h2>Alle prijzen ({all.length})</h2>
+      <div class="toolbar" style="margin-bottom:6px">
       <div class="tabs" id="tabs">
         <button type="button" data-k="" aria-pressed="true">Alle verpakkingen</button>
         {kinds.map((k) => <button type="button" data-k={k} aria-pressed="false">{packKindLabel[k]}</button>)}
+      </div>
+      <label class="switch"><input type="checkbox" id="ship" />Verzendkosten meerekenen</label>
       </div>
       <table class="otable">
         <thead><tr><th>Winkel</th><th>Verpakking</th><th class="r">Prijs</th><th class="r">Per bal</th><th></th></tr></thead>
@@ -67,11 +72,11 @@ const related = products
           {all.map((o, i) => {
             const s = shopById.get(o.shop)!;
             return (
-              <tr class:list={{ top: o === best, "is-oos": !o.inStock }} data-k={o.packKind}>
+              <tr class:list={{ top: o === best, "is-oos": !o.inStock }} data-k={o.packKind} data-price={o.price} data-balls={o.packBalls} data-sh={shipFor(o.shop, o.price) ?? ""}>
                 <td><div class="shopname"><span class="shopdot" style={`background:${s.color}`}>{s.name[0].toUpperCase()}</span>{s.name}</div></td>
                 <td class="hide-sm">{o.packLabel}</td>
-                <td class="r tabular">{o.fromPrice && <s class="oos">{euro(o.fromPrice)}</s>} <b>{euro(o.price)}</b></td>
-                <td class="r tabular"><b>{euro(o.perBall)}</b>{o === best && <div style="color:var(--deal);font-size:12px;font-weight:800">LAAGSTE</div>}</td>
+                <td class="r tabular">{o.fromPrice && <s class="oos">{euro(o.fromPrice)}</s>} <b data-tot>{euro(o.price)}</b><span class="ship" data-shiptxt hidden></span></td>
+                <td class="r tabular"><b data-pb>{euro(o.perBall)}</b>{o === best && <div style="color:var(--deal);font-size:12px;font-weight:800">LAAGSTE</div>}</td>
                 <td class="r btncell">{o.inStock
                   ? <a class="btn btn-deal" href={o.url} target="_blank" rel="sponsored nofollow noopener" data-umami-event="naar-winkel" data-umami-event-product={p.name} data-umami-event-winkel={s.name} data-umami-event-plek="product-tabel">Naar winkel ↗</a>
                   : <span class="oos">Niet op voorraad</span>}</td>
@@ -80,7 +85,7 @@ const related = products
           })}
         </tbody>
       </table>
-      <p class="oos" style="margin-top:8px">Prijzen gecontroleerd op {formatDate(best.updated)}, exclusief eventuele verzendkosten. Prijzen en voorraad kunnen bij de winkel afwijken.</p>
+      <p class="oos" style="margin-top:8px">Prijzen gecontroleerd op {formatDate(best.updated)}, <span id="shipnote">exclusief verzendkosten</span>. Prijzen en voorraad kunnen bij de winkel afwijken.</p>
     </section>
 
     <section class="section">
@@ -110,6 +115,27 @@ const related = products
 </Base>
 
 <script>
+  const fmt = new Intl.NumberFormat("nl-NL", { style: "currency", currency: "EUR" });
+  const EST = 4.95; // schatting als een winkel geen vast verzendtarief noemt
+  const shipBox = document.getElementById("ship") as HTMLInputElement;
+  const tbody = document.querySelector<HTMLTableSectionElement>(".otable tbody")!;
+  const allRows = [...tbody.querySelectorAll<HTMLTableRowElement>("tr")];
+  const initial = [...allRows];
+  shipBox.addEventListener("change", () => {
+    const on = shipBox.checked;
+    for (const r of allRows) {
+      const sh = r.dataset.sh === "" ? null : Number(r.dataset.sh);
+      const tot = Number(r.dataset.price) + (on ? sh ?? EST : 0);
+      r.querySelector("[data-tot]")!.textContent = fmt.format(tot);
+      r.querySelector("[data-pb]")!.textContent = fmt.format(tot / Number(r.dataset.balls));
+      const t = r.querySelector<HTMLElement>("[data-shiptxt]")!;
+      t.hidden = !on;
+      t.textContent = sh == null ? `incl. ca. ${fmt.format(EST)} verzending (geschat)` : sh === 0 ? "gratis verzending" : `incl. ${fmt.format(sh)} verzending`;
+    }
+    const per = (r: HTMLTableRowElement) => (Number(r.dataset.price) + (on ? (r.dataset.sh === "" ? EST : Number(r.dataset.sh)) : 0)) / Number(r.dataset.balls);
+    (on ? [...allRows].sort((a, b) => per(a) - per(b)) : initial).forEach((r) => tbody.appendChild(r));
+    document.getElementById("shipnote")!.textContent = on ? "inclusief verzendkosten naar Nederland (geschat waar de winkel geen vast tarief noemt)" : "exclusief verzendkosten";
+  });
   const tabs = document.querySelectorAll<HTMLButtonElement>("#tabs button");
   const rows = document.querySelectorAll<HTMLTableRowElement>(".otable tbody tr");
   tabs.forEach((t) => t.addEventListener("click", () => {

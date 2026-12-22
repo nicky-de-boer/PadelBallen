@@ -1,7 +1,8 @@
 ---
 import Base from "../layouts/Base.astro";
 import ProductCard from "../components/ProductCard.astro";
-import { products, offers, shops, brands, offersFor, bestOffer, shopById, euro, url, packKindLabel, lastUpdated, formatDate } from "../lib/data";
+import { products, offers, shops, brands, offersFor, bestOffer, shopById, euro, url, packKindLabel, lastUpdated, formatDate, cheapestTubes, speedLabel } from "../lib/data";
+import Ball from "../components/Ball.astro";
 
 const rows = products
   .map((p) => ({ p, best: bestOffer(p.id), all: offersFor(p.id) }))
@@ -10,6 +11,9 @@ const rows = products
 const cheapest = rows[0].best.perBall;
 const brandCount = (b: string) => products.filter((p) => p.brand === b).length;
 const shopCount = (s: string) => new Set(offers.filter((o) => o.shop === s).map((o) => o.productId)).size;
+const top5 = cheapestTubes(5);
+const speedCount = (sp: string) => products.filter((p) => p.speed === sp).length;
+const fipCount = products.filter((p) => p.fip).length;
 const packBalls = (k: string) => [...new Set(offers.filter((o) => o.packKind === k).map((o) => o.packBalls))].sort((a, b) => a - b).join(", ");
 ---
 <Base title="Padelballen vergelijken: vind de laagste prijs per bal | Padelbalaanbiedingen" description={`Vergelijk ${products.length} padelballen bij ${shops.length} webwinkels. Van koker tot doos: zie direct de laagste prijs per bal.`}>
@@ -34,6 +38,22 @@ const packBalls = (k: string) => [...new Set(offers.filter((o) => o.packKind ===
     </div>
   </section>
 
+  <section class="wrap top5">
+    <h2>Goedkoopste losse kokers vandaag</h2>
+    <ol>
+      {top5.map(({ o, p }, i) => (
+        <li>
+          <span class="rank">{i + 1}</span>
+          <Ball color={p.color} size={36} />
+          <a class="t5name" href={url(`/bal/${p.slug}`)}>{p.name}</a>
+          <span class="t5shop">{shopById.get(o.shop)!.name}</span>
+          <b class="tabular">{euro(o.price)}</b>
+          <a class="btn btn-deal btn-sm" href={o.url} target="_blank" rel="sponsored nofollow noopener" data-umami-event="naar-winkel" data-umami-event-product={p.name} data-umami-event-winkel={shopById.get(o.shop)!.name} data-umami-event-plek="top5">Bekijk ↗</a>
+        </li>
+      ))}
+    </ol>
+  </section>
+
   <div class="wrap layout">
     <form class="filters" id="filters" onsubmit="return false">
       <details id="fdetails">
@@ -46,6 +66,14 @@ const packBalls = (k: string) => [...new Set(offers.filter((o) => o.packKind ===
             <label class="check"><input type="checkbox" name="pack" value={k} />{packKindLabel[k]}
               <span class="n">{packBalls(k)} ballen</span></label>
           ))}
+        </div>
+
+        <div class="fgroup">
+          <h3>Snelheid</h3>
+          {(["snel", "gemiddeld", "langzaam"] as const).filter((sp) => speedCount(sp)).map((sp) => (
+            <label class="check"><input type="checkbox" name="speed" value={sp} />{speedLabel[sp]}<span class="n">{speedCount(sp)}</span></label>
+          ))}
+          <label class="check" style="margin-top:6px"><input type="checkbox" name="fip" value="1" />Toernooibal (FIP-goedgekeurd)<span class="n">{fipCount}</span></label>
         </div>
 
         <div class="fgroup">
@@ -75,11 +103,14 @@ const packBalls = (k: string) => [...new Set(offers.filter((o) => o.packKind ===
           <h2><span id="count">{rows.length}</span> padelballen</h2>
           <div class="sub">Gesorteerd op de laagste prijs per bal · prijzen gecontroleerd op {formatDate(lastUpdated)}</div>
         </div>
+        <div class="tools">
+        <label class="switch"><input type="checkbox" id="ship" />Verzendkosten meerekenen</label>
         <select id="sort" aria-label="Sorteren">
           <option value="perBall">Laagste prijs per bal</option>
           <option value="price">Laagste totaalprijs</option>
           <option value="name">Naam (A–Z)</option>
         </select>
+        </div>
       </div>
 
       <div class="results" id="results">
@@ -88,16 +119,27 @@ const packBalls = (k: string) => [...new Set(offers.filter((o) => o.packKind ===
       <div class="empty" id="empty" hidden>Geen ballen gevonden met deze filters. <button class="reset" type="button" id="reset2">Filters wissen</button></div>
     </section>
   </div>
+  <section class="wrap method">
+    <h2>Zo controleren we de prijzen</h2>
+    <div class="specs">
+      <div class="spec"><b>Elke ochtend bijgewerkt</b><small>Prijzen van bol en andere partners halen we dagelijks automatisch op uit hun productfeeds. Prijzen van overige winkels controleren we met de hand.</small></div>
+      <div class="spec"><b>Altijd per bal</b><small>Een koker heeft meestal 3 ballen, een doos 72. We rekenen alles om naar de prijs per bal, zodat je eerlijk vergelijkt.</small></div>
+      <div class="spec"><b>Met of zonder verzending</b><small>Zet "Verzendkosten meerekenen" aan om de verzendkosten per winkel mee te tellen. Bij losse kokers maakt dat vaak het verschil.</small></div>
+      <div class="spec"><b>Volgorde is eerlijk</b><small>We sorteren op prijs. Of een winkel ons een vergoeding geeft, verandert niets aan de volgorde.</small></div>
+    </div>
+  </section>
 </Base>
 
 <script>
-  type O = { s: string; n: string; k: string; l: string; pb: number; p: number; f: number | null; st: boolean; u: string };
+  type O = { s: string; n: string; k: string; l: string; pb: number; p: number; sh: number | null; f: number | null; st: boolean; u: string };
   const form = document.getElementById("filters") as HTMLFormElement;
   if (matchMedia("(min-width: 901px)").matches) (document.getElementById("fdetails") as HTMLDetailsElement).open = true;
   const sortSel = document.getElementById("sort") as HTMLSelectElement;
+  const shipBox = document.getElementById("ship") as HTMLInputElement;
   const results = document.getElementById("results")!;
   const cards = [...results.querySelectorAll<HTMLElement>(".card")];
   const fmt = new Intl.NumberFormat("nl-NL", { style: "currency", currency: "EUR" });
+  const EST = 4.95; // schatting als een winkel geen vast verzendtarief noemt
   const parsed = new Map(cards.map((c) => [c, JSON.parse(c.dataset.offers!) as O[]]));
 
   // Filters uit de URL overnemen
@@ -107,6 +149,7 @@ const packBalls = (k: string) => [...new Set(offers.filter((o) => o.packKind ===
     if (el) el.checked = true;
   }
   if (params.get("sort")) sortSel.value = params.get("sort")!;
+  shipBox.checked = params.get("verzending") === "1";
 
   function apply() {
     const fd = new FormData(form);
@@ -114,16 +157,24 @@ const packBalls = (k: string) => [...new Set(offers.filter((o) => o.packKind ===
     const shopsSel = fd.getAll("shop") as string[];
     const packs = fd.getAll("pack") as string[];
     const stock = fd.get("stock") === "1";
+    const speeds = fd.getAll("speed") as string[];
+    const fip = fd.get("fip") === "1";
+    const withShip = shipBox.checked;
+    const tot = (o: O) => o.p + (withShip ? o.sh ?? EST : 0);
+    const per = (o: O) => tot(o) / (o.p / o.pb);
     const visible: { c: HTMLElement; o: O }[] = [];
 
     for (const c of cards) {
-      let ok = (!brandsSel.length || brandsSel.includes(c.dataset.brand!));
+      let ok = (!brandsSel.length || brandsSel.includes(c.dataset.brand!)) && (!speeds.length || speeds.includes(c.dataset.speed!)) && (!fip || c.dataset.fip === "1");
       const eligible = parsed.get(c)!.filter((o) => (!shopsSel.length || shopsSel.includes(o.s)) && (!packs.length || packs.includes(o.k)) && (!stock || o.st));
       if (!eligible.length) ok = false;
       c.hidden = !ok;
       if (!ok) continue;
-      const best = eligible.reduce((a, b) => (b.pb < a.pb ? b : a));
-      c.querySelector("[data-per]")!.textContent = fmt.format(best.pb);
+      const best = eligible.reduce((a, b) => (per(b) < per(a) ? b : a));
+      c.querySelector("[data-per]")!.textContent = fmt.format(per(best));
+      const ship = c.querySelector<HTMLElement>("[data-ship]")!;
+      ship.hidden = !withShip;
+      ship.textContent = best.sh == null ? ` · incl. ca. ${fmt.format(EST)} verzending (geschat)` : best.sh === 0 ? " · gratis verzending" : ` · incl. ${fmt.format(best.sh)} verzending`;
       c.querySelector("[data-pack]")!.textContent = best.l;
       c.querySelector("[data-total]")!.textContent = fmt.format(best.p);
       c.querySelector("[data-shop]")!.textContent = best.n;
@@ -138,19 +189,19 @@ const packBalls = (k: string) => [...new Set(offers.filter((o) => o.packKind ===
 
     const s = sortSel.value;
     visible.sort((a, b) =>
-      s === "price" ? a.o.p - b.o.p :
+      s === "price" ? tot(a.o) - tot(b.o) :
       s === "name" ? a.c.dataset.name!.localeCompare(b.c.dataset.name!) :
-      a.o.pb - b.o.pb);
+      per(a.o) - per(b.o));
     visible.forEach(({ c }) => results.appendChild(c));
 
-    const minPb = Math.min(...visible.map((v) => v.o.pb));
+    const minPb = Math.min(...visible.map((v) => per(v.o)));
     for (const { c, o } of visible) {
-      const best = o.pb === minPb;
+      const best = per(o) === minPb;
       c.classList.toggle("is-best", best);
       c.querySelector<HTMLElement>(".badge-best")!.hidden = !best;
     }
     document.getElementById("count")!.textContent = String(visible.length);
-    const active = brandsSel.length + shopsSel.length + packs.length;
+    const active = brandsSel.length + shopsSel.length + packs.length + speeds.length + (fip ? 1 : 0);
     document.getElementById("active")!.textContent = active ? `${active} actief` : "";
     document.getElementById("empty")!.hidden = visible.length > 0;
 
@@ -159,12 +210,14 @@ const packBalls = (k: string) => [...new Set(offers.filter((o) => o.packKind ===
     for (const [k, v] of fd) if (v && !(k === "stock" && v === "1")) q.append(k, v as string);
     if (!stock) q.set("stock", "0");
     if (s !== "perBall") q.set("sort", s);
+    if (withShip) q.set("verzending", "1");
     history.replaceState(null, "", q.toString() ? `?${q}` : location.pathname);
   }
 
   if (params.get("stock") === "0") form.querySelector<HTMLInputElement>('input[name="stock"]')!.checked = false;
   form.addEventListener("change", apply);
   sortSel.addEventListener("change", apply);
+  shipBox.addEventListener("change", apply);
   form.addEventListener("reset", () => setTimeout(() => { sortSel.value = "perBall"; apply(); }));
   document.getElementById("reset2")!.addEventListener("click", () => form.reset());
   apply();

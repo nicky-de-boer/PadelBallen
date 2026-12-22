@@ -209,3 +209,28 @@ details.faq p { margin: 8px 0 0; }
 .logo span + .tld { align-self: flex-end; margin-bottom: 3px; }
 .logo { gap: 0; }
 .logo svg { margin-right: 10px; }
+
+/* Snelheid/FIP-labels, verzendschakelaar, top 5 en uitleg */
+.mtag { display: inline-block; margin-left: 8px; font-size: 11px; font-weight: 700; padding: 1px 7px; border-radius: 999px; background: #eef2ff; color: var(--court); }
+.tools { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
+.switch { display: inline-flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 600; cursor: pointer; }
+.switch input { width: 18px; height: 18px; accent-color: var(--court); }
+.card .ship { color: var(--muted); }
+.top5 { margin-top: 28px; }
+.top5 h2 { font-size: 20px; margin-bottom: 10px; }
+.top5 ol { list-style: none; padding: 0; margin: 0; background: var(--card); border-radius: var(--radius); box-shadow: var(--shadow); }
+.top5 li { display: grid; grid-template-columns: 28px 36px 1fr auto auto auto; gap: 12px; align-items: center; padding: 10px 16px; border-top: 1px solid #eef0f3; }
+.top5 li:first-child { border-top: 0; }
+.top5 .rank { font-weight: 800; color: var(--muted); text-align: center; }
+.top5 .t5name { font-weight: 700; color: var(--ink); text-decoration: none; }
+.top5 .t5name:hover { color: var(--court); }
+.top5 .t5shop { color: var(--muted); font-size: 14px; }
+.btn-sm { padding: 6px 12px; font-size: 13px; }
+.method { margin: 48px auto 24px; }
+.method h2 { font-size: 20px; margin-bottom: 12px; }
+.method .spec small { display: block; margin-top: 6px; font-size: 14px; line-height: 1.5; color: var(--muted); }
+.otable .ship { display: block; font-size: 12px; color: var(--muted); font-weight: 500; }
+@media (max-width: 700px) {
+  .top5 li { grid-template-columns: 24px 1fr auto; }
+  .top5 li svg, .top5 .t5shop, .top5 .btn { display: none; }
+}
