@@ -2,10 +2,10 @@
 // Formaat aanbieding: [winkel, aantal ballen, prijs, url, { from: adviesprijs, soldOut: true }]
 export const checked = "2026-12-14";
 
-// shipping: verzendkosten naar een NL-huisadres. cost null = onbekend, freeFrom null = geen gratis-grens.
+// shipping: verzendkosten naar een NL-huisadres (Decathlon en Padelshop.com gecontroleerd in winkelmand op 2026-12-22). cost null = onbekend (site rekent dan met een schatting), freeFrom null = geen gratis-grens.
 export const shops = [
   { id: "decathlon", name: "Decathlon", color: "#0082c3", url: "https://www.decathlon.nl/sporten/padel/padelballen", shipping: { cost: 3.95, freeFrom: null } },
-  { id: "padelshop", name: "Padelshop.com", color: "#111827", url: "https://padelshop.com/nl", shipping: { cost: null, freeFrom: 75 } },
+  { id: "padelshop", name: "Padelshop.com", color: "#111827", url: "https://padelshop.com/nl", shipping: { cost: 6.95, freeFrom: 75 } },
   { id: "padelreference", name: "Padel Reference", color: "#e4572e", url: "https://www.padelreference.com/nl", shipping: { cost: null, freeFrom: null } },
 ];
 
