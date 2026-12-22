@@ -42,7 +42,12 @@ export const lastUpdated = offers.reduce((d, o) => (o.updated > d ? o.updated : 
 export const formatDate = (iso: string) =>
   new Intl.DateTimeFormat("nl-NL", { day: "numeric", month: "long", year: "numeric" }).format(new Date(iso));
 
-export const url = (path: string) => `${import.meta.env.BASE_URL.replace(/\/$/, "")}/${path.replace(/^\//, "")}`;
+// Pagina-links eindigen op "/" (zo serveert de host ze), zodat Google geen omleidingen tegenkomt.
+export const url = (path: string) => {
+  let p = path.replace(/^\//, "");
+  if (p && !/[.?#]/.test(p) && !p.endsWith("/")) p += "/";
+  return `${import.meta.env.BASE_URL.replace(/\/$/, "")}/${p}`;
+};
 
 export const brandSlug = (b: string) => b.toLowerCase().normalize("NFD").replace(/[^a-z0-9]+/g, "-").replace(/(^-|-$)/g, "");
 
