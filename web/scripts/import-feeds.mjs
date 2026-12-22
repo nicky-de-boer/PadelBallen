@@ -76,7 +76,9 @@ async function fetchBol(feed) {
       await new Promise((r) => setTimeout(r, 300));
     }
   }
-  const link = (url, name) => `https://partner.bol.com/click/click?${new URLSearchParams({ p: "2", t: "url", s: String(feed.siteId), f: "TXL", url, name: name.slice(0, 60) })}`;
+  // Zelfde opbouw als een link uit het bol-partnerdashboard (getest 2026-12-22).
+  const enc = encodeURIComponent;
+  const link = (url, name) => `https://partner.bol.com/click/click?p=2&t=url&s=${enc(feed.siteId)}&f=TXL&url=${enc(url)}&name=${enc(name.slice(0, 60))}`;
   return [...items.values()].map((r) => ({
     title: (r.title ?? "").trim(),
     brand: "",
