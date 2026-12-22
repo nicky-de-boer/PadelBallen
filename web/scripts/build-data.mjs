@@ -10,7 +10,7 @@ const read = (f, fallback) => { const u = new URL(`../src/data/${f}`, import.met
 const feedConfig = read("feeds.json", []);
 const feedData = read("feed-offers.json", { feeds: {} });
 
-const slugify = (s) => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/(^-|-$)/g, "");
+const slugify = (s) => s.replace(/\+/g, " plus ").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/(^-|-$)/g, "");
 const norm = (s) => ` ${s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/\+/g, " plus ").replace(/[^a-z0-9]+/g, " ").trim()} `;
 const packLabel = (balls, perTube) => {
   if (balls >= 48) return `Doos (${balls} ballen)`;
@@ -53,7 +53,16 @@ const findBrand = (o) => {
   if (hit) return hit;
   return o.brand ? o.brand.toLowerCase().replace(/\b\w/g, (c) => c.toUpperCase()) : null;
 };
-const NOISE = /\b(padel|padelballen|padelbal|ballen|balls?|bal|gasgevulde|drukloze|koker|kokers|doos|blik|blikken|can|cans|tube|tubes|pc|st|stuks|stuk|met|van|elk|x|en|per|pack|tripack|bipack|nieuw|new|geel|yellow)\b|\d+|[()\-–,|/]/gi;
+const NOISE = /\b(padel|padelballen|padelbal|ballen|balls?|bal|gasgevulde|drukloze|koker|kokers|doos|omdoos|blik|blikken|can|cans|canisters?|tube|tubes|pc|st|stuks|stuk|met|van|elk|x|en|per|pack|tripack|bipack|duo|trio|set|nieuw|new|geel|yellow|officiele|officiële|official|world|tour|wpt|of|a|à|the|totaal|snelle|duurzame|premium|kwaliteit)\b|[()\-–,|/®™]/gi;
+// Modelnaam uit een feedtitel: alleen het stuk voor de eerste " - " of "(", zonder merk, aantallen en vulwoorden.
+const modelFromTitle = (title, brand) => {
+  const head = title.split(/\s[-–|]\s|\(|,|\s-\s?|\s?-\s/)[0];
+  return head
+    .replace(new RegExp(brand.replace(/\s+/g, "\\s*"), "i"), " ")
+    .replace(/\d+\s*[x×*]\s*\d+\w*|\b\d+\s*(ballen|balls?|stuks|st|blikken|kokers|tubes|cans|pack)\b|\b\d+-?ball\b/gi, " ")
+    .replace(NOISE, " ").replace(/\s+/g, " ").trim().replace(/^(\d+\s+)+/, "")
+    .replace(/\b\w/g, (c) => c.toUpperCase());
+};
 const unmatched = [];
 for (const [shop, data] of Object.entries(feedData.feeds)) {
   for (const o of data.offers ?? []) {
@@ -63,9 +72,10 @@ for (const [shop, data] of Object.entries(feedData.feeds)) {
     const candidates = [...products.values()].filter((p) => p.brand === brand && t.includes(norm(p.model))).sort((a, b) => b.model.length - a.model.length);
     let prod = candidates[0];
     if (!prod) {
-      const model = o.title.replace(new RegExp(brand.replace(/\s+/g, "\\s*"), "i"), "").replace(NOISE, " ").replace(/\s+/g, " ").trim();
-      if (!model) { unmatched.push(o.title); continue; }
-      prod = addProduct(brand, model.replace(/\b\w/g, (c) => c.toUpperCase()));
+      const model = modelFromTitle(o.title, brand);
+      // Te vage of te lange namen niet als nieuw product toevoegen; die komen in de lijst "niet herkend".
+      if (!model || model.length < 3 || model.split(" ").length > 3) { unmatched.push(o.title); continue; }
+      prod = addProduct(brand, model);
     }
     offers.push({ productId: prod.id, shop, packBalls: o.packBalls, price: o.price, fromPrice: o.fromPrice && o.fromPrice > o.price ? o.fromPrice : null, inStock: o.inStock, url: o.url, updated: o.updated });
   }

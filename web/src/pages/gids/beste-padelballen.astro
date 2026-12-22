@@ -6,7 +6,7 @@ import { products, bestOffer, euro, url, formatDate, lastUpdated, shopById } fro
 
 const ranked = products.map((p) => ({ p, b: bestOffer(p.id) })).sort((a, b) => a.b.perBall - b.b.perBall);
 const cheapest = ranked[0];
-const wedstrijd = ["head-pro-s", "bullpadel-premium-pro", "wilson-premier-padel", "adidas-speed-rx", "babolat-ace", "bullpadel-next-pro"]
+const wedstrijd = ["head-pro-s-plus", "bullpadel-premium-pro", "wilson-premier-padel", "adidas-speed-rx", "babolat-ace", "bullpadel-next-pro"]
   .map((s) => ranked.find((r) => r.p.slug === s)).filter(Boolean) as typeof ranked;
 const bestValue = [...wedstrijd].sort((a, b) => a.b.perBall - b.b.perBall)[0];
 ---
