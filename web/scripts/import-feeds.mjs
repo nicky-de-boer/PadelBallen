@@ -91,7 +91,38 @@ async function fetchBol(feed) {
   }));
 }
 
-const parsers = { daisycon: parseDaisycon };
+// TradeTracker: productfeed-URL uit het publisher-dashboard (Materiaal → Productfeeds), XML-formaat.
+// Ondersteunt zowel "xml-v2" (<URL>, <images>, <properties>) als de oudere variant (<productURL>, <imageURL>).
+const decode = (s) => s
+  .replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, "$1")
+  .replace(/<[^>]+>/g, " ").replace(/\s+/g, " ")
+  .replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&quot;/g, '"').replace(/&#0?39;|&apos;/g, "'")
+  .replace(/&#(\d+);/g, (_, n) => String.fromCharCode(+n)).replace(/&amp;/g, "&").trim();
+const tag = (xml, name) => { const m = xml.match(new RegExp(`<${name}(?:\\s[^>]*)?>([\\s\\S]*?)</${name}>`, "i")); return m ? decode(m[1]) : ""; };
+const prop = (xml, name) => {
+  const m = xml.match(new RegExp(`<property[^>]*name="${name}"[^>]*>([\\s\\S]*?)</property>`, "i"));
+  return m ? decode(m[1].replace(/<\/?value>/gi, "")) : tag(xml, name);
+};
+
+export function parseTradeTracker(text) {
+  return [...text.matchAll(/<product\b[^>]*>([\s\S]*?)<\/product>/gi)].map(([, x]) => {
+    const stock = (prop(x, "stock") || prop(x, "availability") || prop(x, "deliveryTime")).toLowerCase();
+    return {
+      title: tag(x, "name"),
+      brand: prop(x, "brand"),
+      description: tag(x, "description"),
+      category: tag(x, "categories") || tag(x, "categoryPath") || tag(x, "category"),
+      price: Number(tag(x, "price").replace(",", ".")),
+      fromPrice: Number((prop(x, "fromPrice") || prop(x, "oldPrice")).replace(",", ".")) || null,
+      inStock: !/^(0|false|no|nee|out|niet|uitverkocht)/.test(stock),
+      url: tag(x, "URL") || tag(x, "productURL"),
+      image: tag(x, "image") || tag(x, "imageURL") || null,
+      ean: prop(x, "EAN") || prop(x, "ean") || null,
+    };
+  });
+}
+
+const parsers = { daisycon: (text) => parseDaisycon(JSON.parse(text)), tradetracker: parseTradeTracker };
 const fetchers = { bol: fetchBol };
 
 if (import.meta.url === `file://${process.argv[1]}`) await main();
@@ -108,7 +139,7 @@ for (const feed of feeds) {
     } else {
       const res = await fetch(feed.url, { headers: { "user-agent": "padelballen-importer" } });
       if (!res.ok || res.status === 204) throw new Error(`HTTP ${res.status}`);
-      items = parsers[feed.network](await res.json());
+      items = parsers[feed.network](await res.text());
     }
     const offers = [];
     let skipped = 0;
