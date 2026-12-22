@@ -1,0 +1,74 @@
+{
+  "_bron": "Snelheid: naam of padelradar.io/en/best-padel-balls. FIP: FIP Game Ball Certification (padelfip.com, 2024) en padelradar.io. Alleen ingevuld waar een bron is.",
+  "head-pro-s-plus": {
+    "speed": "snel",
+    "fip": true
+  },
+  "head-pro-plus": {
+    "speed": "gemiddeld",
+    "fip": true
+  },
+  "head-pro-s": {
+    "speed": "snel",
+    "fip": true
+  },
+  "head-pro": {
+    "speed": "gemiddeld",
+    "fip": true
+  },
+  "head-one": {
+    "fip": true
+  },
+  "bullpadel-premium-pro": {
+    "speed": "snel",
+    "fip": true
+  },
+  "bullpadel-next-pro": {
+    "speed": "snel",
+    "fip": true
+  },
+  "bullpadel-next": {
+    "fip": true
+  },
+  "wilson-premier-padel-speed": {
+    "speed": "snel",
+    "fip": true
+  },
+  "wilson-premier-padel": {
+    "speed": "langzaam",
+    "fip": true
+  },
+  "wilson-x3": {
+    "fip": true
+  },
+  "adidas-speed-rx": {
+    "speed": "snel",
+    "fip": true
+  },
+  "babolat-ace": {
+    "fip": true
+  },
+  "babolat-court": {
+    "fip": true
+  },
+  "dunlop-pro": {
+    "speed": "gemiddeld",
+    "fip": true
+  },
+  "dunlop-fort": {
+    "fip": true
+  },
+  "dunlop-team": {
+    "speed": "gemiddeld",
+    "fip": false
+  },
+  "siux-neo": {
+    "fip": true
+  },
+  "kuikma-pb-speed": {
+    "speed": "snel"
+  },
+  "drop-shot-speed-pro": {
+    "speed": "snel"
+  }
+}

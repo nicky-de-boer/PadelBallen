@@ -70,3 +70,24 @@ export const articles = [
   { slug: "padelballen-voor-beginners", title: "Padelballen voor beginners: waar let je op?", intro: "Net begonnen met padel? Zo kies je ballen die lang meegaan zonder dat je te veel betaalt." },
   { slug: "drukloze-padelballen", title: "Drukloze padelballen: wanneer zijn ze slim?", intro: "Wat is het verschil met gasgevulde ballen en voor wie zijn drukloze ballen een goede keuze?" },
 ];
+
+// Verzendkosten voor één bestelling van dit bedrag. null = onbekend.
+export const shipFor = (shopId: string, price: number): number | null => {
+  const s = shopById.get(shopId)?.shipping;
+  if (!s) return null;
+  if (s.freeFrom != null && price >= s.freeFrom) return 0;
+  return s.cost ?? null;
+};
+
+export const speedLabel: Record<string, string> = { snel: "Snel", gemiddeld: "Gemiddeld", langzaam: "Langzaam" };
+
+// Goedkoopste losse kokers (één per bal), voor de top 5 op de homepage.
+export const cheapestTubes = (n = 5) => {
+  const seen = new Set<string>();
+  return offers
+    .filter((o) => o.packKind === "koker" && o.inStock)
+    .sort((a, b) => a.price - b.price)
+    .filter((o) => (seen.has(o.productId) ? false : (seen.add(o.productId), true)))
+    .slice(0, n)
+    .map((o) => ({ o, p: products.find((p) => p.id === o.productId)! }));
+};

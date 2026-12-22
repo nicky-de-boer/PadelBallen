@@ -3,24 +3,40 @@
     "id": "decathlon",
     "name": "Decathlon",
     "color": "#0082c3",
-    "url": "https://www.decathlon.nl/sporten/padel/padelballen"
+    "url": "https://www.decathlon.nl/sporten/padel/padelballen",
+    "shipping": {
+      "cost": 3.95,
+      "freeFrom": null
+    }
   },
   {
     "id": "padelshop",
     "name": "Padelshop.com",
     "color": "#111827",
-    "url": "https://padelshop.com/nl"
+    "url": "https://padelshop.com/nl",
+    "shipping": {
+      "cost": null,
+      "freeFrom": 75
+    }
   },
   {
     "id": "padelreference",
     "name": "Padel Reference",
     "color": "#e4572e",
-    "url": "https://www.padelreference.com/nl"
+    "url": "https://www.padelreference.com/nl",
+    "shipping": {
+      "cost": null,
+      "freeFrom": null
+    }
   },
   {
     "id": "bol",
     "name": "bol",
     "color": "#0000a4",
-    "url": null
+    "url": null,
+    "shipping": {
+      "cost": 2.99,
+      "freeFrom": 25
+    }
   }
 ]
