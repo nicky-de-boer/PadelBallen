@@ -1,0 +1,18 @@
+---
+import Landing from "../components/Landing.astro";
+import { listFor, euro } from "../lib/data";
+const rows = listFor((o) => true, (p) => p.speed === "snel");
+const top = rows[0];
+const faq = [
+  { q: "Wat zijn snelle padelballen?", a: "Snelle (speed) padelballen hebben iets meer druk en een levendiger vilt. Ze stuiteren hoger en schieten sneller van je racket. Ze zijn populair bij gevorderde spelers en in wedstrijden." },
+  { q: "Wat is de snelste padelbal?", a: "Bekende snelle ballen zijn de Head Pro S+, Bullpadel Next Pro, Wilson Premier Padel Speed en Adidas Speed RX. Welke het snelst voelt, hangt ook af van de baan, de temperatuur en hoe lang de koker open is." },
+  { q: "Zijn snelle ballen geschikt voor beginners?", a: "Beginners hebben meestal meer aan een gemiddelde of langzamere bal, omdat je daarmee meer tijd en controle hebt. Speel je al wat langer en wil je meer tempo, dan is een speed-bal een goede keuze." },
+  { q: "Wat zijn de goedkoopste snelle padelballen?", a: `Op dit moment is de ${top.p.name} de voordeligste snelle bal, vanaf ${euro(top.best.perBall)} per bal.` },
+];
+---
+<Landing slug="snelle-padelballen" h1="Snelle padelballen" metaTitle={`Snelle padelballen vergelijken: vanaf ${euro(top.best.perBall)} per bal | Padelbalaanbiedingen`} description={`Speed-padelballen van Head, Bullpadel, Wilson en Adidas vergeleken. De goedkoopste snelle bal kost nu ${euro(top.best.perBall)} per bal.`} rows={rows} faq={faq}>
+  <Fragment slot="intro"><p>Snelle padelballen geven meer tempo en een hogere stuit. Hieronder vind je alle speed-ballen die we vergelijken. De voordeligste is nu de <b>{top.p.name}</b> voor <b>{euro(top.best.perBall)} per bal</b>.</p></Fragment>
+  <h2>Snel, gemiddeld of langzaam?</h2>
+  <p>Fabrikanten maken vaak twee versies van hun topbal: een snelle (speed) en een gecontroleerde variant. De snelle versie heeft wat meer druk en voelt explosiever. Op warme dagen en hooggelegen banen stuiteren alle ballen al sneller; dan kan een gemiddelde bal prettiger zijn.</p>
+  <p>Twijfel je? Koop eerst een losse koker van twee verschillende ballen en speel ze tegen elkaar uit. Daarna weet je welke bal bij je past en kun je voordelig een doos kopen.</p>
+</Landing>

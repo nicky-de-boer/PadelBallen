@@ -1,0 +1,64 @@
+---
+// Sjabloon voor zoekwoordpagina's: titel, intro, actuele lijst, uitleg, FAQ en links naar verwante pagina's.
+import Base from "../layouts/Base.astro";
+import ProductCard from "./ProductCard.astro";
+import { url, euro, formatDate, lastUpdated, landings, type Product, type Offer } from "../lib/data";
+interface Props {
+  slug: string;
+  h1: string;
+  metaTitle: string;
+  description: string;
+  rows: { p: Product; best: Offer; all: Offer[] }[];
+  faq: { q: string; a: string }[];
+  listTitle?: string;
+}
+const { slug, h1, metaTitle, description, rows, faq, listTitle } = Astro.props;
+const page = new URL(url(`/${slug}`), Astro.site).href;
+const jsonld = [
+  {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    name: h1,
+    itemListElement: rows.slice(0, 10).map((r, i) => ({ "@type": "ListItem", position: i + 1, url: new URL(url(`/bal/${r.p.slug}`), Astro.site).href, name: r.p.name })),
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: faq.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      { "@type": "ListItem", position: 1, name: "Padelballen", item: new URL(url("/"), Astro.site).href },
+      { "@type": "ListItem", position: 2, name: h1, item: page },
+    ],
+  },
+];
+---
+<Base title={metaTitle} description={description} jsonld={jsonld}>
+  <div class="wrap landing">
+    <div class="crumbs"><a href={url("/")}>Padelballen</a> › {h1}</div>
+    <h1>{h1}</h1>
+    <div class="lead"><slot name="intro" /></div>
+    <p class="oos">Prijzen gecontroleerd op {formatDate(lastUpdated)}. Gesorteerd op de laagste prijs per bal.</p>
+
+    <h2 class="listh">{listTitle ?? `${rows.length} ${rows.length === 1 ? "bal" : "ballen"}`}</h2>
+    <div class="results">
+      {rows.map((r, i) => <ProductCard p={r.p} best={r.best} all={r.all} isBest={i === 0} />)}
+    </div>
+
+    <div class="article landing-body">
+      <slot />
+      <h2 id="faq">Veelgestelde vragen</h2>
+      {faq.map((f) => <details class="faq"><summary>{f.q}</summary><p>{f.a}</p></details>)}
+
+      <h2>Meer vergelijken</h2>
+      <div class="chips">
+        {landings.filter((l) => l.slug !== slug).map((l) => <a class="chip" href={url(`/${l.slug}`)}>{l.label}</a>)}
+        <a class="chip" href={url("/koopgids")}>Koopgids</a>
+        <a class="chip" href={url("/merken")}>Alle merken</a>
+      </div>
+    </div>
+  </div>
+</Base>
