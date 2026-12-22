@@ -1,0 +1,18 @@
+---
+import Landing from "../components/Landing.astro";
+import { listFor, euro } from "../lib/data";
+const rows = listFor((o) => true, (p) => p.fip === true);
+const top = rows[0];
+const faq = [
+  { q: "Wat betekent FIP-goedgekeurd?", a: "De International Padel Federation (FIP) test ballen op onder meer gewicht, diameter en stuit. Ballen die aan de eisen voldoen, mogen in officiële toernooien gebruikt worden." },
+  { q: "Welke ballen worden in Premier Padel gebruikt?", a: "Wilson is de officiële balleverancier van Premier Padel, met de Wilson Premier Padel en de Premier Padel Speed. In nationale competities wordt vaak een bal van een sponsor van de bond gebruikt." },
+  { q: "Heb ik een toernooibal nodig voor competitie?", a: "Voor officiële wedstrijden schrijft de organisatie meestal de bal voor. Voor training en vriendschappelijke potjes kun je elke bal gebruiken die je prettig vindt." },
+  { q: "Wat is de goedkoopste FIP-goedgekeurde bal?", a: `Op dit moment is de ${top.p.name} de voordeligste goedgekeurde toernooibal, vanaf ${euro(top.best.perBall)} per bal.` },
+];
+---
+<Landing slug="toernooiballen" h1="Toernooiballen: FIP-goedgekeurde padelballen" metaTitle={`FIP-goedgekeurde padelballen (toernooibal) vanaf ${euro(top.best.perBall)} | Padelbalaanbiedingen`} description={`${rows.length} officieel goedgekeurde toernooiballen vergeleken. De goedkoopste FIP-bal kost nu ${euro(top.best.perBall)} per bal.`} rows={rows} faq={faq}>
+  <Fragment slot="intro"><p>Deze padelballen zijn goedgekeurd door de internationale padelbond (FIP) en mogen in officiële toernooien gebruikt worden. De goedkoopste is nu de <b>{top.p.name}</b> voor <b>{euro(top.best.perBall)} per bal</b>.</p></Fragment>
+  <h2>Waarom een goedgekeurde bal?</h2>
+  <p>Een goedgekeurde bal heeft een vaste stuit, gewicht en grootte. Train je met dezelfde bal als waarmee je wedstrijden speelt, dan hoef je op de dag zelf niet te wennen. Ook voor clubs is het fijn: iedereen speelt met hetzelfde gevoel.</p>
+  <p>Bron: de lijst met gecertificeerde ballen van de FIP en informatie van de fabrikanten. Twijfel je over een specifieke competitie? Kijk dan in het reglement welke bal verplicht is.</p>
+</Landing>

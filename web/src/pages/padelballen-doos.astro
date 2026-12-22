@@ -1,0 +1,20 @@
+---
+import Landing from "../components/Landing.astro";
+import { listFor, euro, shopById, cheapestPerKind } from "../lib/data";
+const rows = listFor((o) => o.packKind === "doos");
+const top = rows[0];
+const koker = cheapestPerKind("koker"), doos = cheapestPerKind("doos");
+const saving = koker && doos ? Math.round((1 - doos / koker) * 100) : null;
+const faq = [
+  { q: "Hoeveel ballen zitten er in een doos padelballen?", a: "Een standaard doos bevat 24 kokers van 3 ballen, dus 72 ballen. Sommige merken verkopen ook kleinere dozen van 12 of 18 kokers." },
+  { q: "Wat kost een doos padelballen?", a: `Een doos kost nu vanaf ${euro(top.best.price)} (${top.p.name} bij ${shopById.get(top.best.shop)!.name}). Dat is ${euro(top.best.perBall)} per bal.` },
+  { q: "Is een doos padelballen goedkoper dan losse kokers?", a: saving ? `Ja. Per bal betaal je in een doos nu vanaf ${euro(doos!)}, tegen ${euro(koker!)} in een losse koker. Dat scheelt tot ${saving}%.` : "Meestal wel: per bal is een doos vaak een stuk goedkoper dan losse kokers." },
+  { q: "Hoe lang blijven ongeopende padelballen goed?", a: "Gasgevulde ballen in een dichte koker blijven maanden goed, maar verliezen langzaam wat druk. Koop daarom niet meer dan je in een half jaar tot een jaar gebruikt, en bewaar de doos koel en droog." },
+];
+---
+<Landing slug="padelballen-doos" h1="Padelballen per doos" metaTitle={`Doos padelballen kopen: vanaf ${euro(top.best.price)} (72 ballen) | Padelbalaanbiedingen`} description={`Vergelijk dozen padelballen (24 kokers, 72 ballen). Nu vanaf ${euro(top.best.perBall)} per bal, ${rows.length} dozen vergeleken.`} rows={rows} faq={faq} listTitle={`${rows.length} dozen vergeleken`}>
+  <Fragment slot="intro"><p>Een doos padelballen is de voordeligste manier om ballen te kopen. We vergelijken {rows.length} dozen van 72 ballen. De goedkoopste is nu de <b>{top.p.name}</b> voor <b>{euro(top.best.price)}</b>, dat is <b>{euro(top.best.perBall)} per bal</b>.</p></Fragment>
+  <h2>Voor wie is een doos handig?</h2>
+  <p>Speel je één of meer keer per week, dan gaat een doos snel op. Ook voor clubs, trainers en vaste speelgroepen is het slim: deel een doos met je speelpartners en je betaalt allemaal de laagste prijs per bal.</p>
+  <p>Speel je af en toe? Dan is een multipack van 3 of 4 kokers vaak handiger. Ongeopende ballen verliezen na een paar maanden namelijk ook wat druk.</p>
+</Landing>

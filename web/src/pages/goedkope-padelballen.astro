@@ -1,0 +1,19 @@
+---
+import Landing from "../components/Landing.astro";
+import { listFor, euro, shopById, cheapestPerKind } from "../lib/data";
+const rows = listFor((o) => o.inStock);
+const top = rows[0];
+const koker = cheapestPerKind("koker"), multi = cheapestPerKind("multipack"), doos = cheapestPerKind("doos");
+const faq = [
+  { q: "Wat zijn de goedkoopste padelballen?", a: `Op dit moment is de ${top.p.name} het voordeligst: vanaf ${euro(top.best.perBall)} per bal (${top.best.packLabel.toLowerCase()} bij ${shopById.get(top.best.shop)!.name}). De lijst op deze pagina wordt elke dag bijgewerkt.` },
+  { q: "Hoeveel kost een padelbal gemiddeld?", a: `In een losse koker betaal je nu vanaf ${koker ? euro(koker) : "–"} per bal, in een multipack vanaf ${multi ? euro(multi) : "–"} en in een doos vanaf ${doos ? euro(doos) : "–"}. Topballen kosten in een losse koker vaak € 2 tot € 3 per bal.` },
+  { q: "Zijn goedkope padelballen slechter?", a: "Niet per se. Goedkopere club- en trainingsballen stuiteren goed, maar verliezen vaak iets sneller hun druk dan wedstrijdballen. Voor recreatief spelen en trainen merk je het verschil nauwelijks." },
+  { q: "Hoe bespaar ik het meest op padelballen?", a: "Koop meerdere kokers tegelijk of een doos, deel een doos met je vaste speelpartners en zet bij het vergelijken de verzendkosten aan. Bij één koker kunnen verzendkosten de prijs per bal flink verhogen." },
+];
+---
+<Landing slug="goedkope-padelballen" h1="Goedkope padelballen" metaTitle={`Goedkope padelballen: vanaf ${euro(top.best.perBall)} per bal | Padelbalaanbiedingen`} description={`De goedkoopste padelballen van dit moment, vergeleken per bal. Nu vanaf ${euro(top.best.perBall)} per bal bij Nederlandse webwinkels.`} rows={rows} faq={faq}>
+  <Fragment slot="intro"><p>Op zoek naar goedkope padelballen? Hieronder staan alle ballen die nu op voorraad zijn, gesorteerd op de laagste prijs per bal. De goedkoopste is nu de <b>{top.p.name}</b> voor <b>{euro(top.best.perBall)} per bal</b>.</p></Fragment>
+  <h2>Zo vind je de goedkoopste padelballen</h2>
+  <p>De prijs op het etiket zegt weinig: een koker heeft meestal 3 ballen, een multipack 6 tot 12 en een doos 72. Daarom rekenen we alles om naar de prijs per bal. Zo zie je direct dat een doos vaak de helft goedkoper is dan losse kokers.</p>
+  <p>Bestel je maar één koker, zet dan in het overzicht "Verzendkosten meerekenen" aan. Een winkel met een lage prijs maar hoge verzendkosten is dan ineens niet meer de goedkoopste.</p>
+</Landing>

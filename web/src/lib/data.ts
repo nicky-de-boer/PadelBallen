@@ -91,3 +91,23 @@ export const cheapestTubes = (n = 5) => {
     .slice(0, n)
     .map((o) => ({ o, p: products.find((p) => p.id === o.productId)! }));
 };
+
+// Lijst voor een zoekwoordpagina: per bal de goedkoopste aanbieding binnen een selectie.
+export const listFor = (keepOffer: (o: Offer) => boolean = () => true, keepProduct: (p: Product) => boolean = () => true) =>
+  products
+    .filter(keepProduct)
+    .map((p) => {
+      const all = offersFor(p.id).filter(keepOffer);
+      const best = all.find((o) => o.inStock) ?? all[0];
+      return { p, all, best };
+    })
+    .filter((r) => r.best)
+    .sort((a, b) => a.best.perBall - b.best.perBall);
+
+export const landings = [
+  { slug: "goedkope-padelballen", label: "Goedkope padelballen" },
+  { slug: "padelballen-doos", label: "Padelballen per doos" },
+  { slug: "snelle-padelballen", label: "Snelle padelballen" },
+  { slug: "toernooiballen", label: "Toernooiballen (FIP)" },
+  { slug: "padelballen-bol", label: "Padelballen bij bol" },
+];

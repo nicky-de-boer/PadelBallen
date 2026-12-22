@@ -234,3 +234,11 @@ details.faq p { margin: 8px 0 0; }
   .top5 li { grid-template-columns: 24px 1fr auto; }
   .top5 li svg, .top5 .t5shop, .top5 .btn { display: none; }
 }
+
+/* Zoekwoordpagina's */
+.landing { padding-top: 8px; }
+.landing h1 { font-size: clamp(28px, 4vw, 40px); font-weight: 850; margin: 4px 0 10px; }
+.landing .lead { max-width: 760px; font-size: 18px; color: var(--ink); }
+.landing .lead p { margin: 0 0 8px; }
+.landing .listh { font-size: 20px; margin: 22px 0 12px; }
+.landing-body { padding-top: 12px; }
