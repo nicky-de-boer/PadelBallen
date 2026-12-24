@@ -48,7 +48,7 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
       <div class="wrap">
         <div>
           <h4>Padelbalaanbiedingen.nl</h4>
-          <p>Wij vergelijken de prijzen van padelballen bij Nederlandse webwinkels. Prijzen laatst gecontroleerd op {formatDate(lastUpdated)}. De prijs bij de winkel is altijd leidend.</p>
+          <p>Wij vergelijken de prijzen van padelballen bij Nederlandse webwinkels. Bij elke prijs staat wanneer we hem voor het laatst hebben gecontroleerd. De prijs op de website van de winkel is leidend.</p>
         </div>
         <div>
           <h4>Vergelijken</h4>
@@ -71,5 +71,10 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
         </div>
       </div>
     </footer>
+    <script>
+    import { applyStale, refreshStaleCards } from "../lib/client";
+    applyStale();
+    refreshStaleCards();
+  </script>
   </body>
 </html>

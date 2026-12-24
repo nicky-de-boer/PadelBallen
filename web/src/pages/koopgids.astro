@@ -1,6 +1,7 @@
 ---
 import Base from "../layouts/Base.astro";
-import { offers, products, euro, url, formatDate, lastUpdated, brands, brandSlug, type PackKind } from "../lib/data";
+import PriceNote from "../components/PriceNote.astro";
+import { cheapestOfKind, offers, products, euro, url, formatDate, lastUpdated, formatChecked, brands, brandSlug, type PackKind } from "../lib/data";
 
 const cheapestFor = (k: PackKind) => {
   const os = offers.filter((o) => o.packKind === k && o.inStock);
@@ -9,6 +10,7 @@ const cheapestFor = (k: PackKind) => {
 const koker = cheapestFor("koker");
 const multi = cheapestFor("multipack");
 const doos = cheapestFor("doos");
+const kokerO = cheapestOfKind("koker"), multiO = cheapestOfKind("multipack"), doosO = cheapestOfKind("doos");
 
 const faq = [
   { q: "Hoe lang gaat een koker padelballen mee?", a: "Een geopende koker gasgevulde ballen verliest geleidelijk druk. Recreatieve spelers doen er meestal een paar speelsessies mee; wie veel of fanatiek speelt, merkt al na één of twee keer verschil. Open een koker daarom pas als je gaat spelen." },
@@ -40,12 +42,13 @@ const faq = [
     </nav>
 
     <h2 id="prijs">Wat kost een padelbal?</h2>
-    <p>We vergelijken {products.length} padelballen bij Nederlandse webwinkels. Dit zijn de laagste prijzen per bal op {formatDate(lastUpdated)}:</p>
+    <p>We vergelijken {products.length} padelballen bij Nederlandse webwinkels. Dit zijn de laagste prijzen per bal van dit moment:</p>
     <div class="pricebox tabular">
-      <div><small>Losse koker</small><b>{koker ? euro(koker) : "–"}</b></div>
-      <div><small>Multipack</small><b>{multi ? euro(multi) : "–"}</b></div>
-      <div><small>Doos</small><b>{doos ? euro(doos) : "–"}</b></div>
+      {([["Losse koker", kokerO], ["Multipack", multiO], ["Doos", doosO]] as const).map(([l, o]) => (
+        <div><small>{l}</small>{o ? <Fragment><b data-stale-at={o.staleAt} data-stale-text="–">{euro(o.perBall)}</b><small class="when" data-stale-at={o.staleAt}>{formatChecked(o.checkedAt, true)}</small></Fragment> : <b>–</b>}</div>
+      ))}
     </div>
+    <PriceNote />
     <p>Kijk dus niet alleen naar de prijs van een koker, maar naar wat één bal kost. Daar is <a href={url("/")}>de vergelijker</a> voor.</p>
 
     <h2 id="type">Gasgevuld of drukloos</h2>

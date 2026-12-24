@@ -1,0 +1,744 @@
+{
+ "version": 1,
+ "shop": "padelshop",
+ "lastCheck": "2026-12-14",
+ "checks": 1,
+ "series": {
+  "head-pro-s-plus|padelshop|72": {
+   "productId": "head-pro-s-plus",
+   "shop": "padelshop",
+   "packBalls": 72,
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "days": [
+    "2026-12-14"
+   ],
+   "segments": [
+    {
+     "from": "2026-12-14",
+     "to": "2026-12-14"
+    }
+   ],
+   "points": [
+    {
+     "t": "2026-12-14",
+     "price": 129.95,
+     "inStock": false
+    }
+   ]
+  },
+  "head-pro-plus|padelshop|72": {
+   "productId": "head-pro-plus",
+   "shop": "padelshop",
+   "packBalls": 72,
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "days": [
+    "2026-12-14"
+   ],
+   "segments": [
+    {
+     "from": "2026-12-14",
+     "to": "2026-12-14"
+    }
+   ],
+   "points": [
+    {
+     "t": "2026-12-14",
+     "price": 124.95,
+     "inStock": true
+    }
+   ]
+  },
+  "bullpadel-premium-pro|padelshop|3": {
+   "productId": "bullpadel-premium-pro",
+   "shop": "padelshop",
+   "packBalls": 3,
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "days": [
+    "2026-12-14"
+   ],
+   "segments": [
+    {
+     "from": "2026-12-14",
+     "to": "2026-12-14"
+    }
+   ],
+   "points": [
+    {
+     "t": "2026-12-14",
+     "price": 5.95,
+     "inStock": true
+    }
+   ]
+  },
+  "bullpadel-premium-pro|padelshop|9": {
+   "productId": "bullpadel-premium-pro",
+   "shop": "padelshop",
+   "packBalls": 9,
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "days": [
+    "2026-12-14"
+   ],
+   "segments": [
+    {
+     "from": "2026-12-14",
+     "to": "2026-12-14"
+    }
+   ],
+   "points": [
+    {
+     "t": "2026-12-14",
+     "price": 15.95,
+     "inStock": true
+    }
+   ]
+  },
+  "bullpadel-premium-pro|padelshop|72": {
+   "productId": "bullpadel-premium-pro",
+   "shop": "padelshop",
+   "packBalls": 72,
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "days": [
+    "2026-12-14"
+   ],
+   "segments": [
+    {
+     "from": "2026-12-14",
+     "to": "2026-12-14"
+    }
+   ],
+   "points": [
+    {
+     "t": "2026-12-14",
+     "price": 119.95,
+     "inStock": true
+    }
+   ]
+  },
+  "bullpadel-next-pro|padelshop|9": {
+   "productId": "bullpadel-next-pro",
+   "shop": "padelshop",
+   "packBalls": 9,
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "days": [
+    "2026-12-14"
+   ],
+   "segments": [
+    {
+     "from": "2026-12-14",
+     "to": "2026-12-14"
+    }
+   ],
+   "points": [
+    {
+     "t": "2026-12-14",
+     "price": 18.95,
+     "inStock": true
+    }
+   ]
+  },
+  "bullpadel-next|padelshop|3": {
+   "productId": "bullpadel-next",
+   "shop": "padelshop",
+   "packBalls": 3,
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "days": [
+    "2026-12-14"
+   ],
+   "segments": [
+    {
+     "from": "2026-12-14",
+     "to": "2026-12-14"
+    }
+   ],
+   "points": [
+    {
+     "t": "2026-12-14",
+     "price": 5.5,
+     "inStock": true
+    }
+   ]
+  },
+  "bullpadel-next|padelshop|9": {
+   "productId": "bullpadel-next",
+   "shop": "padelshop",
+   "packBalls": 9,
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "days": [
+    "2026-12-14"
+   ],
+   "segments": [
+    {
+     "from": "2026-12-14",
+     "to": "2026-12-14"
+    }
+   ],
+   "points": [
+    {
+     "t": "2026-12-14",
+     "price": 14.95,
+     "inStock": true
+    }
+   ]
+  },
+  "wilson-premier-padel|padelshop|3": {
+   "productId": "wilson-premier-padel",
+   "shop": "padelshop",
+   "packBalls": 3,
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "days": [
+    "2026-12-14"
+   ],
+   "segments": [
+    {
+     "from": "2026-12-14",
+     "to": "2026-12-14"
+    }
+   ],
+   "points": [
+    {
+     "t": "2026-12-14",
+     "price": 7.95,
+     "inStock": true
+    }
+   ]
+  },
+  "adidas-speed-rx|padelshop|3": {
+   "productId": "adidas-speed-rx",
+   "shop": "padelshop",
+   "packBalls": 3,
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "days": [
+    "2026-12-14"
+   ],
+   "segments": [
+    {
+     "from": "2026-12-14",
+     "to": "2026-12-14"
+    }
+   ],
+   "points": [
+    {
+     "t": "2026-12-14",
+     "price": 6.95,
+     "inStock": true
+    }
+   ]
+  },
+  "adidas-speed-rx|padelshop|9": {
+   "productId": "adidas-speed-rx",
+   "shop": "padelshop",
+   "packBalls": 9,
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "days": [
+    "2026-12-14"
+   ],
+   "segments": [
+    {
+     "from": "2026-12-14",
+     "to": "2026-12-14"
+    }
+   ],
+   "points": [
+    {
+     "t": "2026-12-14",
+     "price": 18.95,
+     "inStock": true
+    }
+   ]
+  },
+  "adidas-speed-rx|padelshop|72": {
+   "productId": "adidas-speed-rx",
+   "shop": "padelshop",
+   "packBalls": 72,
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "days": [
+    "2026-12-14"
+   ],
+   "segments": [
+    {
+     "from": "2026-12-14",
+     "to": "2026-12-14"
+    }
+   ],
+   "points": [
+    {
+     "t": "2026-12-14",
+     "price": 139.95,
+     "inStock": false
+    }
+   ]
+  },
+  "babolat-ace|padelshop|3": {
+   "productId": "babolat-ace",
+   "shop": "padelshop",
+   "packBalls": 3,
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "days": [
+    "2026-12-14"
+   ],
+   "segments": [
+    {
+     "from": "2026-12-14",
+     "to": "2026-12-14"
+    }
+   ],
+   "points": [
+    {
+     "t": "2026-12-14",
+     "price": 6.95,
+     "inStock": true
+    }
+   ]
+  },
+  "babolat-ace|padelshop|9": {
+   "productId": "babolat-ace",
+   "shop": "padelshop",
+   "packBalls": 9,
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "days": [
+    "2026-12-14"
+   ],
+   "segments": [
+    {
+     "from": "2026-12-14",
+     "to": "2026-12-14"
+    }
+   ],
+   "points": [
+    {
+     "t": "2026-12-14",
+     "price": 15.95,
+     "inStock": true
+    }
+   ]
+  },
+  "babolat-ace|padelshop|72": {
+   "productId": "babolat-ace",
+   "shop": "padelshop",
+   "packBalls": 72,
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "days": [
+    "2026-12-14"
+   ],
+   "segments": [
+    {
+     "from": "2026-12-14",
+     "to": "2026-12-14"
+    }
+   ],
+   "points": [
+    {
+     "t": "2026-12-14",
+     "price": 129.95,
+     "inStock": true
+    }
+   ]
+  },
+  "babolat-court|padelshop|3": {
+   "productId": "babolat-court",
+   "shop": "padelshop",
+   "packBalls": 3,
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "days": [
+    "2026-12-14"
+   ],
+   "segments": [
+    {
+     "from": "2026-12-14",
+     "to": "2026-12-14"
+    }
+   ],
+   "points": [
+    {
+     "t": "2026-12-14",
+     "price": 4.95,
+     "inStock": true
+    }
+   ]
+  },
+  "babolat-court|padelshop|9": {
+   "productId": "babolat-court",
+   "shop": "padelshop",
+   "packBalls": 9,
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "days": [
+    "2026-12-14"
+   ],
+   "segments": [
+    {
+     "from": "2026-12-14",
+     "to": "2026-12-14"
+    }
+   ],
+   "points": [
+    {
+     "t": "2026-12-14",
+     "price": 14.95,
+     "inStock": true
+    }
+   ]
+  },
+  "babolat-court|padelshop|72": {
+   "productId": "babolat-court",
+   "shop": "padelshop",
+   "packBalls": 72,
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "days": [
+    "2026-12-14"
+   ],
+   "segments": [
+    {
+     "from": "2026-12-14",
+     "to": "2026-12-14"
+    }
+   ],
+   "points": [
+    {
+     "t": "2026-12-14",
+     "price": 109.95,
+     "inStock": false
+    }
+   ]
+  },
+  "dunlop-pro|padelshop|3": {
+   "productId": "dunlop-pro",
+   "shop": "padelshop",
+   "packBalls": 3,
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "days": [
+    "2026-12-14"
+   ],
+   "segments": [
+    {
+     "from": "2026-12-14",
+     "to": "2026-12-14"
+    }
+   ],
+   "points": [
+    {
+     "t": "2026-12-14",
+     "price": 5.95,
+     "inStock": true
+    }
+   ]
+  },
+  "dunlop-pro|padelshop|9": {
+   "productId": "dunlop-pro",
+   "shop": "padelshop",
+   "packBalls": 9,
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "days": [
+    "2026-12-14"
+   ],
+   "segments": [
+    {
+     "from": "2026-12-14",
+     "to": "2026-12-14"
+    }
+   ],
+   "points": [
+    {
+     "t": "2026-12-14",
+     "price": 15.95,
+     "inStock": true
+    }
+   ]
+  },
+  "dunlop-pro|padelshop|72": {
+   "productId": "dunlop-pro",
+   "shop": "padelshop",
+   "packBalls": 72,
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "days": [
+    "2026-12-14"
+   ],
+   "segments": [
+    {
+     "from": "2026-12-14",
+     "to": "2026-12-14"
+    }
+   ],
+   "points": [
+    {
+     "t": "2026-12-14",
+     "price": 129.95,
+     "inStock": true
+    }
+   ]
+  },
+  "dunlop-fort|padelshop|3": {
+   "productId": "dunlop-fort",
+   "shop": "padelshop",
+   "packBalls": 3,
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "days": [
+    "2026-12-14"
+   ],
+   "segments": [
+    {
+     "from": "2026-12-14",
+     "to": "2026-12-14"
+    }
+   ],
+   "points": [
+    {
+     "t": "2026-12-14",
+     "price": 8.95,
+     "inStock": true
+    }
+   ]
+  },
+  "dunlop-fort|padelshop|9": {
+   "productId": "dunlop-fort",
+   "shop": "padelshop",
+   "packBalls": 9,
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "days": [
+    "2026-12-14"
+   ],
+   "segments": [
+    {
+     "from": "2026-12-14",
+     "to": "2026-12-14"
+    }
+   ],
+   "points": [
+    {
+     "t": "2026-12-14",
+     "price": 19.95,
+     "inStock": true
+    }
+   ]
+  },
+  "dunlop-fort|padelshop|72": {
+   "productId": "dunlop-fort",
+   "shop": "padelshop",
+   "packBalls": 72,
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "days": [
+    "2026-12-14"
+   ],
+   "segments": [
+    {
+     "from": "2026-12-14",
+     "to": "2026-12-14"
+    }
+   ],
+   "points": [
+    {
+     "t": "2026-12-14",
+     "price": 134.95,
+     "inStock": true
+    }
+   ]
+  },
+  "black-crown-pro|padelshop|9": {
+   "productId": "black-crown-pro",
+   "shop": "padelshop",
+   "packBalls": 9,
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "days": [
+    "2026-12-14"
+   ],
+   "segments": [
+    {
+     "from": "2026-12-14",
+     "to": "2026-12-14"
+    }
+   ],
+   "points": [
+    {
+     "t": "2026-12-14",
+     "price": 15.95,
+     "inStock": true
+    }
+   ]
+  },
+  "black-crown-pro|padelshop|72": {
+   "productId": "black-crown-pro",
+   "shop": "padelshop",
+   "packBalls": 72,
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "days": [
+    "2026-12-14"
+   ],
+   "segments": [
+    {
+     "from": "2026-12-14",
+     "to": "2026-12-14"
+    }
+   ],
+   "points": [
+    {
+     "t": "2026-12-14",
+     "price": 99.95,
+     "inStock": true
+    }
+   ]
+  },
+  "black-crown-one|padelshop|3": {
+   "productId": "black-crown-one",
+   "shop": "padelshop",
+   "packBalls": 3,
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "days": [
+    "2026-12-14"
+   ],
+   "segments": [
+    {
+     "from": "2026-12-14",
+     "to": "2026-12-14"
+    }
+   ],
+   "points": [
+    {
+     "t": "2026-12-14",
+     "price": 5.45,
+     "inStock": true
+    }
+   ]
+  },
+  "black-crown-one|padelshop|9": {
+   "productId": "black-crown-one",
+   "shop": "padelshop",
+   "packBalls": 9,
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "days": [
+    "2026-12-14"
+   ],
+   "segments": [
+    {
+     "from": "2026-12-14",
+     "to": "2026-12-14"
+    }
+   ],
+   "points": [
+    {
+     "t": "2026-12-14",
+     "price": 15.95,
+     "inStock": true
+    }
+   ]
+  },
+  "black-crown-one|padelshop|72": {
+   "productId": "black-crown-one",
+   "shop": "padelshop",
+   "packBalls": 72,
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "days": [
+    "2026-12-14"
+   ],
+   "segments": [
+    {
+     "from": "2026-12-14",
+     "to": "2026-12-14"
+    }
+   ],
+   "points": [
+    {
+     "t": "2026-12-14",
+     "price": 119.95,
+     "inStock": true
+    }
+   ]
+  },
+  "dunlop-eco|padelshop|3": {
+   "productId": "dunlop-eco",
+   "shop": "padelshop",
+   "packBalls": 3,
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "days": [
+    "2026-12-14"
+   ],
+   "segments": [
+    {
+     "from": "2026-12-14",
+     "to": "2026-12-14"
+    }
+   ],
+   "points": [
+    {
+     "t": "2026-12-14",
+     "price": 9.95,
+     "inStock": true
+    }
+   ]
+  },
+  "dunlop-eco|padelshop|9": {
+   "productId": "dunlop-eco",
+   "shop": "padelshop",
+   "packBalls": 9,
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "days": [
+    "2026-12-14"
+   ],
+   "segments": [
+    {
+     "from": "2026-12-14",
+     "to": "2026-12-14"
+    }
+   ],
+   "points": [
+    {
+     "t": "2026-12-14",
+     "price": 21.95,
+     "inStock": true
+    }
+   ]
+  },
+  "dunlop-eco|padelshop|72": {
+   "productId": "dunlop-eco",
+   "shop": "padelshop",
+   "packBalls": 72,
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "days": [
+    "2026-12-14"
+   ],
+   "segments": [
+    {
+     "from": "2026-12-14",
+     "to": "2026-12-14"
+    }
+   ],
+   "points": [
+    {
+     "t": "2026-12-14",
+     "price": 129.95,
+     "inStock": false
+    }
+   ]
+  }
+ }
+}

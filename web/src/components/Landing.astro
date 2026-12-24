@@ -2,6 +2,7 @@
 // Sjabloon voor zoekwoordpagina's: titel, intro, actuele lijst, uitleg, FAQ en links naar verwante pagina's.
 import Base from "../layouts/Base.astro";
 import ProductCard from "./ProductCard.astro";
+import PriceNote from "./PriceNote.astro";
 import { url, euro, formatDate, lastUpdated, landings, type Product, type Offer } from "../lib/data";
 interface Props {
   slug: string;
@@ -41,12 +42,13 @@ const jsonld = [
     <div class="crumbs"><a href={url("/")}>Padelballen</a> › {h1}</div>
     <h1>{h1}</h1>
     <div class="lead"><slot name="intro" /></div>
-    <p class="oos">Prijzen gecontroleerd op {formatDate(lastUpdated)}. Gesorteerd op de laagste prijs per bal.</p>
+    <p class="oos">Gesorteerd op de laagste prijs per bal. Bij elke prijs staat wanneer we hem voor het laatst hebben gecontroleerd.</p>
 
     <h2 class="listh">{listTitle ?? `${rows.length} ${rows.length === 1 ? "bal" : "ballen"}`}</h2>
     <div class="results">
       {rows.map((r, i) => <ProductCard p={r.p} best={r.best} all={r.all} isBest={i === 0} />)}
     </div>
+    <PriceNote />
 
     <div class="article landing-body">
       <slot />

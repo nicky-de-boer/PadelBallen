@@ -19,6 +19,12 @@
     "shipping": {
       "cost": 2.99,
       "freeFrom": 25
-    }
+    },
+    "history": {
+      "store": true,
+      "show": false
+    },
+    "maxAgeHours": 24,
+    "refreshHours": 1
   }
 ]

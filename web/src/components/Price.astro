@@ -1,0 +1,10 @@
+---
+// Een concrete prijs in lopende tekst, met het moment van de laatste controle.
+// Wordt de prijs te oud (bol), dan vervangt de browser hem door "Bekijk actuele prijs bij ...".
+import { euro, formatChecked, staleText, type Offer } from "../lib/data";
+interface Props { o: Offer; field?: "perBall" | "price"; suffix?: string; date?: boolean; link?: boolean }
+const { o, field = "perBall", suffix = field === "perBall" ? " per bal" : "", date = true, link = true } = Astro.props;
+---
+{o.stale
+  ? (link ? <a class="stale-link" href={o.url} target="_blank" rel="sponsored nofollow noopener">{staleText(o.shop).toLowerCase()}</a> : <span class="stale-link">{staleText(o.shop).toLowerCase()}</span>)
+  : <span class="price-inline" data-stale-at={o.staleAt} data-stale-text={staleText(o.shop).toLowerCase()} data-stale-href={link ? o.url : undefined}><b class="tabular">{euro(o[field])}</b>{suffix}{date && <span class="when-inline"> (bijgewerkt {formatChecked(o.checkedAt, true)})</span>}</span>}

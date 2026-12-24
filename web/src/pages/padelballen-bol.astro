@@ -1,17 +1,18 @@
 ---
+import Price from "../components/Price.astro";
 import Landing from "../components/Landing.astro";
 import { listFor, euro, offers } from "../lib/data";
 const rows = listFor((o) => o.shop === "bol");
 const top = rows[0];
 const count = offers.filter((o) => o.shop === "bol").length;
 const faq = [
-  { q: "Wat kosten padelballen bij bol?", a: `Bij bol betaal je nu vanaf ${euro(top.best.perBall)} per bal (${top.p.name}, ${top.best.packLabel.toLowerCase()}). We vergelijken ${count} aanbiedingen van padelballen bij bol, elke dag bijgewerkt.` },
+  { q: "Wat kosten padelballen bij bol?", a: top ? `Bij bol betaal je nu vanaf ${euro(top.best.perBall)} per bal (${top.p.name}, ${top.best.packLabel.toLowerCase()}). We vergelijken ${count} aanbiedingen van padelballen bij bol en controleren de prijzen elk uur.` : "We hebben op dit moment geen actuele prijzen van bol. Kijk voor de actuele prijs op de website van bol." },
   { q: "Zijn padelballen bij bol goedkoper dan bij een padelwinkel?", a: "Dat verschilt per bal en verpakking. Losse kokers zijn bij bol soms duurder, maar multipacks en dozen zijn er vaak scherp geprijsd. Op de pagina van elke bal zie je de prijs bij bol naast die van andere winkels." },
   { q: "Wat zijn de verzendkosten bij bol?", a: "Bestellingen vanaf € 25 worden gratis verzonden. Daaronder rekent bol € 2,99 als bol zelf verzendt; bij veel partners van bol is verzending gratis." },
 ];
 ---
-<Landing slug="padelballen-bol" h1="Padelballen bij bol" metaTitle={`Padelballen bol: ${count} aanbiedingen vergeleken per bal | Padelbalaanbiedingen`} description={`Alle padelballen bij bol vergeleken op prijs per bal. Nu vanaf ${euro(top.best.perBall)} per bal, dagelijks bijgewerkt.`} rows={rows} faq={faq}>
-  <Fragment slot="intro"><p>Bol verkoopt veel padelballen, van losse kokers tot dozen van 72 ballen. Wij zetten ze op een rij en rekenen alles om naar de prijs per bal. De voordeligste bij bol is nu de <b>{top.p.name}</b> voor <b>{euro(top.best.perBall)} per bal</b>.</p></Fragment>
+<Landing slug="padelballen-bol" h1="Padelballen bij bol" metaTitle={top ? `Padelballen bol: ${count} aanbiedingen vergeleken per bal | Padelbalaanbiedingen` : "Padelballen bij bol vergelijken per bal | Padelbalaanbiedingen"} description={top ? `Alle padelballen bij bol vergeleken op prijs per bal. Nu vanaf ${euro(top.best.perBall)} per bal, elk uur gecontroleerd.` : "Padelballen bij bol vergeleken op prijs per bal, naast de prijzen van andere webwinkels."} rows={rows} faq={faq}>
+  <Fragment slot="intro"><p>Bol verkoopt veel padelballen, van losse kokers tot dozen van 72 ballen. Wij zetten ze op een rij en rekenen alles om naar de prijs per bal. {top ? <Fragment> De voordeligste bij bol is nu de <b>{top.p.name}</b> voor <Price o={top.best} />.</Fragment> : " We hebben op dit moment geen actuele prijzen van bol."}</p></Fragment>
   <h2>Bol of een padelwinkel?</h2>
   <p>Bij bol bestel je makkelijk en snel, vaak met levering de volgende dag. Gespecialiseerde padelwinkels hebben soms meer keus en scherpere dozenprijzen. Klik op een bal om de prijs bij bol te vergelijken met andere winkels.</p>
 </Landing>

@@ -242,3 +242,13 @@ details.faq p { margin: 8px 0 0; }
 .landing .lead p { margin: 0 0 8px; }
 .landing .listh { font-size: 20px; margin: 22px 0 12px; }
 .landing-body { padding-top: 12px; }
+
+/* Controlemoment en disclaimer bij prijzen */
+.when, .rowwhen, .t5when, .when-inline { color: var(--muted); font-size: 12px; font-weight: 500; }
+.when { display: block; margin-top: 2px; }
+.rowwhen, .t5when { display: block; }
+.price-note { color: var(--muted); font-size: 13px; margin: 12px 0 0; }
+.stalebox { margin: 6px 0; }
+.stale-link { font-weight: 700; color: var(--court); text-decoration: underline; }
+.pricebox small.when { display: block; }
+.top5 .t5price { text-align: right; line-height: 1.2; }

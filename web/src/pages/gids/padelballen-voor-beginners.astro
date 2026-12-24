@@ -1,7 +1,10 @@
 ---
 import Base from "../../layouts/Base.astro";
 import ArticleFooter from "../../components/ArticleFooter.astro";
-import { euro, url, cheapestPerKind, formatDate, lastUpdated } from "../../lib/data";
+import { euro, url, cheapestPerKind, cheapestOfKind, formatDate, lastUpdated, PRICE_NOTE } from "../../lib/data";
+import Price from "../../components/Price.astro";
+import PriceNote from "../../components/PriceNote.astro";
+const kokerO = cheapestOfKind("koker"), multiO = cheapestOfKind("multipack");
 const koker = cheapestPerKind("koker");
 const multi = cheapestPerKind("multipack");
 const faq = [
@@ -17,7 +20,7 @@ const faq = [
   <article class="wrap article">
     <div class="crumbs" style="padding-top:0"><a href={url("/")}>Padelballen</a> › <a href={url("/gids")}>Gidsen</a> › Beginners</div>
     <h1>Padelballen voor beginners: waar let je op?</h1>
-    <p class="muted">Prijzen bijgewerkt op {formatDate(lastUpdated)}</p>
+    <p class="muted">Bij elke prijs staat wanneer we hem voor het laatst hebben gecontroleerd. {PRICE_NOTE}</p>
     <p class="lead">Als beginner hoef je geen dure wedstrijdballen te kopen. Met een paar simpele keuzes speel je prima en betaal je veel minder per bal.</p>
 
     <h2>1. Kies gasgevulde ballen</h2>
@@ -27,7 +30,7 @@ const faq = [
     <p>Het verschil tussen een club- of teambal en een topbal merk je pas als je technisch sterker wordt. Begin met een betaalbare bal en kijk of je het verschil mist.</p>
 
     <h2>3. Koop per meerdere kokers</h2>
-    <p>Een losse koker kost nu vanaf <b>{koker ? euro(koker) : "–"} per bal</b>, een multipack vanaf <b>{multi ? euro(multi) : "–"} per bal</b>. Speel je regelmatig, dan bespaar je met een multipack meteen. Een hele doos is voor beginners vaak te veel: ook ongeopende ballen verliezen na een paar maanden wat druk.</p>
+    <p>Een losse koker kost nu vanaf {kokerO ? <Price o={kokerO} /> : "–"}, een multipack vanaf {multiO ? <Price o={multiO} /> : "–"}. Speel je regelmatig, dan bespaar je met een multipack meteen. Een hele doos is voor beginners vaak te veel: ook ongeopende ballen verliezen na een paar maanden wat druk.</p>
 
     <h2>4. Laat je ballen niet in de auto liggen</h2>
     <p>Hitte en kou zijn slecht voor de druk. Bewaar ballen binnen en open een nieuwe koker pas als je gaat spelen.</p>

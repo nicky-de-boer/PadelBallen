@@ -1,14 +1,16 @@
 ---
 import Ball from "./Ball.astro";
-import { shopById, euro, url, shipFor, speedLabel, type Product, type Offer } from "../lib/data";
-interface Props { p: Product; best: Offer; all: Offer[]; isBest?: boolean }
-const { p, best, all, isBest = false } = Astro.props;
+import { shopById, euro, url, shipFor, speedLabel, formatChecked, type Product, type Offer } from "../lib/data";
+interface Props { p: Product; best: Offer; all: Offer[]; isBest?: boolean; managed?: boolean }
+const { p, best, all, isBest = false, managed = false } = Astro.props;
 const shop = shopById.get(best.shop)!;
 const shopCount = new Set(all.map((o) => o.shop)).size;
-const data = all.map((o) => ({ s: o.shop, n: shopById.get(o.shop)!.name, k: o.packKind, l: o.packLabel, pb: o.perBall, p: o.price, sh: shipFor(o.shop, o.price), f: o.fromPrice, st: o.inStock, u: o.url }));
+const onlyStale = best.stale;
+// sa = moment waarop de prijs te oud wordt (alleen bol), d = controlemoment kort ("22 dec, 14:05")
+const data = all.map((o) => ({ s: o.shop, n: shopById.get(o.shop)!.name, k: o.packKind, l: o.packLabel, pb: o.perBall, p: o.price, sh: shipFor(o.shop, o.price), f: o.fromPrice, st: o.inStock, u: o.url, sa: o.stale ? "1970-01-01T00:00:00Z" : o.staleAt, d: formatChecked(o.checkedAt, true) }));
 ---
-<article class:list={["card", { "is-best": isBest }]} data-brand={p.brand} data-name={p.name} data-speed={p.speed ?? ""} data-fip={p.fip ? "1" : ""} data-offers={JSON.stringify(data)}>
-  <span class="badge-best" hidden={!isBest}>Beste deal</span>
+<article class:list={["card", { "is-best": isBest && !onlyStale }]} data-brand={p.brand} data-name={p.name} data-speed={p.speed ?? ""} data-fip={p.fip ? "1" : ""} data-offers={JSON.stringify(data)} data-managed={managed ? "1" : undefined}>
+  <span class="badge-best" hidden={!isBest || onlyStale}>Beste deal</span>
   <a href={url(`/bal/${p.slug}`)} aria-label={p.name}><Ball class="ball" color={p.color} size={76} /></a>
   <div>
     <div class="brand">{p.brand}</div>
@@ -16,12 +18,14 @@ const data = all.map((o) => ({ s: o.shop, n: shopById.get(o.shop)!.name, k: o.pa
     <div class="meta"><span><b>{shopCount}</b> {shopCount === 1 ? "winkel" : "winkels"}</span>{p.speed && <span class="mtag">{speedLabel[p.speed]}</span>}{p.fip && <span class="mtag" title="Goedgekeurd door de internationale padelbond (FIP)">FIP</span>}</div>
   </div>
   <div class="price">
-    <div>
+    <div data-pricebox hidden={onlyStale}>
       <div class="per tabular"><span data-per>{euro(best.perBall)}</span> <small>per bal</small></div>
       <div class="detail tabular">
         <span data-pack>{best.packLabel}</span> · <s data-from hidden={!best.fromPrice}>{best.fromPrice ? euro(best.fromPrice) : ""}</s> <b data-total>{euro(best.price)}</b> bij <span data-shop>{shop.name}</span><span class="ship" data-ship hidden></span>
       </div>
+      <div class="when">Bijgewerkt <span data-when>{formatChecked(best.checkedAt, true)}</span></div>
     </div>
+    <div data-stalebox class="stalebox" hidden={!onlyStale}><a href={best.url} target="_blank" rel="sponsored nofollow noopener">Bekijk actuele prijs bij {shop.name}</a></div>
     <div class="btns">
       <a class="btn btn-ghost" href={url(`/bal/${p.slug}`)}>{all.length === 1 ? "Details" : `Vergelijk ${all.length} prijzen`}</a>
       <a class="btn btn-deal" data-link href={best.url} target="_blank" rel="sponsored nofollow noopener" data-umami-event="naar-winkel" data-umami-event-product={p.name} data-umami-event-winkel={shop.name} data-umami-event-plek="overzicht">Naar winkel ↗</a>

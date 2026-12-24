@@ -1,4 +1,5 @@
 ---
+import Price from "../components/Price.astro";
 import Landing from "../components/Landing.astro";
 import { listFor, euro, shopById, cheapestPerKind } from "../lib/data";
 const rows = listFor((o) => o.packKind === "doos");
@@ -13,7 +14,7 @@ const faq = [
 ];
 ---
 <Landing slug="padelballen-doos" h1="Padelballen per doos" metaTitle={`Doos padelballen kopen: vanaf ${euro(top.best.price)} (72 ballen) | Padelbalaanbiedingen`} description={`Vergelijk dozen padelballen (24 kokers, 72 ballen). Nu vanaf ${euro(top.best.perBall)} per bal, ${rows.length} dozen vergeleken.`} rows={rows} faq={faq} listTitle={`${rows.length} dozen vergeleken`}>
-  <Fragment slot="intro"><p>Een doos padelballen is de voordeligste manier om ballen te kopen. We vergelijken {rows.length} dozen van 72 ballen. De goedkoopste is nu de <b>{top.p.name}</b> voor <b>{euro(top.best.price)}</b>, dat is <b>{euro(top.best.perBall)} per bal</b>.</p></Fragment>
+  <Fragment slot="intro"><p>Een doos padelballen is de voordeligste manier om ballen te kopen. We vergelijken {rows.length} dozen van 72 ballen. De goedkoopste is nu de <b>{top.p.name}</b> voor <Price o={top.best} field="price" date={false} />, dat is <Price o={top.best} />.</p></Fragment>
   <h2>Voor wie is een doos handig?</h2>
   <p>Speel je één of meer keer per week, dan gaat een doos snel op. Ook voor clubs, trainers en vaste speelgroepen is het slim: deel een doos met je speelpartners en je betaalt allemaal de laagste prijs per bal.</p>
   <p>Speel je af en toe? Dan is een multipack van 3 of 4 kokers vaak handiger. Ongeopende ballen verliezen na een paar maanden namelijk ook wat druk.</p>
