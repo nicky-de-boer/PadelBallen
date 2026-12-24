@@ -1,7 +1,8 @@
 name: Prijzen bijwerken
 
-# Haalt elke ochtend de affiliate-feeds op, bouwt de prijsdata opnieuw en
-# commit de wijzigingen naar main. Render zet de site daarna automatisch live.
+# Haalt elke ochtend de affiliate-feeds op (Daisycon, TradeTracker; niet bol, zie bol-refresh.yml),
+# werkt de prijshistorie in web/history/ bij en commit de wijzigingen naar main.
+# Render bouwt de site daarna automatisch opnieuw.
 on:
   schedule:
     - cron: "15 4 * * *" # 05:15 Nederlandse wintertijd
@@ -25,18 +26,16 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+      - run: npm test
       - run: npm run data
-        env:
-          BOL_CLIENT_ID: ${{ secrets.BOL_CLIENT_ID }}
-          BOL_CLIENT_SECRET: ${{ secrets.BOL_CLIENT_SECRET }}
       - name: Wijzigingen committen
         run: |
-          if git diff --quiet -- src/data; then
+          git add src/data/feed-offers.json history
+          if git diff --cached --quiet; then
             echo "Geen prijswijzigingen."
             exit 0
           fi
           git config user.name "prijzen-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add src/data
           git commit -m "Prijzen bijgewerkt $(date -u +%Y-%m-%d)"
           git push

@@ -1,3 +1,9 @@
 node_modules/
 dist/
 .astro/
+# Wordt bij elke build gemaakt door scripts/build-data.mjs (bevat bol-prijzen uit de opslag)
+src/data/offers.json
+src/data/products.json
+src/data/shops.json
+# Lokale testopslag (PADEL_STORE_DIR)
+.store/

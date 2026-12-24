@@ -4,7 +4,7 @@ import shopsJson from "../data/shops.json";
 
 export type Product = (typeof productsJson)[number];
 export type Shop = (typeof shopsJson)[number];
-export type Offer = (typeof offersJson)[number] & { perBall: number; packKind: PackKind };
+export type Offer = { productId: string; shop: string; packBalls: number; price: number; fromPrice: number | null; inStock: boolean; url: string; checkedAt: string; staleAt: string | null; stale: boolean; packLabel: string; perBall: number; packKind: PackKind };
 export type PackKind = "koker" | "multipack" | "doos";
 
 export const packKindLabel: Record<PackKind, string> = {
@@ -18,26 +18,52 @@ export const packKindOf = (balls: number): PackKind => (balls <= 4 ? "koker" : b
 export const shops: Shop[] = shopsJson;
 export const shopById = new Map(shops.map((s) => [s.id, s]));
 
-export const offers: Offer[] = offersJson.map((o) => ({
+// Alle aanbiedingen, ook bol-prijzen die bij de build al te oud waren (stale). Die tonen we alleen als
+// "Bekijk actuele prijs bij bol" en tellen nergens mee: niet voor laagste prijs, sortering, metadata of JSON-LD.
+export const allOffers: Offer[] = (offersJson as any[]).map((o) => ({
   ...o,
   perBall: o.price / o.packBalls,
   packKind: packKindOf(o.packBalls),
 }));
+export const offers: Offer[] = allOffers.filter((o) => !o.stale);
 
 export const products: Product[] = productsJson;
 export const brands = [...new Set(products.map((p) => p.brand))].sort((a, b) => a.localeCompare(b));
 
+// Alle aanbiedingen van een bal: actuele eerst (goedkoopste per bal bovenaan), te oude onderaan.
 export const offersFor = (productId: string) =>
-  offers.filter((o) => o.productId === productId).sort((a, b) => a.perBall - b.perBall);
+  allOffers.filter((o) => o.productId === productId).sort((a, b) => Number(a.stale) - Number(b.stale) || a.perBall - b.perBall);
 
-export const bestOffer = (productId: string) => offersFor(productId).find((o) => o.inStock) ?? offersFor(productId)[0];
+// Beste aanbieding: actueel en op voorraad, dan actueel, en alleen als er niets anders is een te oude.
+export const bestOffer = (productId: string) => {
+  const all = offersFor(productId);
+  return all.find((o) => !o.stale && o.inStock) ?? all.find((o) => !o.stale) ?? all[0];
+};
 
 export const euro = (n: number) =>
   new Intl.NumberFormat("nl-NL", { style: "currency", currency: "EUR" }).format(n);
 
 export const typeLabel = (t: string) => (t === "gas" ? "Gasgevuld" : "Drukloos");
 
-export const lastUpdated = offers.reduce((d, o) => (o.updated > d ? o.updated : d), "");
+export const lastUpdated = offers.reduce((d, o) => (o.checkedAt.slice(0, 10) > d ? o.checkedAt.slice(0, 10) : d), "");
+
+// Controlemoment in Nederlandse tijd. Alleen een datum bekend ("2026-12-14")? Dan tonen we alleen de datum.
+const TZ = "Europe/Amsterdam";
+export const formatChecked = (iso: string, short = false) => {
+  if (iso.length === 10) {
+    const d = new Date(`${iso}T12:00:00Z`);
+    return short
+      ? new Intl.DateTimeFormat("nl-NL", { day: "numeric", month: "short", timeZone: "UTC" }).format(d).replace(".", "")
+      : `Bijgewerkt op ${new Intl.DateTimeFormat("nl-NL", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" }).format(d)}`;
+  }
+  const d = new Date(iso);
+  const time = new Intl.DateTimeFormat("nl-NL", { hour: "2-digit", minute: "2-digit", timeZone: TZ }).format(d);
+  return short
+    ? `${new Intl.DateTimeFormat("nl-NL", { day: "numeric", month: "short", timeZone: TZ }).format(d).replace(".", "")}, ${time}`
+    : `Bijgewerkt op ${new Intl.DateTimeFormat("nl-NL", { day: "numeric", month: "long", year: "numeric", timeZone: TZ }).format(d)} om ${time}`;
+};
+export const PRICE_NOTE = "Prijzen en voorraad kunnen inmiddels zijn gewijzigd. De prijs op de website van de winkel is leidend.";
+export const staleText = (shopId: string) => `Bekijk actuele prijs bij ${shopById.get(shopId)?.name ?? "de winkel"}`;
 
 export const formatDate = (iso: string) =>
   new Intl.DateTimeFormat("nl-NL", { day: "numeric", month: "long", year: "numeric" }).format(new Date(iso));
@@ -55,15 +81,17 @@ export const brandStats = (brand: string) => {
   const ps = products.filter((p) => p.brand === brand);
   const os = offers.filter((o) => ps.some((p) => p.id === o.productId));
   const inStock = os.filter((o) => o.inStock);
-  const min = Math.min(...(inStock.length ? inStock : os).map((o) => o.perBall));
-  return { products: ps, offers: os, minPerBall: min, shopCount: new Set(os.map((o) => o.shop)).size };
+  const pool = inStock.length ? inStock : os;
+  const minOffer = pool.reduce((a, b) => (b.perBall < a.perBall ? b : a));
+  return { products: ps, offers: os, minPerBall: minOffer.perBall, minOffer, shopCount: new Set(os.map((o) => o.shop)).size };
 };
 
 export const productBySlug = (slug: string) => products.find((p) => p.slug === slug);
-export const cheapestPerKind = (kind: PackKind) => {
+export const cheapestOfKind = (kind: PackKind) => {
   const os = offers.filter((o) => o.packKind === kind && o.inStock);
-  return os.length ? Math.min(...os.map((o) => o.perBall)) : null;
+  return os.length ? os.reduce((a, b) => (b.perBall < a.perBall ? b : a)) : null;
 };
+export const cheapestPerKind = (kind: PackKind) => cheapestOfKind(kind)?.perBall ?? null;
 
 export const articles = [
   { slug: "beste-padelballen", title: "Beste padelballen van 2027: onze keuze per budget", intro: "De populairste wedstrijdballen, de beste prijs-kwaliteit en de voordeligste trainingsbal, met actuele prijzen." },
@@ -98,7 +126,7 @@ export const listFor = (keepOffer: (o: Offer) => boolean = () => true, keepProdu
     .filter(keepProduct)
     .map((p) => {
       const all = offersFor(p.id).filter(keepOffer);
-      const best = all.find((o) => o.inStock) ?? all[0];
+      const best = all.find((o) => !o.stale && o.inStock) ?? all.find((o) => !o.stale);
       return { p, all, best };
     })
     .filter((r) => r.best)

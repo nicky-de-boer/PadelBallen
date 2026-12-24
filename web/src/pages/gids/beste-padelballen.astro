@@ -2,7 +2,7 @@
 import Base from "../../layouts/Base.astro";
 import BallLink from "../../components/BallLink.astro";
 import ArticleFooter from "../../components/ArticleFooter.astro";
-import { products, bestOffer, euro, url, formatDate, lastUpdated, shopById } from "../../lib/data";
+import { products, bestOffer, euro, url, formatDate, lastUpdated, shopById, PRICE_NOTE } from "../../lib/data";
 
 const ranked = products.map((p) => ({ p, b: bestOffer(p.id) })).sort((a, b) => a.b.perBall - b.b.perBall);
 const cheapest = ranked[0];
@@ -14,7 +14,7 @@ const bestValue = [...wedstrijd].sort((a, b) => a.b.perBall - b.b.perBall)[0];
   <article class="wrap article">
     <div class="crumbs" style="padding-top:0"><a href={url("/")}>Padelballen</a> › <a href={url("/gids")}>Gidsen</a> › Beste padelballen</div>
     <h1>Beste padelballen van 2027: onze keuze per budget</h1>
-    <p class="muted">Prijzen bijgewerkt op {formatDate(lastUpdated)}</p>
+    <p class="muted">Bij elke prijs staat wanneer we hem voor het laatst hebben gecontroleerd. {PRICE_NOTE}</p>
     <p class="lead">Er is niet één beste padelbal. Een fanatieke wedstrijdspeler zoekt iets anders dan iemand die twee keer per maand met vrienden speelt. Daarom zetten we de keuzes per budget op een rij, met de actuele laagste prijs per bal.</p>
 
     <h2>Beste prijs-kwaliteit: {bestValue.p.name}</h2>

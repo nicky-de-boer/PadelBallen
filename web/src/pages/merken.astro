@@ -1,6 +1,8 @@
 ---
 import Base from "../layouts/Base.astro";
 import Ball from "../components/Ball.astro";
+import Price from "../components/Price.astro";
+import PriceNote from "../components/PriceNote.astro";
 import { brands, brandSlug, brandStats, euro, url } from "../lib/data";
 const list = brands.map((b) => ({ b, s: brandStats(b) })).sort((x, y) => x.s.minPerBall - y.s.minPerBall);
 ---
@@ -18,10 +20,11 @@ const list = brands.map((b) => ({ b, s: brandStats(b) })).sort((x, y) => x.s.min
           <div>
             <b>{b}</b>
             <small>{s.products.length} {s.products.length === 1 ? "bal" : "ballen"} · {s.shopCount} {s.shopCount === 1 ? "winkel" : "winkels"}</small>
-            <div class="tabular">vanaf <b>{euro(s.minPerBall)}</b> per bal</div>
+            <div>vanaf <Price o={s.minOffer} link={false} /></div>
           </div>
         </a>
       ))}
     </div>
+    <PriceNote />
   </div>
 </Base>

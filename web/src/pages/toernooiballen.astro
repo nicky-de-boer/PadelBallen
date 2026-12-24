@@ -1,4 +1,5 @@
 ---
+import Price from "../components/Price.astro";
 import Landing from "../components/Landing.astro";
 import { listFor, euro } from "../lib/data";
 const rows = listFor((o) => true, (p) => p.fip === true);
@@ -11,7 +12,7 @@ const faq = [
 ];
 ---
 <Landing slug="toernooiballen" h1="Toernooiballen: FIP-goedgekeurde padelballen" metaTitle={`FIP-goedgekeurde padelballen (toernooibal) vanaf ${euro(top.best.perBall)} | Padelbalaanbiedingen`} description={`${rows.length} officieel goedgekeurde toernooiballen vergeleken. De goedkoopste FIP-bal kost nu ${euro(top.best.perBall)} per bal.`} rows={rows} faq={faq}>
-  <Fragment slot="intro"><p>Deze padelballen zijn goedgekeurd door de internationale padelbond (FIP) en mogen in officiële toernooien gebruikt worden. De goedkoopste is nu de <b>{top.p.name}</b> voor <b>{euro(top.best.perBall)} per bal</b>.</p></Fragment>
+  <Fragment slot="intro"><p>Deze padelballen zijn goedgekeurd door de internationale padelbond (FIP) en mogen in officiële toernooien gebruikt worden. De goedkoopste is nu de <b>{top.p.name}</b> voor <Price o={top.best} />.</p></Fragment>
   <h2>Waarom een goedgekeurde bal?</h2>
   <p>Een goedgekeurde bal heeft een vaste stuit, gewicht en grootte. Train je met dezelfde bal als waarmee je wedstrijden speelt, dan hoef je op de dag zelf niet te wennen. Ook voor clubs is het fijn: iedereen speelt met hetzelfde gevoel.</p>
   <p>Bron: de lijst met gecertificeerde ballen van de FIP en informatie van de fabrikanten. Twijfel je over een specifieke competitie? Kijk dan in het reglement welke bal verplicht is.</p>

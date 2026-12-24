@@ -1,0 +1,905 @@
+{
+ "version": 1,
+ "shop": "padelreference",
+ "lastCheck": "2026-12-14",
+ "checks": 1,
+ "series": {
+  "head-pro-s-plus|padelreference|9": {
+   "productId": "head-pro-s-plus",
+   "shop": "padelreference",
+   "packBalls": 9,
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "days": [
+    "2026-12-14"
+   ],
+   "segments": [
+    {
+     "from": "2026-12-14",
+     "to": "2026-12-14"
+    }
+   ],
+   "points": [
+    {
+     "t": "2026-12-14",
+     "price": 15.9,
+     "inStock": true
+    }
+   ]
+  },
+  "head-pro-plus|padelreference|3": {
+   "productId": "head-pro-plus",
+   "shop": "padelreference",
+   "packBalls": 3,
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "days": [
+    "2026-12-14"
+   ],
+   "segments": [
+    {
+     "from": "2026-12-14",
+     "to": "2026-12-14"
+    }
+   ],
+   "points": [
+    {
+     "t": "2026-12-14",
+     "price": 5.9,
+     "inStock": true
+    }
+   ]
+  },
+  "head-pro-plus|padelreference|9": {
+   "productId": "head-pro-plus",
+   "shop": "padelreference",
+   "packBalls": 9,
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "days": [
+    "2026-12-14"
+   ],
+   "segments": [
+    {
+     "from": "2026-12-14",
+     "to": "2026-12-14"
+    }
+   ],
+   "points": [
+    {
+     "t": "2026-12-14",
+     "price": 15.9,
+     "inStock": true
+    }
+   ]
+  },
+  "head-pro-plus|padelreference|15": {
+   "productId": "head-pro-plus",
+   "shop": "padelreference",
+   "packBalls": 15,
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "days": [
+    "2026-12-14"
+   ],
+   "segments": [
+    {
+     "from": "2026-12-14",
+     "to": "2026-12-14"
+    }
+   ],
+   "points": [
+    {
+     "t": "2026-12-14",
+     "price": 28.9,
+     "inStock": true
+    }
+   ]
+  },
+  "head-pro-plus|padelreference|30": {
+   "productId": "head-pro-plus",
+   "shop": "padelreference",
+   "packBalls": 30,
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "days": [
+    "2026-12-14"
+   ],
+   "segments": [
+    {
+     "from": "2026-12-14",
+     "to": "2026-12-14"
+    }
+   ],
+   "points": [
+    {
+     "t": "2026-12-14",
+     "price": 57.9,
+     "inStock": true
+    }
+   ]
+  },
+  "head-padel-team|padelreference|3": {
+   "productId": "head-padel-team",
+   "shop": "padelreference",
+   "packBalls": 3,
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "days": [
+    "2026-12-14"
+   ],
+   "segments": [
+    {
+     "from": "2026-12-14",
+     "to": "2026-12-14"
+    }
+   ],
+   "points": [
+    {
+     "t": "2026-12-14",
+     "price": 4.3,
+     "inStock": true
+    }
+   ]
+  },
+  "head-padel-team|padelreference|9": {
+   "productId": "head-padel-team",
+   "shop": "padelreference",
+   "packBalls": 9,
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "days": [
+    "2026-12-14"
+   ],
+   "segments": [
+    {
+     "from": "2026-12-14",
+     "to": "2026-12-14"
+    }
+   ],
+   "points": [
+    {
+     "t": "2026-12-14",
+     "price": 12.2,
+     "inStock": true
+    }
+   ]
+  },
+  "head-padel-team|padelreference|15": {
+   "productId": "head-padel-team",
+   "shop": "padelreference",
+   "packBalls": 15,
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "days": [
+    "2026-12-14"
+   ],
+   "segments": [
+    {
+     "from": "2026-12-14",
+     "to": "2026-12-14"
+    }
+   ],
+   "points": [
+    {
+     "t": "2026-12-14",
+     "price": 23.6,
+     "inStock": true
+    }
+   ]
+  },
+  "head-padel-team|padelreference|30": {
+   "productId": "head-padel-team",
+   "shop": "padelreference",
+   "packBalls": 30,
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "days": [
+    "2026-12-14"
+   ],
+   "segments": [
+    {
+     "from": "2026-12-14",
+     "to": "2026-12-14"
+    }
+   ],
+   "points": [
+    {
+     "t": "2026-12-14",
+     "price": 43.9,
+     "inStock": true
+    }
+   ]
+  },
+  "bullpadel-premium-pro|padelreference|3": {
+   "productId": "bullpadel-premium-pro",
+   "shop": "padelreference",
+   "packBalls": 3,
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "days": [
+    "2026-12-14"
+   ],
+   "segments": [
+    {
+     "from": "2026-12-14",
+     "to": "2026-12-14"
+    }
+   ],
+   "points": [
+    {
+     "t": "2026-12-14",
+     "price": 4.9,
+     "inStock": true
+    }
+   ]
+  },
+  "bullpadel-premium-pro|padelreference|9": {
+   "productId": "bullpadel-premium-pro",
+   "shop": "padelreference",
+   "packBalls": 9,
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "days": [
+    "2026-12-14"
+   ],
+   "segments": [
+    {
+     "from": "2026-12-14",
+     "to": "2026-12-14"
+    }
+   ],
+   "points": [
+    {
+     "t": "2026-12-14",
+     "price": 14.5,
+     "inStock": true
+    }
+   ]
+  },
+  "bullpadel-next-pro|padelreference|3": {
+   "productId": "bullpadel-next-pro",
+   "shop": "padelreference",
+   "packBalls": 3,
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "days": [
+    "2026-12-14"
+   ],
+   "segments": [
+    {
+     "from": "2026-12-14",
+     "to": "2026-12-14"
+    }
+   ],
+   "points": [
+    {
+     "t": "2026-12-14",
+     "price": 5.2,
+     "inStock": true
+    }
+   ]
+  },
+  "bullpadel-next-pro|padelreference|9": {
+   "productId": "bullpadel-next-pro",
+   "shop": "padelreference",
+   "packBalls": 9,
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "days": [
+    "2026-12-14"
+   ],
+   "segments": [
+    {
+     "from": "2026-12-14",
+     "to": "2026-12-14"
+    }
+   ],
+   "points": [
+    {
+     "t": "2026-12-14",
+     "price": 15.6,
+     "inStock": true
+    }
+   ]
+  },
+  "bullpadel-next-pro|padelreference|15": {
+   "productId": "bullpadel-next-pro",
+   "shop": "padelreference",
+   "packBalls": 15,
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "days": [
+    "2026-12-14"
+   ],
+   "segments": [
+    {
+     "from": "2026-12-14",
+     "to": "2026-12-14"
+    }
+   ],
+   "points": [
+    {
+     "t": "2026-12-14",
+     "price": 28.4,
+     "inStock": true
+    }
+   ]
+  },
+  "bullpadel-next-pro|padelreference|30": {
+   "productId": "bullpadel-next-pro",
+   "shop": "padelreference",
+   "packBalls": 30,
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "days": [
+    "2026-12-14"
+   ],
+   "segments": [
+    {
+     "from": "2026-12-14",
+     "to": "2026-12-14"
+    }
+   ],
+   "points": [
+    {
+     "t": "2026-12-14",
+     "price": 56.9,
+     "inStock": true
+    }
+   ]
+  },
+  "wilson-premier-padel|padelreference|3": {
+   "productId": "wilson-premier-padel",
+   "shop": "padelreference",
+   "packBalls": 3,
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "days": [
+    "2026-12-14"
+   ],
+   "segments": [
+    {
+     "from": "2026-12-14",
+     "to": "2026-12-14"
+    }
+   ],
+   "points": [
+    {
+     "t": "2026-12-14",
+     "price": 6.4,
+     "inStock": true
+    }
+   ]
+  },
+  "wilson-premier-padel|padelreference|9": {
+   "productId": "wilson-premier-padel",
+   "shop": "padelreference",
+   "packBalls": 9,
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "days": [
+    "2026-12-14"
+   ],
+   "segments": [
+    {
+     "from": "2026-12-14",
+     "to": "2026-12-14"
+    }
+   ],
+   "points": [
+    {
+     "t": "2026-12-14",
+     "price": 19,
+     "inStock": true
+    }
+   ]
+  },
+  "wilson-premier-padel|padelreference|15": {
+   "productId": "wilson-premier-padel",
+   "shop": "padelreference",
+   "packBalls": 15,
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "days": [
+    "2026-12-14"
+   ],
+   "segments": [
+    {
+     "from": "2026-12-14",
+     "to": "2026-12-14"
+    }
+   ],
+   "points": [
+    {
+     "t": "2026-12-14",
+     "price": 34.5,
+     "inStock": true
+    }
+   ]
+  },
+  "wilson-premier-padel|padelreference|30": {
+   "productId": "wilson-premier-padel",
+   "shop": "padelreference",
+   "packBalls": 30,
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "days": [
+    "2026-12-14"
+   ],
+   "segments": [
+    {
+     "from": "2026-12-14",
+     "to": "2026-12-14"
+    }
+   ],
+   "points": [
+    {
+     "t": "2026-12-14",
+     "price": 68.9,
+     "inStock": true
+    }
+   ]
+  },
+  "babolat-ace|padelreference|9": {
+   "productId": "babolat-ace",
+   "shop": "padelreference",
+   "packBalls": 9,
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "days": [
+    "2026-12-14"
+   ],
+   "segments": [
+    {
+     "from": "2026-12-14",
+     "to": "2026-12-14"
+    }
+   ],
+   "points": [
+    {
+     "t": "2026-12-14",
+     "price": 17.7,
+     "inStock": true
+    }
+   ]
+  },
+  "babolat-ace|padelreference|15": {
+   "productId": "babolat-ace",
+   "shop": "padelreference",
+   "packBalls": 15,
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "days": [
+    "2026-12-14"
+   ],
+   "segments": [
+    {
+     "from": "2026-12-14",
+     "to": "2026-12-14"
+    }
+   ],
+   "points": [
+    {
+     "t": "2026-12-14",
+     "price": 29.9,
+     "inStock": true
+    }
+   ]
+  },
+  "dunlop-fort|padelreference|3": {
+   "productId": "dunlop-fort",
+   "shop": "padelreference",
+   "packBalls": 3,
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "days": [
+    "2026-12-14"
+   ],
+   "segments": [
+    {
+     "from": "2026-12-14",
+     "to": "2026-12-14"
+    }
+   ],
+   "points": [
+    {
+     "t": "2026-12-14",
+     "price": 5.9,
+     "inStock": true
+    }
+   ]
+  },
+  "dunlop-fort|padelreference|9": {
+   "productId": "dunlop-fort",
+   "shop": "padelreference",
+   "packBalls": 9,
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "days": [
+    "2026-12-14"
+   ],
+   "segments": [
+    {
+     "from": "2026-12-14",
+     "to": "2026-12-14"
+    }
+   ],
+   "points": [
+    {
+     "t": "2026-12-14",
+     "price": 17.9,
+     "inStock": true
+    }
+   ]
+  },
+  "black-crown-one|padelreference|3": {
+   "productId": "black-crown-one",
+   "shop": "padelreference",
+   "packBalls": 3,
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "days": [
+    "2026-12-14"
+   ],
+   "segments": [
+    {
+     "from": "2026-12-14",
+     "to": "2026-12-14"
+    }
+   ],
+   "points": [
+    {
+     "t": "2026-12-14",
+     "price": 5.95,
+     "inStock": true
+    }
+   ]
+  },
+  "dunlop-eco|padelreference|9": {
+   "productId": "dunlop-eco",
+   "shop": "padelreference",
+   "packBalls": 9,
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "days": [
+    "2026-12-14"
+   ],
+   "segments": [
+    {
+     "from": "2026-12-14",
+     "to": "2026-12-14"
+    }
+   ],
+   "points": [
+    {
+     "t": "2026-12-14",
+     "price": 23.9,
+     "inStock": true
+    }
+   ]
+  },
+  "wilson-x3|padelreference|3": {
+   "productId": "wilson-x3",
+   "shop": "padelreference",
+   "packBalls": 3,
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "days": [
+    "2026-12-14"
+   ],
+   "segments": [
+    {
+     "from": "2026-12-14",
+     "to": "2026-12-14"
+    }
+   ],
+   "points": [
+    {
+     "t": "2026-12-14",
+     "price": 6.3,
+     "inStock": true
+    }
+   ]
+  },
+  "wilson-x3|padelreference|9": {
+   "productId": "wilson-x3",
+   "shop": "padelreference",
+   "packBalls": 9,
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "days": [
+    "2026-12-14"
+   ],
+   "segments": [
+    {
+     "from": "2026-12-14",
+     "to": "2026-12-14"
+    }
+   ],
+   "points": [
+    {
+     "t": "2026-12-14",
+     "price": 16.8,
+     "inStock": true
+    }
+   ]
+  },
+  "wilson-x3|padelreference|15": {
+   "productId": "wilson-x3",
+   "shop": "padelreference",
+   "packBalls": 15,
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "days": [
+    "2026-12-14"
+   ],
+   "segments": [
+    {
+     "from": "2026-12-14",
+     "to": "2026-12-14"
+    }
+   ],
+   "points": [
+    {
+     "t": "2026-12-14",
+     "price": 28.4,
+     "inStock": true
+    }
+   ]
+  },
+  "wilson-x3|padelreference|30": {
+   "productId": "wilson-x3",
+   "shop": "padelreference",
+   "packBalls": 30,
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "days": [
+    "2026-12-14"
+   ],
+   "segments": [
+    {
+     "from": "2026-12-14",
+     "to": "2026-12-14"
+    }
+   ],
+   "points": [
+    {
+     "t": "2026-12-14",
+     "price": 59.9,
+     "inStock": true
+    }
+   ]
+  },
+  "siux-neo|padelreference|3": {
+   "productId": "siux-neo",
+   "shop": "padelreference",
+   "packBalls": 3,
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "days": [
+    "2026-12-14"
+   ],
+   "segments": [
+    {
+     "from": "2026-12-14",
+     "to": "2026-12-14"
+    }
+   ],
+   "points": [
+    {
+     "t": "2026-12-14",
+     "price": 5.6,
+     "inStock": true
+    }
+   ]
+  },
+  "siux-neo|padelreference|9": {
+   "productId": "siux-neo",
+   "shop": "padelreference",
+   "packBalls": 9,
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "days": [
+    "2026-12-14"
+   ],
+   "segments": [
+    {
+     "from": "2026-12-14",
+     "to": "2026-12-14"
+    }
+   ],
+   "points": [
+    {
+     "t": "2026-12-14",
+     "price": 15.4,
+     "inStock": true
+    }
+   ]
+  },
+  "siux-neo|padelreference|15": {
+   "productId": "siux-neo",
+   "shop": "padelreference",
+   "packBalls": 15,
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "days": [
+    "2026-12-14"
+   ],
+   "segments": [
+    {
+     "from": "2026-12-14",
+     "to": "2026-12-14"
+    }
+   ],
+   "points": [
+    {
+     "t": "2026-12-14",
+     "price": 26.5,
+     "inStock": true
+    }
+   ]
+  },
+  "tecnifibre-x-one|padelreference|3": {
+   "productId": "tecnifibre-x-one",
+   "shop": "padelreference",
+   "packBalls": 3,
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "days": [
+    "2026-12-14"
+   ],
+   "segments": [
+    {
+     "from": "2026-12-14",
+     "to": "2026-12-14"
+    }
+   ],
+   "points": [
+    {
+     "t": "2026-12-14",
+     "price": 6.9,
+     "inStock": true
+    }
+   ]
+  },
+  "tecnifibre-x-one|padelreference|15": {
+   "productId": "tecnifibre-x-one",
+   "shop": "padelreference",
+   "packBalls": 15,
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "days": [
+    "2026-12-14"
+   ],
+   "segments": [
+    {
+     "from": "2026-12-14",
+     "to": "2026-12-14"
+    }
+   ],
+   "points": [
+    {
+     "t": "2026-12-14",
+     "price": 31.9,
+     "inStock": true
+    }
+   ]
+  },
+  "tecnifibre-x-one|padelreference|30": {
+   "productId": "tecnifibre-x-one",
+   "shop": "padelreference",
+   "packBalls": 30,
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "days": [
+    "2026-12-14"
+   ],
+   "segments": [
+    {
+     "from": "2026-12-14",
+     "to": "2026-12-14"
+    }
+   ],
+   "points": [
+    {
+     "t": "2026-12-14",
+     "price": 61.9,
+     "inStock": true
+    }
+   ]
+  },
+  "pallap-competition-01|padelreference|3": {
+   "productId": "pallap-competition-01",
+   "shop": "padelreference",
+   "packBalls": 3,
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "days": [
+    "2026-12-14"
+   ],
+   "segments": [
+    {
+     "from": "2026-12-14",
+     "to": "2026-12-14"
+    }
+   ],
+   "points": [
+    {
+     "t": "2026-12-14",
+     "price": 6.9,
+     "inStock": true
+    }
+   ]
+  },
+  "pallap-competition-01|padelreference|9": {
+   "productId": "pallap-competition-01",
+   "shop": "padelreference",
+   "packBalls": 9,
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "days": [
+    "2026-12-14"
+   ],
+   "segments": [
+    {
+     "from": "2026-12-14",
+     "to": "2026-12-14"
+    }
+   ],
+   "points": [
+    {
+     "t": "2026-12-14",
+     "price": 20.9,
+     "inStock": true
+    }
+   ]
+  },
+  "pallap-competition-01|padelreference|15": {
+   "productId": "pallap-competition-01",
+   "shop": "padelreference",
+   "packBalls": 15,
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "days": [
+    "2026-12-14"
+   ],
+   "segments": [
+    {
+     "from": "2026-12-14",
+     "to": "2026-12-14"
+    }
+   ],
+   "points": [
+    {
+     "t": "2026-12-14",
+     "price": 33.9,
+     "inStock": true
+    }
+   ]
+  },
+  "joma-tournament|padelreference|3": {
+   "productId": "joma-tournament",
+   "shop": "padelreference",
+   "packBalls": 3,
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "days": [
+    "2026-12-14"
+   ],
+   "segments": [
+    {
+     "from": "2026-12-14",
+     "to": "2026-12-14"
+    }
+   ],
+   "points": [
+    {
+     "t": "2026-12-14",
+     "price": 6.5,
+     "inStock": true
+    }
+   ]
+  }
+ }
+}

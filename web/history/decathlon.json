@@ -1,0 +1,376 @@
+{
+ "version": 1,
+ "shop": "decathlon",
+ "lastCheck": "2026-12-14",
+ "checks": 1,
+ "series": {
+  "head-pro-s-plus|decathlon|3": {
+   "productId": "head-pro-s-plus",
+   "shop": "decathlon",
+   "packBalls": 3,
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "days": [
+    "2026-12-14"
+   ],
+   "segments": [
+    {
+     "from": "2026-12-14",
+     "to": "2026-12-14"
+    }
+   ],
+   "points": [
+    {
+     "t": "2026-12-14",
+     "price": 6.49,
+     "inStock": true
+    }
+   ]
+  },
+  "head-pro-s-plus|decathlon|72": {
+   "productId": "head-pro-s-plus",
+   "shop": "decathlon",
+   "packBalls": 72,
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "days": [
+    "2026-12-14"
+   ],
+   "segments": [
+    {
+     "from": "2026-12-14",
+     "to": "2026-12-14"
+    }
+   ],
+   "points": [
+    {
+     "t": "2026-12-14",
+     "price": 119.99,
+     "inStock": true
+    }
+   ]
+  },
+  "head-pro-plus|decathlon|3": {
+   "productId": "head-pro-plus",
+   "shop": "decathlon",
+   "packBalls": 3,
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "days": [
+    "2026-12-14"
+   ],
+   "segments": [
+    {
+     "from": "2026-12-14",
+     "to": "2026-12-14"
+    }
+   ],
+   "points": [
+    {
+     "t": "2026-12-14",
+     "price": 6.49,
+     "inStock": true
+    }
+   ]
+  },
+  "head-pro-plus|decathlon|72": {
+   "productId": "head-pro-plus",
+   "shop": "decathlon",
+   "packBalls": 72,
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "days": [
+    "2026-12-14"
+   ],
+   "segments": [
+    {
+     "from": "2026-12-14",
+     "to": "2026-12-14"
+    }
+   ],
+   "points": [
+    {
+     "t": "2026-12-14",
+     "price": 119.99,
+     "inStock": true
+    }
+   ]
+  },
+  "bullpadel-premium-pro|decathlon|3": {
+   "productId": "bullpadel-premium-pro",
+   "shop": "decathlon",
+   "packBalls": 3,
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "days": [
+    "2026-12-14"
+   ],
+   "segments": [
+    {
+     "from": "2026-12-14",
+     "to": "2026-12-14"
+    }
+   ],
+   "points": [
+    {
+     "t": "2026-12-14",
+     "price": 5.49,
+     "inStock": true
+    }
+   ]
+  },
+  "bullpadel-premium-pro|decathlon|72": {
+   "productId": "bullpadel-premium-pro",
+   "shop": "decathlon",
+   "packBalls": 72,
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "days": [
+    "2026-12-14"
+   ],
+   "segments": [
+    {
+     "from": "2026-12-14",
+     "to": "2026-12-14"
+    }
+   ],
+   "points": [
+    {
+     "t": "2026-12-14",
+     "price": 109.99,
+     "inStock": true
+    }
+   ]
+  },
+  "wilson-premier-padel-speed|decathlon|3": {
+   "productId": "wilson-premier-padel-speed",
+   "shop": "decathlon",
+   "packBalls": 3,
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "days": [
+    "2026-12-14"
+   ],
+   "segments": [
+    {
+     "from": "2026-12-14",
+     "to": "2026-12-14"
+    }
+   ],
+   "points": [
+    {
+     "t": "2026-12-14",
+     "price": 6.49,
+     "inStock": true
+    }
+   ]
+  },
+  "wilson-premier-padel|decathlon|3": {
+   "productId": "wilson-premier-padel",
+   "shop": "decathlon",
+   "packBalls": 3,
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "days": [
+    "2026-12-14"
+   ],
+   "segments": [
+    {
+     "from": "2026-12-14",
+     "to": "2026-12-14"
+    }
+   ],
+   "points": [
+    {
+     "t": "2026-12-14",
+     "price": 6.49,
+     "inStock": true
+    }
+   ]
+  },
+  "adidas-speed-rx|decathlon|3": {
+   "productId": "adidas-speed-rx",
+   "shop": "decathlon",
+   "packBalls": 3,
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "days": [
+    "2026-12-14"
+   ],
+   "segments": [
+    {
+     "from": "2026-12-14",
+     "to": "2026-12-14"
+    }
+   ],
+   "points": [
+    {
+     "t": "2026-12-14",
+     "price": 5.49,
+     "inStock": true
+    }
+   ]
+  },
+  "babolat-ace|decathlon|3": {
+   "productId": "babolat-ace",
+   "shop": "decathlon",
+   "packBalls": 3,
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "days": [
+    "2026-12-14"
+   ],
+   "segments": [
+    {
+     "from": "2026-12-14",
+     "to": "2026-12-14"
+    }
+   ],
+   "points": [
+    {
+     "t": "2026-12-14",
+     "price": 5.49,
+     "inStock": true
+    }
+   ]
+  },
+  "kuikma-pb-club|decathlon|3": {
+   "productId": "kuikma-pb-club",
+   "shop": "decathlon",
+   "packBalls": 3,
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "days": [
+    "2026-12-14"
+   ],
+   "segments": [
+    {
+     "from": "2026-12-14",
+     "to": "2026-12-14"
+    }
+   ],
+   "points": [
+    {
+     "t": "2026-12-14",
+     "price": 4.49,
+     "inStock": true
+    }
+   ]
+  },
+  "kuikma-pb-club|decathlon|72": {
+   "productId": "kuikma-pb-club",
+   "shop": "decathlon",
+   "packBalls": 72,
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "days": [
+    "2026-12-14"
+   ],
+   "segments": [
+    {
+     "from": "2026-12-14",
+     "to": "2026-12-14"
+    }
+   ],
+   "points": [
+    {
+     "t": "2026-12-14",
+     "price": 89.99,
+     "inStock": true
+    }
+   ]
+  },
+  "kuikma-pb-speed|decathlon|3": {
+   "productId": "kuikma-pb-speed",
+   "shop": "decathlon",
+   "packBalls": 3,
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "days": [
+    "2026-12-14"
+   ],
+   "segments": [
+    {
+     "from": "2026-12-14",
+     "to": "2026-12-14"
+    }
+   ],
+   "points": [
+    {
+     "t": "2026-12-14",
+     "price": 4.99,
+     "inStock": true
+    }
+   ]
+  },
+  "kuikma-pb-speed|decathlon|9": {
+   "productId": "kuikma-pb-speed",
+   "shop": "decathlon",
+   "packBalls": 9,
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "days": [
+    "2026-12-14"
+   ],
+   "segments": [
+    {
+     "from": "2026-12-14",
+     "to": "2026-12-14"
+    }
+   ],
+   "points": [
+    {
+     "t": "2026-12-14",
+     "price": 13.99,
+     "inStock": true
+    }
+   ]
+  },
+  "kuikma-pb-control|decathlon|3": {
+   "productId": "kuikma-pb-control",
+   "shop": "decathlon",
+   "packBalls": 3,
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "days": [
+    "2026-12-14"
+   ],
+   "segments": [
+    {
+     "from": "2026-12-14",
+     "to": "2026-12-14"
+    }
+   ],
+   "points": [
+    {
+     "t": "2026-12-14",
+     "price": 4.99,
+     "inStock": true
+    }
+   ]
+  },
+  "kuikma-pb-control|decathlon|9": {
+   "productId": "kuikma-pb-control",
+   "shop": "decathlon",
+   "packBalls": 9,
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "days": [
+    "2026-12-14"
+   ],
+   "segments": [
+    {
+     "from": "2026-12-14",
+     "to": "2026-12-14"
+    }
+   ],
+   "points": [
+    {
+     "t": "2026-12-14",
+     "price": 13.99,
+     "inStock": true
+    }
+   ]
+  }
+ }
+}
