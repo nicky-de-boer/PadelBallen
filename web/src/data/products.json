@@ -288,18 +288,6 @@
     "fip": null
   },
   {
-    "id": "head-one",
-    "slug": "head-one",
-    "brand": "Head",
-    "model": "One",
-    "name": "Head One",
-    "type": "gas",
-    "ballsPerTube": 3,
-    "color": "#dcf53c",
-    "speed": null,
-    "fip": true
-  },
-  {
     "id": "head-pro-s",
     "slug": "head-pro-s",
     "brand": "Head",
@@ -324,18 +312,6 @@
     "fip": true
   },
   {
-    "id": "tecnifibre-team",
-    "slug": "tecnifibre-team",
-    "brand": "Tecnifibre",
-    "model": "Team",
-    "name": "Tecnifibre Team",
-    "type": "gas",
-    "ballsPerTube": 3,
-    "color": "#dcf53c",
-    "speed": null,
-    "fip": null
-  },
-  {
     "id": "wilson-rush-100",
     "slug": "wilson-rush-100",
     "brand": "Wilson",
@@ -348,6 +324,18 @@
     "fip": null
   },
   {
+    "id": "head-one",
+    "slug": "head-one",
+    "brand": "Head",
+    "model": "One",
+    "name": "Head One",
+    "type": "gas",
+    "ballsPerTube": 3,
+    "color": "#dcf53c",
+    "speed": null,
+    "fip": true
+  },
+  {
     "id": "dunlop-team",
     "slug": "dunlop-team",
     "brand": "Dunlop",
@@ -358,6 +346,18 @@
     "color": "#dcf53c",
     "speed": "gemiddeld",
     "fip": false
+  },
+  {
+    "id": "tecnifibre-team",
+    "slug": "tecnifibre-team",
+    "brand": "Tecnifibre",
+    "model": "Team",
+    "name": "Tecnifibre Team",
+    "type": "gas",
+    "ballsPerTube": 3,
+    "color": "#dcf53c",
+    "speed": null,
+    "fip": null
   },
   {
     "id": "drop-shot-speed-pro",

@@ -957,48 +957,37 @@
     "packLabel": "1 koker (3 ballen)"
   },
   {
-    "productId": "wilson-premier-padel",
+    "productId": "head-pro-plus",
     "shop": "bol",
     "packBalls": 3,
-    "price": 5.9,
-    "fromPrice": 11.74,
+    "price": 16.5,
+    "fromPrice": null,
     "inStock": true,
-    "url": "https://partner.bol.com/click/click?p=2&t=url&s=1571303&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Fwilson-padelballen-premier-padel-3-ballen%2F9300000180849459%2F&name=Wilson%20Padelballen%20Premier%20Padel%203%20Ballen",
-    "updated": "2026-12-23",
+    "url": "https://partner.bol.com/click/click?p=2&t=url&s=1571303&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Fhead-padel-pro-padelballen-3-stuks%2F9300000197881397%2F&name=Head%20Padel%20Pro%2B%20Padelballen%203%20stuks",
+    "updated": "2026-12-24",
     "packLabel": "1 koker (3 ballen)"
   },
   {
     "productId": "head-pro-s-plus",
     "shop": "bol",
     "packBalls": 3,
-    "price": 10.95,
+    "price": 12.05,
     "fromPrice": null,
     "inStock": true,
     "url": "https://partner.bol.com/click/click?p=2&t=url&s=1571303&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Fhead-padel-pro-s-padelballen-padel-1-blik-3-ballen%2F9300000196785768%2F&name=Head%20Padel%20Pro%20S%2B%20Padelballen%20(3-pack)",
-    "updated": "2026-12-23",
+    "updated": "2026-12-24",
     "packLabel": "1 koker (3 ballen)"
   },
   {
     "productId": "head-pro-s-plus",
     "shop": "bol",
     "packBalls": 9,
-    "price": 25.39,
+    "price": 26.9,
     "fromPrice": null,
     "inStock": true,
     "url": "https://partner.bol.com/click/click?p=2&t=url&s=1571303&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Fhead-padel-pro-s-padelballen-padel-3-blikken-9-ballen%2F9300000196785730%2F&name=Head%20Padel%20Pro%20S%2B%20-%20padelballen%20-%20padel%20-%203%20blikken%20-%209%20ball",
-    "updated": "2026-12-23",
+    "updated": "2026-12-24",
     "packLabel": "3 kokers (9 ballen)"
-  },
-  {
-    "productId": "head-one",
-    "shop": "bol",
-    "packBalls": 6,
-    "price": 24.99,
-    "fromPrice": null,
-    "inStock": true,
-    "url": "https://partner.bol.com/click/click?p=2&t=url&s=1571303&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Fhead-padel-one-s-padelballen-2-blikken-van-3-ballen%2F9300000232368049%2F&name=Head%20Padel%20One%20-%20Padelballen%20-%202%20blikken%20van%203%20ballen",
-    "updated": "2026-12-23",
-    "packLabel": "2 kokers (6 ballen)"
   },
   {
     "productId": "wilson-premier-padel-speed",
@@ -1008,7 +997,7 @@
     "fromPrice": null,
     "inStock": true,
     "url": "https://partner.bol.com/click/click?p=2&t=url&s=1571303&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Ftripack-of-3-wilson-premier-padel-speed-3-ball-canisters%2F9300000250300740%2F&name=Tripack%20Of%203%20Wilson%20Premier%20Padel%20Speed%203-ball%20Canisters",
-    "updated": "2026-12-23",
+    "updated": "2026-12-24",
     "packLabel": "3 kokers (9 ballen)"
   },
   {
@@ -1019,7 +1008,7 @@
     "fromPrice": null,
     "inStock": true,
     "url": "https://partner.bol.com/click/click?p=2&t=url&s=1571303&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Fhead-padel-pro-s-padelballen-officiele-world-padel-tour-padel-ballen-1-blik-met-3-padel-ballen%2F9200000104059331%2F&name=Head%20Padel%20Pro%20S%20padelballen%20-%20Offici%C3%ABle%20World%20Padel%20Tour%20pa",
-    "updated": "2026-12-23",
+    "updated": "2026-12-24",
     "packLabel": "1 koker (3 ballen)"
   },
   {
@@ -1030,7 +1019,7 @@
     "fromPrice": null,
     "inStock": true,
     "url": "https://partner.bol.com/click/click?p=2&t=url&s=1571303&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Fhead-padel-pro-s-padelballen-padel-officiele-world-padel-tour-padel-ballen-2-blikken-van-3-ballen%2F9200000125081822%2F&name=Head%20Padel%20Pro%20S%20Padelballen%20Padel%20-%20Officiele%20World%20Padel%20T",
-    "updated": "2026-12-23",
+    "updated": "2026-12-24",
     "packLabel": "2 kokers (6 ballen)"
   },
   {
@@ -1041,19 +1030,8 @@
     "fromPrice": null,
     "inStock": true,
     "url": "https://partner.bol.com/click/click?p=2&t=url&s=1571303&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Fhead-pro-padel-ballen-3-pack%2F9300000192417854%2F&name=Head%20Pro%20Padel%20Ballen%20-%203%20Pack%20(3%20blikken%20%C3%A0%203%20ballen%20per%20stu",
-    "updated": "2026-12-23",
+    "updated": "2026-12-24",
     "packLabel": "3 kokers (9 ballen)"
-  },
-  {
-    "productId": "tecnifibre-team",
-    "shop": "bol",
-    "packBalls": 3,
-    "price": 3.9,
-    "fromPrice": 4.13,
-    "inStock": true,
-    "url": "https://partner.bol.com/click/click?p=2&t=url&s=1571303&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Ftecnifibre-padel-team-padelballen-3-ballen%2F9300000015943571%2F&name=Tecnifibre%20Padel%20Team%20Padelballen%20-%203%20Ballen",
-    "updated": "2026-12-23",
-    "packLabel": "1 koker (3 ballen)"
   },
   {
     "productId": "head-pro",
@@ -1063,18 +1041,18 @@
     "fromPrice": null,
     "inStock": true,
     "url": "https://partner.bol.com/click/click?p=2&t=url&s=1571303&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Fhead-padel-pro-padelballen-padel-world-padel-tour-padel-ballen-2-blikken-van-3-ballen%2F9200000125739325%2F&name=Head%20Padel%20Pro%20padelballen%20padel%20-%20World%20Padel%20Tour%20padel%20ba",
-    "updated": "2026-12-23",
+    "updated": "2026-12-24",
     "packLabel": "2 kokers (6 ballen)"
   },
   {
     "productId": "head-pro-s",
     "shop": "bol",
     "packBalls": 12,
-    "price": 29.75,
+    "price": 30.9,
     "fromPrice": null,
     "inStock": true,
     "url": "https://partner.bol.com/click/click?p=2&t=url&s=1571303&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Fhead-pro-s-padel-ballen-4-pack%2F9300000192422244%2F&name=Head%20Pro%20S%20Padel%20Ballen%20-%204%20Pack%20(4%20Blikken%20%C3%A0%203%20ballen%20per%20s",
-    "updated": "2026-12-23",
+    "updated": "2026-12-24",
     "packLabel": "4 kokers (12 ballen)"
   },
   {
@@ -1085,29 +1063,29 @@
     "fromPrice": null,
     "inStock": true,
     "url": "https://partner.bol.com/click/click?p=2&t=url&s=1571303&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Fhead-padel-pro-s-padelballen-padel-4-blikken-12-ballen%2F9300000320419989%2F&name=Head%20Padel%20Pro%20S%2B%20-%20padelballen%20-%20padel%20-%204%20blikken%20-%2012%20bal",
-    "updated": "2026-12-23",
+    "updated": "2026-12-24",
     "packLabel": "4 kokers (12 ballen)"
   },
   {
     "productId": "babolat-court",
     "shop": "bol",
     "packBalls": 3,
-    "price": 12.5,
+    "price": 11.95,
     "fromPrice": null,
     "inStock": true,
     "url": "https://partner.bol.com/click/click?p=2&t=url&s=1571303&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Fbabolat-court-x3-padel-ballen-padel-3-ballen-geel%2F9300000041081013%2F&name=Babolat%20Court%20X3%20-%20padel%20ballen%20-%20Padel%20-%203%20Ballen%20-%20Geel",
-    "updated": "2026-12-23",
+    "updated": "2026-12-24",
     "packLabel": "1 koker (3 ballen)"
   },
   {
     "productId": "head-pro-s",
     "shop": "bol",
     "packBalls": 18,
-    "price": 46.5,
+    "price": 42.9,
     "fromPrice": null,
     "inStock": true,
     "url": "https://partner.bol.com/click/click?p=2&t=url&s=1571303&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Fhead-padelballen-pro-s-6-blikken-van-3-ballen-padel-ballen%2F9300000230129305%2F&name=Head%20Padelballen%20Pro%20S%20-%206%20blikken%20van%203%20ballen%20-%20Padel%20Ball",
-    "updated": "2026-12-23",
+    "updated": "2026-12-24",
     "packLabel": "6 kokers (18 ballen)"
   },
   {
@@ -1118,7 +1096,7 @@
     "fromPrice": 24.95,
     "inStock": true,
     "url": "https://partner.bol.com/click/click?p=2&t=url&s=1571303&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Fwilson-padel-rush-100-3-blikken-snelle-duurzame-padelballen%2F9300000230686820%2F&name=Wilson%20Padel%20Rush%20100-%203%20Blikken-%20(9%20Ballen)-%20Snelle%20%26%20Duurz",
-    "updated": "2026-12-23",
+    "updated": "2026-12-24",
     "packLabel": "3 kokers (9 ballen)"
   },
   {
@@ -1129,18 +1107,29 @@
     "fromPrice": null,
     "inStock": true,
     "url": "https://partner.bol.com/click/click?p=2&t=url&s=1571303&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Fhead-padelballen-pro-s-3-blikken-van-3-ballen-padel-ballen%2F9300000183631702%2F&name=Head%20Padelballen%20Pro%20S%20-%203%20blikken%20van%203%20ballen%20-%20Padel%20Ball",
-    "updated": "2026-12-23",
+    "updated": "2026-12-24",
     "packLabel": "3 kokers (9 ballen)"
+  },
+  {
+    "productId": "head-one",
+    "shop": "bol",
+    "packBalls": 6,
+    "price": 24.99,
+    "fromPrice": null,
+    "inStock": true,
+    "url": "https://partner.bol.com/click/click?p=2&t=url&s=1571303&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Fhead-padel-one-s-padelballen-2-blikken-van-3-ballen%2F9300000232368049%2F&name=Head%20Padel%20One%20-%20Padelballen%20-%202%20blikken%20van%203%20ballen",
+    "updated": "2026-12-24",
+    "packLabel": "2 kokers (6 ballen)"
   },
   {
     "productId": "head-pro-s",
     "shop": "bol",
     "packBalls": 72,
-    "price": 122.95,
+    "price": 128,
     "fromPrice": null,
     "inStock": true,
     "url": "https://partner.bol.com/click/click?p=2&t=url&s=1571303&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Fhead-pro-s-padel-ballen-24-kokers%2F9300000171904559%2F&name=Head%20Pro%20S%20Padel%20Ballen%20-%20Doos%20-%2024%20Kokers",
-    "updated": "2026-12-23",
+    "updated": "2026-12-24",
     "packLabel": "Doos (72 ballen)"
   },
   {
@@ -1151,18 +1140,18 @@
     "fromPrice": null,
     "inStock": true,
     "url": "https://partner.bol.com/click/click?p=2&t=url&s=1571303&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Fsiux-neo-speed-padel-ballen-3x-3-stuks%2F9300000350968586%2F&name=Siux%20NEO%20SPEED%20Padel%20Ballen%203x%203%20Stuks",
-    "updated": "2026-12-23",
+    "updated": "2026-12-24",
     "packLabel": "3 kokers (9 ballen)"
   },
   {
     "productId": "dunlop-team",
     "shop": "bol",
     "packBalls": 6,
-    "price": 19.95,
-    "fromPrice": null,
+    "price": 17.5,
+    "fromPrice": 18.5,
     "inStock": true,
     "url": "https://partner.bol.com/click/click?p=2&t=url&s=1571303&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Fdunlop-team-padelballen-padel-ballen-2x3%2F9200000127108050%2F&name=Dunlop%20Team%20Padelballen%20padel%20ballen%202x3",
-    "updated": "2026-12-23",
+    "updated": "2026-12-24",
     "packLabel": "2 kokers (6 ballen)"
   },
   {
@@ -1173,18 +1162,18 @@
     "fromPrice": null,
     "inStock": true,
     "url": "https://partner.bol.com/click/click?p=2&t=url&s=1571303&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Fsiux-neo-padel-ballen-12-ballen%2F9300000158730541%2F&name=SIUX%20NEO%20Padel%20ballen%20-%204%20*%203%20ballen",
-    "updated": "2026-12-23",
+    "updated": "2026-12-24",
     "packLabel": "4 kokers (12 ballen)"
   },
   {
     "productId": "babolat-ace",
     "shop": "bol",
     "packBalls": 3,
-    "price": 13.58,
+    "price": 14,
     "fromPrice": null,
     "inStock": true,
     "url": "https://partner.bol.com/click/click?p=2&t=url&s=1571303&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Fbabolat-padelballen-ace-3-stuks%2F9300000170837418%2F&name=Babolat%20Ace%20Padel%20Ballen%20-%203%20stuks",
-    "updated": "2026-12-23",
+    "updated": "2026-12-24",
     "packLabel": "1 koker (3 ballen)"
   },
   {
@@ -1195,7 +1184,7 @@
     "fromPrice": null,
     "inStock": true,
     "url": "https://partner.bol.com/click/click?p=2&t=url&s=1571303&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Ftecnifibre-padel-team-balls%2F9300000234321479%2F&name=Tecnifibre%20Padel%20Team%20Balls%20(3x3%20st.)",
-    "updated": "2026-12-23",
+    "updated": "2026-12-24",
     "packLabel": "3 kokers (9 ballen)"
   },
   {
@@ -1206,19 +1195,8 @@
     "fromPrice": null,
     "inStock": true,
     "url": "https://partner.bol.com/click/click?p=2&t=url&s=1571303&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Fwilson-padel-rush-100-1-blik-snelle-duurzame-padelballen%2F9300000230686942%2F&name=Wilson%20Padel%20Rush%20100-%201%20Blik%20(3%20Ballen)%20-%20Snelle%20%26%20Duurzame",
-    "updated": "2026-12-23",
+    "updated": "2026-12-24",
     "packLabel": "1 koker (3 ballen)"
-  },
-  {
-    "productId": "dunlop-fort",
-    "shop": "bol",
-    "packBalls": 4,
-    "price": 14.95,
-    "fromPrice": null,
-    "inStock": true,
-    "url": "https://partner.bol.com/click/click?p=2&t=url&s=1571303&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Fdunlop-fort-padel-3-1-padelballen-dunlop-fort-padel-padelballen-4-padelballen%2F9300000276505227%2F&name=Dunlop%20Fort%20Padel%20Bal%20(4-pack)",
-    "updated": "2026-12-23",
-    "packLabel": "1 koker (4 ballen)"
   },
   {
     "productId": "wilson-rush-100",
@@ -1228,8 +1206,19 @@
     "fromPrice": 28.5,
     "inStock": true,
     "url": "https://partner.bol.com/click/click?p=2&t=url&s=1571303&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Fwilson-rush-100-padelballen-padel-4-blikken-van-3-ballen%2F9300000168251445%2F&name=Wilson%20Rush%20100%20Padelballen%20padel%20-%204%20blikken%20van%203%20ballen",
-    "updated": "2026-12-23",
+    "updated": "2026-12-24",
     "packLabel": "4 kokers (12 ballen)"
+  },
+  {
+    "productId": "dunlop-fort",
+    "shop": "bol",
+    "packBalls": 4,
+    "price": 14.5,
+    "fromPrice": null,
+    "inStock": true,
+    "url": "https://partner.bol.com/click/click?p=2&t=url&s=1571303&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Fdunlop-fort-padel-3-1-padelballen-dunlop-fort-padel-padelballen-4-padelballen%2F9300000276505227%2F&name=Dunlop%20Fort%20Padel%20Bal%20(4-pack)",
+    "updated": "2026-12-24",
+    "packLabel": "1 koker (4 ballen)"
   },
   {
     "productId": "head-pro",
@@ -1239,7 +1228,7 @@
     "fromPrice": null,
     "inStock": true,
     "url": "https://partner.bol.com/click/click?p=2&t=url&s=1571303&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Fhead-pro-padel-ballen-4-pack%2F9300000192417922%2F&name=Head%20Pro%20Padel%20Ballen%20-%204%20Pack%20(4%20Blikken%20%C3%A0%203%20ballen%20per%20stu",
-    "updated": "2026-12-23",
+    "updated": "2026-12-24",
     "packLabel": "4 kokers (12 ballen)"
   },
   {
@@ -1250,19 +1239,8 @@
     "fromPrice": null,
     "inStock": true,
     "url": "https://partner.bol.com/click/click?p=2&t=url&s=1571303&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Fdunlop-d-tb-pro-padel-2x3pet-unisex-padelballen-geel%2F9300000246211019%2F&name=Dunlop-%20Padel%20bal-%20Pro%20padel%202x3-%20Geel",
-    "updated": "2026-12-23",
+    "updated": "2026-12-24",
     "packLabel": "2 kokers (6 ballen)"
-  },
-  {
-    "productId": "adidas-speed-rx",
-    "shop": "bol",
-    "packBalls": 72,
-    "price": 153,
-    "fromPrice": null,
-    "inStock": true,
-    "url": "https://partner.bol.com/click/click?p=2&t=url&s=1571303&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Fadidas-padelbal-speed-rx-doos-24-x-3-ballen%2F9300000181389985%2F&name=Adidas%20Padelbal%20Speed%20RX%20Doos%2024%20x%203%20Ballen",
-    "updated": "2026-12-23",
-    "packLabel": "Doos (72 ballen)"
   },
   {
     "productId": "dunlop-fort",
@@ -1272,8 +1250,19 @@
     "fromPrice": null,
     "inStock": true,
     "url": "https://partner.bol.com/click/click?p=2&t=url&s=1571303&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Fdunlop-fort-padel-ballen-3x-3-stuks%2F9300000350968598%2F&name=Dunlop%20FORT%20Padel%20Ballen%203x%203%20Stuks",
-    "updated": "2026-12-23",
+    "updated": "2026-12-24",
     "packLabel": "3 kokers (9 ballen)"
+  },
+  {
+    "productId": "adidas-speed-rx",
+    "shop": "bol",
+    "packBalls": 72,
+    "price": 153,
+    "fromPrice": null,
+    "inStock": true,
+    "url": "https://partner.bol.com/click/click?p=2&t=url&s=1571303&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Fadidas-padelbal-speed-rx-doos-24-x-3-ballen%2F9300000181389985%2F&name=Adidas%20Padelbal%20Speed%20RX%20Doos%2024%20x%203%20Ballen",
+    "updated": "2026-12-24",
+    "packLabel": "Doos (72 ballen)"
   },
   {
     "productId": "babolat-ace",
@@ -1283,51 +1272,7 @@
     "fromPrice": null,
     "inStock": true,
     "url": "https://partner.bol.com/click/click?p=2&t=url&s=1571303&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Fbabolat-padelballen-padel-tour-2-blikken-6-ballen-gratis-grip%2F9300000040891759%2F&name=Babolat%20ACE%20padelballen%20padel%20-%202%20blikken%206%20ballen",
-    "updated": "2026-12-23",
-    "packLabel": "2 kokers (6 ballen)"
-  },
-  {
-    "productId": "head-pro",
-    "shop": "bol",
-    "packBalls": 72,
-    "price": 128,
-    "fromPrice": null,
-    "inStock": true,
-    "url": "https://partner.bol.com/click/click?p=2&t=url&s=1571303&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Fhead-padel-pro-padel-ballen-doos-24-tubes%2F9300000031963178%2F&name=Head%20padel%20pro%20-%20padel%20ballen%20-%20doos%2024%20tubes",
-    "updated": "2026-12-23",
-    "packLabel": "Doos (72 ballen)"
-  },
-  {
-    "productId": "tecnifibre-team",
-    "shop": "bol",
-    "packBalls": 72,
-    "price": 99.99,
-    "fromPrice": null,
-    "inStock": true,
-    "url": "https://partner.bol.com/click/click?p=2&t=url&s=1571303&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Ftecnifibre-team-padel-ballen-doos-24-3%2F9300000161802779%2F&name=Tecnifibre%20Team%20padel%20ballen%20-%20doos%2024*3",
-    "updated": "2026-12-23",
-    "packLabel": "Doos (72 ballen)"
-  },
-  {
-    "productId": "wilson-rush-100",
-    "shop": "bol",
-    "packBalls": 72,
-    "price": 99.95,
-    "fromPrice": 102.95,
-    "inStock": true,
-    "url": "https://partner.bol.com/click/click?p=2&t=url&s=1571303&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Fwilson-rush-100-padel-ballen-doos-24-tubes%2F9300000168688619%2F&name=Wilson%20Rush%20100%20-%20Padel%20Ballen%20-%20Doos%2024%20tubes",
-    "updated": "2026-12-23",
-    "packLabel": "Doos (72 ballen)"
-  },
-  {
-    "productId": "wilson-rush-100",
-    "shop": "bol",
-    "packBalls": 6,
-    "price": 19,
-    "fromPrice": null,
-    "inStock": true,
-    "url": "https://partner.bol.com/click/click?p=2&t=url&s=1571303&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Fwilson-padel-rush-100-2-blikken-snelle-duurzame-padelballen%2F9300000230685864%2F&name=Wilson%20Padel%20Rush%20100-%202%20Blikken%20(6%20Ballen)%20-%20Snelle%20%26%20Duurz",
-    "updated": "2026-12-23",
+    "updated": "2026-12-24",
     "packLabel": "2 kokers (6 ballen)"
   },
   {
@@ -1338,8 +1283,52 @@
     "fromPrice": null,
     "inStock": true,
     "url": "https://partner.bol.com/click/click?p=2&t=url&s=1571303&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Fsiux-neo-padel-ballen%2F9300000158552969%2F&name=Siux%20NEO%20padel%20ballen%20(3%20per%20tube)",
-    "updated": "2026-12-23",
+    "updated": "2026-12-24",
     "packLabel": "1 koker (3 ballen)"
+  },
+  {
+    "productId": "head-pro",
+    "shop": "bol",
+    "packBalls": 72,
+    "price": 128,
+    "fromPrice": null,
+    "inStock": true,
+    "url": "https://partner.bol.com/click/click?p=2&t=url&s=1571303&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Fhead-padel-pro-padel-ballen-doos-24-tubes%2F9300000031963178%2F&name=Head%20padel%20pro%20-%20padel%20ballen%20-%20doos%2024%20tubes",
+    "updated": "2026-12-24",
+    "packLabel": "Doos (72 ballen)"
+  },
+  {
+    "productId": "tecnifibre-team",
+    "shop": "bol",
+    "packBalls": 72,
+    "price": 99.99,
+    "fromPrice": null,
+    "inStock": true,
+    "url": "https://partner.bol.com/click/click?p=2&t=url&s=1571303&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Ftecnifibre-team-padel-ballen-doos-24-3%2F9300000161802779%2F&name=Tecnifibre%20Team%20padel%20ballen%20-%20doos%2024*3",
+    "updated": "2026-12-24",
+    "packLabel": "Doos (72 ballen)"
+  },
+  {
+    "productId": "wilson-rush-100",
+    "shop": "bol",
+    "packBalls": 72,
+    "price": 99.95,
+    "fromPrice": 102.95,
+    "inStock": true,
+    "url": "https://partner.bol.com/click/click?p=2&t=url&s=1571303&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Fwilson-rush-100-padel-ballen-doos-24-tubes%2F9300000168688619%2F&name=Wilson%20Rush%20100%20-%20Padel%20Ballen%20-%20Doos%2024%20tubes",
+    "updated": "2026-12-24",
+    "packLabel": "Doos (72 ballen)"
+  },
+  {
+    "productId": "wilson-rush-100",
+    "shop": "bol",
+    "packBalls": 6,
+    "price": 19,
+    "fromPrice": null,
+    "inStock": true,
+    "url": "https://partner.bol.com/click/click?p=2&t=url&s=1571303&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Fwilson-padel-rush-100-2-blikken-snelle-duurzame-padelballen%2F9300000230685864%2F&name=Wilson%20Padel%20Rush%20100-%202%20Blikken%20(6%20Ballen)%20-%20Snelle%20%26%20Duurz",
+    "updated": "2026-12-24",
+    "packLabel": "2 kokers (6 ballen)"
   },
   {
     "productId": "drop-shot-speed-pro",
@@ -1349,19 +1338,8 @@
     "fromPrice": null,
     "inStock": true,
     "url": "https://partner.bol.com/click/click?p=2&t=url&s=1571303&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Fdrop-shot-speed-pro-padel-ballen-3-ballen-padel%2F9300000174329230%2F&name=Drop%20Shot%20Speed%20Pro%20Padel%20Ballen%20%E2%80%93%203%20Ballen%20Padel",
-    "updated": "2026-12-23",
+    "updated": "2026-12-24",
     "packLabel": "1 koker (3 ballen)"
-  },
-  {
-    "productId": "wilson-premier-padel-speed",
-    "shop": "bol",
-    "packBalls": 72,
-    "price": 142.95,
-    "fromPrice": null,
-    "inStock": true,
-    "url": "https://partner.bol.com/click/click?p=2&t=url&s=1571303&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Fwilson-premier-padel-speed-padelballen-doos-24-x-3st-72-ballen%2F9300000198061308%2F&name=Wilson%20Premier%20Padel%20Speed%20Padelballen%20Doos%2024%20x%203st%20-%2072%20ba",
-    "updated": "2026-12-23",
-    "packLabel": "Doos (72 ballen)"
   },
   {
     "productId": "drop-shot-training",
@@ -1371,19 +1349,19 @@
     "fromPrice": null,
     "inStock": true,
     "url": "https://partner.bol.com/click/click?p=2&t=url&s=1571303&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Fdrop-shot-2-blikken-training-padelballen%2F9300000020529377%2F&name=Drop%20Shot%20Training%20-%20Padel%20ballen%20-%20(2x3ballen)",
-    "updated": "2026-12-23",
+    "updated": "2026-12-24",
     "packLabel": "2 kokers (6 ballen)"
   },
   {
-    "productId": "wilson-premier-padel",
+    "productId": "wilson-premier-padel-speed",
     "shop": "bol",
-    "packBalls": 6,
-    "price": 23.95,
+    "packBalls": 72,
+    "price": 142.95,
     "fromPrice": null,
     "inStock": true,
-    "url": "https://partner.bol.com/click/click?p=2&t=url&s=1571303&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Fwilson-padelballen-premier-padel-6-ballen%2F9300000220236294%2F&name=Wilson%20Padelballen%20-%20Premier%20Padel%20-%206%20Ballen",
-    "updated": "2026-12-23",
-    "packLabel": "2 kokers (6 ballen)"
+    "url": "https://partner.bol.com/click/click?p=2&t=url&s=1571303&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Fwilson-premier-padel-speed-padelballen-doos-24-x-3st-72-ballen%2F9300000198061308%2F&name=Wilson%20Premier%20Padel%20Speed%20Padelballen%20Doos%2024%20x%203st%20-%2072%20ba",
+    "updated": "2026-12-24",
+    "packLabel": "Doos (72 ballen)"
   },
   {
     "productId": "head-pro",
@@ -1393,8 +1371,19 @@
     "fromPrice": null,
     "inStock": true,
     "url": "https://partner.bol.com/click/click?p=2&t=url&s=1571303&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Fhead-pro-padelballen-4-pack%2F9300000156768666%2F&name=Head%20-%20Pro%20Padel%20ballen%204-pack%20-%20Maximale%20controle%20-%20Langdur",
-    "updated": "2026-12-23",
+    "updated": "2026-12-24",
     "packLabel": "1 koker (4 ballen)"
+  },
+  {
+    "productId": "wilson-premier-padel",
+    "shop": "bol",
+    "packBalls": 6,
+    "price": 23.95,
+    "fromPrice": null,
+    "inStock": true,
+    "url": "https://partner.bol.com/click/click?p=2&t=url&s=1571303&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Fwilson-padelballen-premier-padel-6-ballen%2F9300000220236294%2F&name=Wilson%20Padelballen%20-%20Premier%20Padel%20-%206%20Ballen",
+    "updated": "2026-12-24",
+    "packLabel": "2 kokers (6 ballen)"
   },
   {
     "productId": "head-one",
@@ -1404,7 +1393,7 @@
     "fromPrice": null,
     "inStock": true,
     "url": "https://partner.bol.com/click/click?p=2&t=url&s=1571303&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Fhead-padel-one-tripack-9-ballen%2F9300000256591715%2F&name=Head%20-%20Padel%20One%20-%20tripack%20-%209%20ballen",
-    "updated": "2026-12-23",
+    "updated": "2026-12-24",
     "packLabel": "3 kokers (9 ballen)"
   },
   {
@@ -1415,7 +1404,7 @@
     "fromPrice": null,
     "inStock": true,
     "url": "https://partner.bol.com/click/click?p=2&t=url&s=1571303&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Fdunlop-fort-padel-balls-4-maal-3-tins%2F9300000221636934%2F&name=Dunlop%20Fort%20padel%20balls%204%20maal%203%20tins",
-    "updated": "2026-12-23",
+    "updated": "2026-12-24",
     "packLabel": "1 koker (3 ballen)"
   },
   {
@@ -1426,7 +1415,7 @@
     "fromPrice": null,
     "inStock": true,
     "url": "https://partner.bol.com/click/click?p=2&t=url&s=1571303&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Fhead-pro-padel-ballen-doos-24-kokers%2F9300000171905442%2F&name=Head%20Pro%20%2B%20Padel%20Ballen%20-%20Doos%20-%2024%20Kokers",
-    "updated": "2026-12-23",
+    "updated": "2026-12-24",
     "packLabel": "Doos (72 ballen)"
   },
   {
@@ -1437,7 +1426,7 @@
     "fromPrice": null,
     "inStock": true,
     "url": "https://partner.bol.com/click/click?p=2&t=url&s=1571303&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Fwilson-padelballen-premier-padel-doos-24-x-3-ballen%2F9300000180849460%2F&name=Wilson%20Padelballen%20Premier%20Padel%20Doos%2024%20x%203%20Ballen",
-    "updated": "2026-12-23",
+    "updated": "2026-12-24",
     "packLabel": "Doos (72 ballen)"
   },
   {
@@ -1448,7 +1437,7 @@
     "fromPrice": null,
     "inStock": true,
     "url": "https://partner.bol.com/click/click?p=2&t=url&s=1571303&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Fwilson-performance-x3-padelballen-3-blikken-9-padelballen-3-ballen-in-1-blik-drukbalans-padelbal-met-duurzame-rubberen-kern-goed-zichtbaar-voor-padelscholen-trainers-wilson-padel-padelbal-padel-ballen-padelballen-wilson%2F9300000452647411%2F&name=Wilson%20Performance%20X3%20Padelballen%20%E2%80%93%203%20blikken%20-%209%20padelballe",
-    "updated": "2026-12-23",
+    "updated": "2026-12-24",
     "packLabel": "3 kokers (9 ballen)"
   },
   {
@@ -1459,7 +1448,7 @@
     "fromPrice": null,
     "inStock": true,
     "url": "https://partner.bol.com/click/click?p=2&t=url&s=1571303&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Fbabolat-ace-padel-tripack%2F9300000249014184%2F&name=Babolat%20Ace%20Padel%20-%203%20blikken%20-%209%20ballen",
-    "updated": "2026-12-23",
+    "updated": "2026-12-24",
     "packLabel": "3 kokers (9 ballen)"
   },
   {
@@ -1470,18 +1459,18 @@
     "fromPrice": null,
     "inStock": true,
     "url": "https://partner.bol.com/click/click?p=2&t=url&s=1571303&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Fdunlop-fort-padel-ballen-24x-3-stuks%2F9300000350968539%2F&name=Dunlop%20FORT%20Padel%20Ballen%2024x%203%20Stuks",
-    "updated": "2026-12-23",
+    "updated": "2026-12-24",
     "packLabel": "Doos (72 ballen)"
   },
   {
     "productId": "wilson-performance",
     "shop": "bol",
     "packBalls": 9,
-    "price": 13.9,
+    "price": 19.95,
     "fromPrice": null,
     "inStock": true,
     "url": "https://partner.bol.com/click/click?p=2&t=url&s=1571303&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Ftripack-of-3-wilson-performance-padel-balls%2F9300000450510867%2F&name=Tripack%20Of%203%20Wilson%20Performance%20Padel%20Balls",
-    "updated": "2026-12-23",
+    "updated": "2026-12-24",
     "packLabel": "3 kokers (9 ballen)"
   }
 ]
