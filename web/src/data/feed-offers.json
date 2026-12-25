@@ -1,10 +1,24 @@
 {
-  "generated": "2026-12-24",
+  "generated": "2026-12-25",
   "feeds": {
     "bol": {
       "network": "bol",
-      "updated": "2026-12-24",
+      "updated": "2026-12-25",
       "offers": [
+        {
+          "title": "Head Padel Pro S+ Padelballen (3-pack)",
+          "brand": "",
+          "category": "Sports Equipment Padelballen",
+          "price": 14,
+          "fromPrice": null,
+          "inStock": true,
+          "url": "https://partner.bol.com/click/click?p=2&t=url&s=1571303&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Fhead-padel-pro-s-padelballen-padel-1-blik-3-ballen%2F9300000196785768%2F&name=Head%20Padel%20Pro%20S%2B%20Padelballen%20(3-pack)",
+          "image": "https://media.s-bol.com/x0oDNv0vkOyJ/wp5g4Qz/250x200.jpg",
+          "ean": "0072489403030",
+          "packBalls": 3,
+          "shop": "bol",
+          "updated": "2026-12-25"
+        },
         {
           "title": "Head Padel Pro+ Padelballen 3 stuks",
           "brand": "",
@@ -17,21 +31,7 @@
           "ean": "0072489402033",
           "packBalls": 3,
           "shop": "bol",
-          "updated": "2026-12-24"
-        },
-        {
-          "title": "Head Padel Pro S+ Padelballen (3-pack)",
-          "brand": "",
-          "category": "Sports Equipment Padelballen",
-          "price": 12.05,
-          "fromPrice": null,
-          "inStock": true,
-          "url": "https://partner.bol.com/click/click?p=2&t=url&s=1571303&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Fhead-padel-pro-s-padelballen-padel-1-blik-3-ballen%2F9300000196785768%2F&name=Head%20Padel%20Pro%20S%2B%20Padelballen%20(3-pack)",
-          "image": "https://media.s-bol.com/x0oDNv0vkOyJ/wp5g4Qz/250x200.jpg",
-          "ean": "0072489403030",
-          "packBalls": 3,
-          "shop": "bol",
-          "updated": "2026-12-24"
+          "updated": "2026-12-25"
         },
         {
           "title": "Head Padel Pro S+ - padelballen - padel - 3 blikken - 9 ballen",
@@ -45,217 +45,7 @@
           "ean": "6097238652631",
           "packBalls": 9,
           "shop": "bol",
-          "updated": "2026-12-24"
-        },
-        {
-          "title": "Tripack Of 3 Wilson Premier Padel Speed 3-ball Canisters",
-          "brand": "",
-          "category": "Sports Equipment Padelballen",
-          "price": 24,
-          "fromPrice": null,
-          "inStock": true,
-          "url": "https://partner.bol.com/click/click?p=2&t=url&s=1571303&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Ftripack-of-3-wilson-premier-padel-speed-3-ball-canisters%2F9300000250300740%2F&name=Tripack%20Of%203%20Wilson%20Premier%20Padel%20Speed%203-ball%20Canisters",
-          "image": "https://media.s-bol.com/g0DW9Z6qBZJG/98wq3Ox/250x200.jpg",
-          "ean": "8458000000117",
-          "packBalls": 9,
-          "shop": "bol",
-          "updated": "2026-12-24"
-        },
-        {
-          "title": "Head Padel Pro S padelballen - Officiële World Padel Tour padel ballen - 1 Blik met 3 padel ballen",
-          "brand": "",
-          "category": "Sports Equipment Padelballen",
-          "price": 16.5,
-          "fromPrice": null,
-          "inStock": true,
-          "url": "https://partner.bol.com/click/click?p=2&t=url&s=1571303&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Fhead-padel-pro-s-padelballen-officiele-world-padel-tour-padel-ballen-1-blik-met-3-padel-ballen%2F9200000104059331%2F&name=Head%20Padel%20Pro%20S%20padelballen%20-%20Offici%C3%ABle%20World%20Padel%20Tour%20pa",
-          "image": "https://media.s-bol.com/jK5XjmN1JOXv/OYg2QEL/250x200.jpg",
-          "ean": "0072489757133",
-          "packBalls": 3,
-          "shop": "bol",
-          "updated": "2026-12-24"
-        },
-        {
-          "title": "Head Padel Pro S Padelballen Padel - Officiele World Padel Tour Padel Ballen - 2 Blikken van 3 Ballen",
-          "brand": "",
-          "category": "Sports Equipment Padelballen",
-          "price": 19.9,
-          "fromPrice": null,
-          "inStock": true,
-          "url": "https://partner.bol.com/click/click?p=2&t=url&s=1571303&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Fhead-padel-pro-s-padelballen-padel-officiele-world-padel-tour-padel-ballen-2-blikken-van-3-ballen%2F9200000125081822%2F&name=Head%20Padel%20Pro%20S%20Padelballen%20Padel%20-%20Officiele%20World%20Padel%20T",
-          "image": "https://media.s-bol.com/YmlmJMqjx48A/2k89G3j/250x200.jpg",
-          "ean": "0072489757126",
-          "packBalls": 6,
-          "shop": "bol",
-          "updated": "2026-12-24"
-        },
-        {
-          "title": "Tretorn - Padel ballen - Serie Tour - 3 ballen",
-          "brand": "",
-          "category": "Sports Equipment Padelballen",
-          "price": 11.65,
-          "fromPrice": 12.5,
-          "inStock": true,
-          "url": "https://partner.bol.com/click/click?p=2&t=url&s=1571303&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Ftretorn-padel-ballen-serie-tour-3-ballen%2F9300000071787897%2F&name=Tretorn%20-%20Padel%20ballen%20-%20Serie%20Tour%20-%203%20ballen",
-          "image": "https://media.s-bol.com/V6GzDp3JPBlX/91EJvzD/250x200.jpg",
-          "ean": "7333250532711",
-          "packBalls": 3,
-          "shop": "bol",
-          "updated": "2026-12-24"
-        },
-        {
-          "title": "OXDOG BOOST+ Padel Ball tube 3pack",
-          "brand": "",
-          "category": "Sports Equipment Padelballen",
-          "price": 9.99,
-          "fromPrice": null,
-          "inStock": true,
-          "url": "https://partner.bol.com/click/click?p=2&t=url&s=1571303&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Foxdog-boost-padelbal-tube-3-ballen%2F9300000256792752%2F&name=OXDOG%20BOOST%2B%20Padel%20Ball%20tube%203pack",
-          "image": "https://media.s-bol.com/Y8zOJDjkzx80/El59DPm/250x200.jpg",
-          "ean": "7340151650574",
-          "packBalls": 3,
-          "shop": "bol",
-          "updated": "2026-12-24"
-        },
-        {
-          "title": "Head Pro Padel Ballen - 3 Pack (3 blikken à 3 ballen per stuk)",
-          "brand": "",
-          "category": "Sports Equipment Padelballen",
-          "price": 27.9,
-          "fromPrice": null,
-          "inStock": true,
-          "url": "https://partner.bol.com/click/click?p=2&t=url&s=1571303&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Fhead-pro-padel-ballen-3-pack%2F9300000192417854%2F&name=Head%20Pro%20Padel%20Ballen%20-%203%20Pack%20(3%20blikken%20%C3%A0%203%20ballen%20per%20stu",
-          "image": "https://media.s-bol.com/mW59k1523603/XDpZBOl/250x200.jpg",
-          "ean": "8720892436443",
-          "packBalls": 9,
-          "shop": "bol",
-          "updated": "2026-12-24"
-        },
-        {
-          "title": "Head Padel Pro padelballen padel - World Padel Tour padel ballen - 2 blikken van 3 ballen",
-          "brand": "",
-          "category": "Sports Equipment Padelballen",
-          "price": 21.9,
-          "fromPrice": null,
-          "inStock": true,
-          "url": "https://partner.bol.com/click/click?p=2&t=url&s=1571303&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Fhead-padel-pro-padelballen-padel-world-padel-tour-padel-ballen-2-blikken-van-3-ballen%2F9200000125739325%2F&name=Head%20Padel%20Pro%20padelballen%20padel%20-%20World%20Padel%20Tour%20padel%20ba",
-          "image": "https://media.s-bol.com/q0KZjQrLpE2R/8q6Kv9W/250x200.jpg",
-          "ean": "0072489758116",
-          "packBalls": 6,
-          "shop": "bol",
-          "updated": "2026-12-24"
-        },
-        {
-          "title": "HEAD  Padel - Padelballen - 3 pack - 9 padel ballen",
-          "brand": "",
-          "category": "Sports Equipment Padelballen",
-          "price": 19.95,
-          "fromPrice": null,
-          "inStock": true,
-          "url": "https://partner.bol.com/click/click?p=2&t=url&s=1571303&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Fhead-padel-padelballen-3-pack-9-padel-ballen%2F9200000116672366%2F&name=HEAD%20%20Padel%20-%20Padelballen%20-%203%20pack%20-%209%20padel%20ballen",
-          "image": "https://media.s-bol.com/wJDpgqE9R0Rg/83A1j33/250x200.jpg",
-          "ean": "0072489756518",
-          "packBalls": 9,
-          "shop": "bol",
-          "updated": "2026-12-24"
-        },
-        {
-          "title": "Can Of Balls Padel Head Cs",
-          "brand": "",
-          "category": "Sports Equipment Padelballen",
-          "price": 11.85,
-          "fromPrice": null,
-          "inStock": true,
-          "url": "https://partner.bol.com/click/click?p=2&t=url&s=1571303&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Fcan-of-balls-padel-head-cs%2F9300000378502642%2F&name=Can%20Of%20Balls%20Padel%20Head%20Cs",
-          "image": "https://media.s-bol.com/vGjPAxRGvZWV/qQYAg6r/250x200.jpg",
-          "ean": "0072489775540",
-          "packBalls": 3,
-          "shop": "bol",
-          "updated": "2026-12-24"
-        },
-        {
-          "title": "Head Pro S Padel Ballen - 4 Pack (4 Blikken à 3 ballen per stuk)",
-          "brand": "",
-          "category": "Sports Equipment Padelballen",
-          "price": 30.9,
-          "fromPrice": null,
-          "inStock": true,
-          "url": "https://partner.bol.com/click/click?p=2&t=url&s=1571303&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Fhead-pro-s-padel-ballen-4-pack%2F9300000192422244%2F&name=Head%20Pro%20S%20Padel%20Ballen%20-%204%20Pack%20(4%20Blikken%20%C3%A0%203%20ballen%20per%20s",
-          "image": "https://media.s-bol.com/gW0WkzqwlJ59/Kr9JxKY/250x200.jpg",
-          "ean": "8720892436429",
-          "packBalls": 12,
-          "shop": "bol",
-          "updated": "2026-12-24"
-        },
-        {
-          "title": "Head Padel Pro S+ - padelballen - padel - 4 blikken - 12 ballen",
-          "brand": "",
-          "category": "Sports Equipment Padelballen",
-          "price": 30.9,
-          "fromPrice": null,
-          "inStock": true,
-          "url": "https://partner.bol.com/click/click?p=2&t=url&s=1571303&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Fhead-padel-pro-s-padelballen-padel-4-blikken-12-ballen%2F9300000320419989%2F&name=Head%20Padel%20Pro%20S%2B%20-%20padelballen%20-%20padel%20-%204%20blikken%20-%2012%20bal",
-          "image": "https://media.s-bol.com/xXk4GxvnOmE3/ZVAywyQ/250x200.jpg",
-          "ean": "6153509933998",
-          "packBalls": 12,
-          "shop": "bol",
-          "updated": "2026-12-24"
-        },
-        {
-          "title": "Babolat Court X3 - padel ballen - Padel - 3 Ballen - Geel",
-          "brand": "",
-          "category": "Sports Equipment Padelballen",
-          "price": 11.95,
-          "fromPrice": null,
-          "inStock": true,
-          "url": "https://partner.bol.com/click/click?p=2&t=url&s=1571303&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Fbabolat-court-x3-padel-ballen-padel-3-ballen-geel%2F9300000041081013%2F&name=Babolat%20Court%20X3%20-%20padel%20ballen%20-%20Padel%20-%203%20Ballen%20-%20Geel",
-          "image": "https://media.s-bol.com/p3vqMJnVXBJp/jqQMKnz/250x200.jpg",
-          "ean": "3324921909813",
-          "packBalls": 3,
-          "shop": "bol",
-          "updated": "2026-12-24"
-        },
-        {
-          "title": "Head Padelballen Pro S - 6 blikken van 3 ballen - Padel Ballen",
-          "brand": "",
-          "category": "Sports Equipment Padelballen",
-          "price": 42.9,
-          "fromPrice": null,
-          "inStock": true,
-          "url": "https://partner.bol.com/click/click?p=2&t=url&s=1571303&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Fhead-padelballen-pro-s-6-blikken-van-3-ballen-padel-ballen%2F9300000230129305%2F&name=Head%20Padelballen%20Pro%20S%20-%206%20blikken%20van%203%20ballen%20-%20Padel%20Ball",
-          "image": "https://media.s-bol.com/mp05yxBOAmor/W6ym3pX/250x200.jpg",
-          "ean": "6150545632670",
-          "packBalls": 18,
-          "shop": "bol",
-          "updated": "2026-12-24"
-        },
-        {
-          "title": "Wilson Padel Rush 100- 3 Blikken- (9 Ballen)- Snelle & Duurzame Padelballen",
-          "brand": "",
-          "category": "Sports Equipment Padelballen",
-          "price": 20,
-          "fromPrice": 24.95,
-          "inStock": true,
-          "url": "https://partner.bol.com/click/click?p=2&t=url&s=1571303&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Fwilson-padel-rush-100-3-blikken-snelle-duurzame-padelballen%2F9300000230686820%2F&name=Wilson%20Padel%20Rush%20100-%203%20Blikken-%20(9%20Ballen)-%20Snelle%20%26%20Duurz",
-          "image": "https://media.s-bol.com/mpgxAQNO1Ekn/5yGy5JA/250x200.jpg",
-          "ean": "9507578329614",
-          "packBalls": 9,
-          "shop": "bol",
-          "updated": "2026-12-24"
-        },
-        {
-          "title": "Head Padelballen Pro S - 3 blikken van 3 ballen - Padel Ballen",
-          "brand": "",
-          "category": "Sports Equipment Padelballen",
-          "price": 24.99,
-          "fromPrice": null,
-          "inStock": true,
-          "url": "https://partner.bol.com/click/click?p=2&t=url&s=1571303&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Fhead-padelballen-pro-s-3-blikken-van-3-ballen-padel-ballen%2F9300000183631702%2F&name=Head%20Padelballen%20Pro%20S%20-%203%20blikken%20van%203%20ballen%20-%20Padel%20Ball",
-          "image": "https://media.s-bol.com/RVDqVGELXNqY/L9AK7mr/250x200.jpg",
-          "ean": "6150535698693",
-          "packBalls": 9,
-          "shop": "bol",
-          "updated": "2026-12-24"
+          "updated": "2026-12-25"
         },
         {
           "title": "Head Padel One - Padelballen - 2 blikken van 3 ballen",
@@ -269,7 +59,231 @@
           "ean": "9505739158950",
           "packBalls": 6,
           "shop": "bol",
-          "updated": "2026-12-24"
+          "updated": "2026-12-25"
+        },
+        {
+          "title": "Tripack Of 3 Wilson Premier Padel Speed 3-ball Canisters",
+          "brand": "",
+          "category": "Sports Equipment Padelballen",
+          "price": 24,
+          "fromPrice": null,
+          "inStock": true,
+          "url": "https://partner.bol.com/click/click?p=2&t=url&s=1571303&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Ftripack-of-3-wilson-premier-padel-speed-3-ball-canisters%2F9300000250300740%2F&name=Tripack%20Of%203%20Wilson%20Premier%20Padel%20Speed%203-ball%20Canisters",
+          "image": "https://media.s-bol.com/g0DW9Z6qBZJG/98wq3Ox/250x200.jpg",
+          "ean": "8458000000117",
+          "packBalls": 9,
+          "shop": "bol",
+          "updated": "2026-12-25"
+        },
+        {
+          "title": "Head Padel Pro S padelballen - Officiële World Padel Tour padel ballen - 1 Blik met 3 padel ballen",
+          "brand": "",
+          "category": "Sports Equipment Padelballen",
+          "price": 16.5,
+          "fromPrice": null,
+          "inStock": true,
+          "url": "https://partner.bol.com/click/click?p=2&t=url&s=1571303&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Fhead-padel-pro-s-padelballen-officiele-world-padel-tour-padel-ballen-1-blik-met-3-padel-ballen%2F9200000104059331%2F&name=Head%20Padel%20Pro%20S%20padelballen%20-%20Offici%C3%ABle%20World%20Padel%20Tour%20pa",
+          "image": "https://media.s-bol.com/jK5XjmN1JOXv/OYg2QEL/250x200.jpg",
+          "ean": "0072489757133",
+          "packBalls": 3,
+          "shop": "bol",
+          "updated": "2026-12-25"
+        },
+        {
+          "title": "Tretorn - Padel ballen - Serie Tour - 3 ballen",
+          "brand": "",
+          "category": "Sports Equipment Padelballen",
+          "price": 11.65,
+          "fromPrice": 12.5,
+          "inStock": true,
+          "url": "https://partner.bol.com/click/click?p=2&t=url&s=1571303&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Ftretorn-padel-ballen-serie-tour-3-ballen%2F9300000071787897%2F&name=Tretorn%20-%20Padel%20ballen%20-%20Serie%20Tour%20-%203%20ballen",
+          "image": "https://media.s-bol.com/V6GzDp3JPBlX/91EJvzD/250x200.jpg",
+          "ean": "7333250532711",
+          "packBalls": 3,
+          "shop": "bol",
+          "updated": "2026-12-25"
+        },
+        {
+          "title": "Head Padel Pro S Padelballen Padel - Officiele World Padel Tour Padel Ballen - 2 Blikken van 3 Ballen",
+          "brand": "",
+          "category": "Sports Equipment Padelballen",
+          "price": 19.9,
+          "fromPrice": null,
+          "inStock": true,
+          "url": "https://partner.bol.com/click/click?p=2&t=url&s=1571303&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Fhead-padel-pro-s-padelballen-padel-officiele-world-padel-tour-padel-ballen-2-blikken-van-3-ballen%2F9200000125081822%2F&name=Head%20Padel%20Pro%20S%20Padelballen%20Padel%20-%20Officiele%20World%20Padel%20T",
+          "image": "https://media.s-bol.com/YmlmJMqjx48A/2k89G3j/250x200.jpg",
+          "ean": "0072489757126",
+          "packBalls": 6,
+          "shop": "bol",
+          "updated": "2026-12-25"
+        },
+        {
+          "title": "OXDOG BOOST+ Padel Ball tube 3pack",
+          "brand": "",
+          "category": "Sports Equipment Padelballen",
+          "price": 9.99,
+          "fromPrice": null,
+          "inStock": true,
+          "url": "https://partner.bol.com/click/click?p=2&t=url&s=1571303&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Foxdog-boost-padelbal-tube-3-ballen%2F9300000256792752%2F&name=OXDOG%20BOOST%2B%20Padel%20Ball%20tube%203pack",
+          "image": "https://media.s-bol.com/Y8zOJDjkzx80/El59DPm/250x200.jpg",
+          "ean": "7340151650574",
+          "packBalls": 3,
+          "shop": "bol",
+          "updated": "2026-12-25"
+        },
+        {
+          "title": "Head Pro Padel Ballen - 3 Pack (3 blikken à 3 ballen per stuk)",
+          "brand": "",
+          "category": "Sports Equipment Padelballen",
+          "price": 27.9,
+          "fromPrice": null,
+          "inStock": true,
+          "url": "https://partner.bol.com/click/click?p=2&t=url&s=1571303&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Fhead-pro-padel-ballen-3-pack%2F9300000192417854%2F&name=Head%20Pro%20Padel%20Ballen%20-%203%20Pack%20(3%20blikken%20%C3%A0%203%20ballen%20per%20stu",
+          "image": "https://media.s-bol.com/mW59k1523603/XDpZBOl/250x200.jpg",
+          "ean": "8720892436443",
+          "packBalls": 9,
+          "shop": "bol",
+          "updated": "2026-12-25"
+        },
+        {
+          "title": "Babolat Court padelballen - padel ballen - 3 blikken - 9 ballen",
+          "brand": "",
+          "category": "Sports Equipment Padelballen",
+          "price": 23.99,
+          "fromPrice": null,
+          "inStock": true,
+          "url": "https://partner.bol.com/click/click?p=2&t=url&s=1571303&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Fbabolat-court-padelballen-padel-ballen-3x3-grip%2F9300000168278256%2F&name=Babolat%20Court%20padelballen%20-%20padel%20ballen%20-%203%20blikken%20-%209%20bal",
+          "image": "https://media.s-bol.com/xmWWGM54LVWJ/45Z6g1/250x200.jpg",
+          "ean": "0706843649160",
+          "packBalls": 9,
+          "shop": "bol",
+          "updated": "2026-12-25"
+        },
+        {
+          "title": "Head Padel Pro padelballen padel - World Padel Tour padel ballen - 2 blikken van 3 ballen",
+          "brand": "",
+          "category": "Sports Equipment Padelballen",
+          "price": 21.9,
+          "fromPrice": null,
+          "inStock": true,
+          "url": "https://partner.bol.com/click/click?p=2&t=url&s=1571303&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Fhead-padel-pro-padelballen-padel-world-padel-tour-padel-ballen-2-blikken-van-3-ballen%2F9200000125739325%2F&name=Head%20Padel%20Pro%20padelballen%20padel%20-%20World%20Padel%20Tour%20padel%20ba",
+          "image": "https://media.s-bol.com/q0KZjQrLpE2R/8q6Kv9W/250x200.jpg",
+          "ean": "0072489758116",
+          "packBalls": 6,
+          "shop": "bol",
+          "updated": "2026-12-25"
+        },
+        {
+          "title": "HEAD  Padel - Padelballen - 3 pack - 9 padel ballen",
+          "brand": "",
+          "category": "Sports Equipment Padelballen",
+          "price": 19.95,
+          "fromPrice": null,
+          "inStock": true,
+          "url": "https://partner.bol.com/click/click?p=2&t=url&s=1571303&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Fhead-padel-padelballen-3-pack-9-padel-ballen%2F9200000116672366%2F&name=HEAD%20%20Padel%20-%20Padelballen%20-%203%20pack%20-%209%20padel%20ballen",
+          "image": "https://media.s-bol.com/wJDpgqE9R0Rg/83A1j33/250x200.jpg",
+          "ean": "0072489756518",
+          "packBalls": 9,
+          "shop": "bol",
+          "updated": "2026-12-25"
+        },
+        {
+          "title": "Can Of Balls Padel Head Cs",
+          "brand": "",
+          "category": "Sports Equipment Padelballen",
+          "price": 11.85,
+          "fromPrice": null,
+          "inStock": true,
+          "url": "https://partner.bol.com/click/click?p=2&t=url&s=1571303&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Fcan-of-balls-padel-head-cs%2F9300000378502642%2F&name=Can%20Of%20Balls%20Padel%20Head%20Cs",
+          "image": "https://media.s-bol.com/vGjPAxRGvZWV/qQYAg6r/250x200.jpg",
+          "ean": "0072489775540",
+          "packBalls": 3,
+          "shop": "bol",
+          "updated": "2026-12-25"
+        },
+        {
+          "title": "Head Pro S Padel Ballen - 4 Pack (4 Blikken à 3 ballen per stuk)",
+          "brand": "",
+          "category": "Sports Equipment Padelballen",
+          "price": 30.9,
+          "fromPrice": null,
+          "inStock": true,
+          "url": "https://partner.bol.com/click/click?p=2&t=url&s=1571303&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Fhead-pro-s-padel-ballen-4-pack%2F9300000192422244%2F&name=Head%20Pro%20S%20Padel%20Ballen%20-%204%20Pack%20(4%20Blikken%20%C3%A0%203%20ballen%20per%20s",
+          "image": "https://media.s-bol.com/gW0WkzqwlJ59/Kr9JxKY/250x200.jpg",
+          "ean": "8720892436429",
+          "packBalls": 12,
+          "shop": "bol",
+          "updated": "2026-12-25"
+        },
+        {
+          "title": "Head Padel Pro S+ - padelballen - padel - 4 blikken - 12 ballen",
+          "brand": "",
+          "category": "Sports Equipment Padelballen",
+          "price": 30.9,
+          "fromPrice": null,
+          "inStock": true,
+          "url": "https://partner.bol.com/click/click?p=2&t=url&s=1571303&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Fhead-padel-pro-s-padelballen-padel-4-blikken-12-ballen%2F9300000320419989%2F&name=Head%20Padel%20Pro%20S%2B%20-%20padelballen%20-%20padel%20-%204%20blikken%20-%2012%20bal",
+          "image": "https://media.s-bol.com/xXk4GxvnOmE3/ZVAywyQ/250x200.jpg",
+          "ean": "6153509933998",
+          "packBalls": 12,
+          "shop": "bol",
+          "updated": "2026-12-25"
+        },
+        {
+          "title": "Babolat Court X3 - padel ballen - Padel - 3 Ballen - Geel",
+          "brand": "",
+          "category": "Sports Equipment Padelballen",
+          "price": 11.95,
+          "fromPrice": null,
+          "inStock": true,
+          "url": "https://partner.bol.com/click/click?p=2&t=url&s=1571303&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Fbabolat-court-x3-padel-ballen-padel-3-ballen-geel%2F9300000041081013%2F&name=Babolat%20Court%20X3%20-%20padel%20ballen%20-%20Padel%20-%203%20Ballen%20-%20Geel",
+          "image": "https://media.s-bol.com/p3vqMJnVXBJp/jqQMKnz/250x200.jpg",
+          "ean": "3324921909813",
+          "packBalls": 3,
+          "shop": "bol",
+          "updated": "2026-12-25"
+        },
+        {
+          "title": "Head Padelballen Pro S - 6 blikken van 3 ballen - Padel Ballen",
+          "brand": "",
+          "category": "Sports Equipment Padelballen",
+          "price": 42.9,
+          "fromPrice": null,
+          "inStock": true,
+          "url": "https://partner.bol.com/click/click?p=2&t=url&s=1571303&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Fhead-padelballen-pro-s-6-blikken-van-3-ballen-padel-ballen%2F9300000230129305%2F&name=Head%20Padelballen%20Pro%20S%20-%206%20blikken%20van%203%20ballen%20-%20Padel%20Ball",
+          "image": "https://media.s-bol.com/mp05yxBOAmor/W6ym3pX/250x200.jpg",
+          "ean": "6150545632670",
+          "packBalls": 18,
+          "shop": "bol",
+          "updated": "2026-12-25"
+        },
+        {
+          "title": "Wilson Padel Rush 100- 3 Blikken- (9 Ballen)- Snelle & Duurzame Padelballen",
+          "brand": "",
+          "category": "Sports Equipment Padelballen",
+          "price": 20,
+          "fromPrice": 24.95,
+          "inStock": true,
+          "url": "https://partner.bol.com/click/click?p=2&t=url&s=1571303&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Fwilson-padel-rush-100-3-blikken-snelle-duurzame-padelballen%2F9300000230686820%2F&name=Wilson%20Padel%20Rush%20100-%203%20Blikken-%20(9%20Ballen)-%20Snelle%20%26%20Duurz",
+          "image": "https://media.s-bol.com/mpgxAQNO1Ekn/5yGy5JA/250x200.jpg",
+          "ean": "9507578329614",
+          "packBalls": 9,
+          "shop": "bol",
+          "updated": "2026-12-25"
+        },
+        {
+          "title": "Head Padelballen Pro S - 3 blikken van 3 ballen - Padel Ballen",
+          "brand": "",
+          "category": "Sports Equipment Padelballen",
+          "price": 24.99,
+          "fromPrice": null,
+          "inStock": true,
+          "url": "https://partner.bol.com/click/click?p=2&t=url&s=1571303&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Fhead-padelballen-pro-s-3-blikken-van-3-ballen-padel-ballen%2F9300000183631702%2F&name=Head%20Padelballen%20Pro%20S%20-%203%20blikken%20van%203%20ballen%20-%20Padel%20Ball",
+          "image": "https://media.s-bol.com/RVDqVGELXNqY/L9AK7mr/250x200.jpg",
+          "ean": "6150535698693",
+          "packBalls": 9,
+          "shop": "bol",
+          "updated": "2026-12-25"
         },
         {
           "title": "Matchu Sports - Padel ballen - 1 blik van 3 padelballen - 45% wol - Pro kwaliteit",
@@ -283,7 +297,7 @@
           "ean": "8718819923121",
           "packBalls": 3,
           "shop": "bol",
-          "updated": "2026-12-24"
+          "updated": "2026-12-25"
         },
         {
           "title": "Head Pro S Padel Ballen - Doos - 24 Kokers",
@@ -297,7 +311,7 @@
           "ean": "9783598220494",
           "packBalls": 72,
           "shop": "bol",
-          "updated": "2026-12-24"
+          "updated": "2026-12-25"
         },
         {
           "title": "Tretorn Serie + Padel Tour Padelballen (omdoos 24 cans a 3 ballen)",
@@ -311,7 +325,7 @@
           "ean": "6096122158129",
           "packBalls": 72,
           "shop": "bol",
-          "updated": "2026-12-24"
+          "updated": "2026-12-25"
         },
         {
           "title": "Siux NEO SPEED Padel Ballen 3x 3 Stuks",
@@ -325,7 +339,7 @@
           "ean": "7438206114109",
           "packBalls": 9,
           "shop": "bol",
-          "updated": "2026-12-24"
+          "updated": "2026-12-25"
         },
         {
           "title": "Head Padelballen - 3 blikken - 9 ballen - Padel Ballen",
@@ -339,7 +353,7 @@
           "ean": "6097729041050",
           "packBalls": 9,
           "shop": "bol",
-          "updated": "2026-12-24"
+          "updated": "2026-12-25"
         },
         {
           "title": "Dunlop Team Padelballen padel ballen 2x3",
@@ -353,21 +367,7 @@
           "ean": "0726424114757",
           "packBalls": 6,
           "shop": "bol",
-          "updated": "2026-12-24"
-        },
-        {
-          "title": "SIUX NEO Speed Padel ballen - 12 ballen ( 4 blikken met 3 ballen)",
-          "brand": "",
-          "category": "Sports Equipment Padelballen",
-          "price": 33.95,
-          "fromPrice": null,
-          "inStock": true,
-          "url": "https://partner.bol.com/click/click?p=2&t=url&s=1571303&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Fsiux-neo-speed-padel-ballen-12-ballen%2F9300000158701799%2F&name=SIUX%20NEO%20Speed%20Padel%20ballen%20-%2012%20ballen%20(%204%20blikken%20met%203%20ba",
-          "image": "https://media.s-bol.com/YnV6jmk6rPAK/KwqpnM/250x200.jpg",
-          "ean": "8436575384047",
-          "packBalls": 12,
-          "shop": "bol",
-          "updated": "2026-12-24"
+          "updated": "2026-12-25"
         },
         {
           "title": "Head Pro Padel Ballen - Duo Pack (2 blikken à 3 ballen per stuk)",
@@ -381,7 +381,7 @@
           "ean": "8720892436405",
           "packBalls": 6,
           "shop": "bol",
-          "updated": "2026-12-24"
+          "updated": "2026-12-25"
         },
         {
           "title": "Babolat Ace Padel Ballen - 3 stuks",
@@ -395,7 +395,21 @@
           "ean": "3324922003237",
           "packBalls": 3,
           "shop": "bol",
-          "updated": "2026-12-24"
+          "updated": "2026-12-25"
+        },
+        {
+          "title": "SIUX NEO Speed Padel ballen - 12 ballen ( 4 blikken met 3 ballen)",
+          "brand": "",
+          "category": "Sports Equipment Padelballen",
+          "price": 33.95,
+          "fromPrice": null,
+          "inStock": true,
+          "url": "https://partner.bol.com/click/click?p=2&t=url&s=1571303&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Fsiux-neo-speed-padel-ballen-12-ballen%2F9300000158701799%2F&name=SIUX%20NEO%20Speed%20Padel%20ballen%20-%2012%20ballen%20(%204%20blikken%20met%203%20ba",
+          "image": "https://media.s-bol.com/YnV6jmk6rPAK/KwqpnM/250x200.jpg",
+          "ean": "8436575384047",
+          "packBalls": 12,
+          "shop": "bol",
+          "updated": "2026-12-25"
         },
         {
           "title": "Tecnifibre Padel Team Balls (3x3 st.)",
@@ -409,7 +423,7 @@
           "ean": "3490150191432",
           "packBalls": 9,
           "shop": "bol",
-          "updated": "2026-12-24"
+          "updated": "2026-12-25"
         },
         {
           "title": "ODEA® Padel ballen - 5 Blikken - 15 Ballen",
@@ -423,7 +437,7 @@
           "ean": "8720938031588",
           "packBalls": 15,
           "shop": "bol",
-          "updated": "2026-12-24"
+          "updated": "2026-12-25"
         },
         {
           "title": "Wilson Padel Rush 100- 1 Blik (3 Ballen) - Snelle & Duurzame Padelballen",
@@ -437,7 +451,7 @@
           "ean": "9509154693140",
           "packBalls": 3,
           "shop": "bol",
-          "updated": "2026-12-24"
+          "updated": "2026-12-25"
         },
         {
           "title": "Wilson Rush 100 Padelballen padel - 4 blikken van 3 ballen",
@@ -451,7 +465,7 @@
           "ean": "2745753010019",
           "packBalls": 12,
           "shop": "bol",
-          "updated": "2026-12-24"
+          "updated": "2026-12-25"
         },
         {
           "title": "Dunlop Fort Padel Bal (4-pack)",
@@ -465,7 +479,7 @@
           "ean": "0045566304735",
           "packBalls": 4,
           "shop": "bol",
-          "updated": "2026-12-24"
+          "updated": "2026-12-25"
         },
         {
           "title": "Head Padel Pro S - padelballen - padel - 3 blikken - 9 ballen",
@@ -479,21 +493,7 @@
           "ean": "8434417735378",
           "packBalls": 9,
           "shop": "bol",
-          "updated": "2026-12-24"
-        },
-        {
-          "title": "DAIZ PADEL BALLEN - Padelballen (4 stuks) - Academy - Premium Drukloze Padel Ballen - Voor Langdurige Prestaties Op Elke Baan",
-          "brand": "",
-          "category": "Sports Equipment Padelballen",
-          "price": 19.95,
-          "fromPrice": null,
-          "inStock": true,
-          "url": "https://partner.bol.com/click/click?p=2&t=url&s=1571303&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Fdaiz-padel-ballen-padelballen-academy-premium-drukloze-padel-ballen-voor-langdurige-prestaties-op-elke-baan%2F9300000238161240%2F&name=DAIZ%20PADEL%20BALLEN%20-%20Padelballen%20(4%20stuks)%20-%20Academy%20-%20Premiu",
-          "image": "https://media.s-bol.com/q4JlygkKOkk3/zmqrX4m/250x200.jpg",
-          "ean": "8721122530542",
-          "packBalls": 4,
-          "shop": "bol",
-          "updated": "2026-12-24"
+          "updated": "2026-12-25"
         },
         {
           "title": "Head Pro Padel Ballen - 4 Pack (4 Blikken à 3 ballen per stuk)",
@@ -507,21 +507,21 @@
           "ean": "8720892436450",
           "packBalls": 12,
           "shop": "bol",
-          "updated": "2026-12-24"
+          "updated": "2026-12-25"
         },
         {
-          "title": "Tretorn - Serie Tour Padel Ballen - Doos - 24 Kokers",
+          "title": "DAIZ PADEL BALLEN - Padelballen (4 stuks) - Academy - Premium Drukloze Padel Ballen - Voor Langdurige Prestaties Op Elke Baan",
           "brand": "",
           "category": "Sports Equipment Padelballen",
-          "price": 131,
+          "price": 19.95,
           "fromPrice": null,
           "inStock": true,
-          "url": "https://partner.bol.com/click/click?p=2&t=url&s=1571303&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Ftretorn-serie-tour-padel-ballen-doos-24-kokers%2F9300000164572292%2F&name=Tretorn%20-%20Serie%20Tour%20Padel%20Ballen%20-%20Doos%20-%2024%20Kokers",
-          "image": "https://media.s-bol.com/YREwM1wDL680/3zNP94/250x200.jpg",
-          "ean": "9783598217487",
-          "packBalls": 72,
+          "url": "https://partner.bol.com/click/click?p=2&t=url&s=1571303&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Fdaiz-padel-ballen-padelballen-academy-premium-drukloze-padel-ballen-voor-langdurige-prestaties-op-elke-baan%2F9300000238161240%2F&name=DAIZ%20PADEL%20BALLEN%20-%20Padelballen%20(4%20stuks)%20-%20Academy%20-%20Premiu",
+          "image": "https://media.s-bol.com/q4JlygkKOkk3/zmqrX4m/250x200.jpg",
+          "ean": "8721122530542",
+          "packBalls": 4,
           "shop": "bol",
-          "updated": "2026-12-24"
+          "updated": "2026-12-25"
         },
         {
           "title": "Dunlop- Padel bal- Pro padel 2x3- Geel",
@@ -535,7 +535,7 @@
           "ean": "0045566304711",
           "packBalls": 6,
           "shop": "bol",
-          "updated": "2026-12-24"
+          "updated": "2026-12-25"
         },
         {
           "title": "Dunlop FORT Padel Ballen 3x 3 Stuks",
@@ -549,7 +549,7 @@
           "ean": "7438206113188",
           "packBalls": 9,
           "shop": "bol",
-          "updated": "2026-12-24"
+          "updated": "2026-12-25"
         },
         {
           "title": "Adidas Padelbal Speed RX Doos 24 x 3 Ballen",
@@ -563,7 +563,21 @@
           "ean": "6096323892877",
           "packBalls": 72,
           "shop": "bol",
-          "updated": "2026-12-24"
+          "updated": "2026-12-25"
+        },
+        {
+          "title": "Tretorn - Serie Tour Padel Ballen - Doos - 24 Kokers",
+          "brand": "",
+          "category": "Sports Equipment Padelballen",
+          "price": 131,
+          "fromPrice": null,
+          "inStock": true,
+          "url": "https://partner.bol.com/click/click?p=2&t=url&s=1571303&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Ftretorn-serie-tour-padel-ballen-doos-24-kokers%2F9300000164572292%2F&name=Tretorn%20-%20Serie%20Tour%20Padel%20Ballen%20-%20Doos%20-%2024%20Kokers",
+          "image": "https://media.s-bol.com/YREwM1wDL680/3zNP94/250x200.jpg",
+          "ean": "9783598217487",
+          "packBalls": 72,
+          "shop": "bol",
+          "updated": "2026-12-25"
         },
         {
           "title": "Head Pro S Padel Ballen - Duo Pack (2 blikken à 3 ballen per stuk)",
@@ -577,7 +591,7 @@
           "ean": "8720892436436",
           "packBalls": 6,
           "shop": "bol",
-          "updated": "2026-12-24"
+          "updated": "2026-12-25"
         },
         {
           "title": "Padelballen Drukregelaar Inclusief 3 Padel Ballen - Blauw - Padel Accesoires - Robin van Persie",
@@ -591,7 +605,7 @@
           "ean": "8719407120021",
           "packBalls": 3,
           "shop": "bol",
-          "updated": "2026-12-24"
+          "updated": "2026-12-25"
         },
         {
           "title": "Raku - Premium Padel ballen (9 stuks) - Padelballen - Maximale Duurzaamheid & Controle - Ontwikkeld Met Input Van Profs Voor Topprestaties",
@@ -605,7 +619,7 @@
           "ean": "5430002658544",
           "packBalls": 9,
           "shop": "bol",
-          "updated": "2026-12-24"
+          "updated": "2026-12-25"
         },
         {
           "title": "Babolat ACE padelballen padel - 2 blikken 6 ballen",
@@ -619,7 +633,7 @@
           "ean": "0190228052889",
           "packBalls": 6,
           "shop": "bol",
-          "updated": "2026-12-24"
+          "updated": "2026-12-25"
         },
         {
           "title": "Siux NEO padel ballen (3 per tube)",
@@ -633,7 +647,7 @@
           "ean": "8435536789389",
           "packBalls": 3,
           "shop": "bol",
-          "updated": "2026-12-24"
+          "updated": "2026-12-25"
         },
         {
           "title": "Head padel pro - padel ballen - doos 24 tubes",
@@ -647,7 +661,7 @@
           "ean": "9501742399922",
           "packBalls": 72,
           "shop": "bol",
-          "updated": "2026-12-24"
+          "updated": "2026-12-25"
         },
         {
           "title": "DAIZ PADEL BALLEN - Premium Padelballen (9 stuks) - Maximale Duurzaamheid & Controle - Ontwikkeld Met Input Van Profs Voor Topprestaties",
@@ -661,21 +675,7 @@
           "ean": "8721122530641",
           "packBalls": 9,
           "shop": "bol",
-          "updated": "2026-12-24"
-        },
-        {
-          "title": "Tecnifibre Team padel ballen - doos 24*3",
-          "brand": "",
-          "category": "Sports Equipment Padelballen",
-          "price": 99.99,
-          "fromPrice": null,
-          "inStock": true,
-          "url": "https://partner.bol.com/click/click?p=2&t=url&s=1571303&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Ftecnifibre-team-padel-ballen-doos-24-3%2F9300000161802779%2F&name=Tecnifibre%20Team%20padel%20ballen%20-%20doos%2024*3",
-          "image": "https://media.s-bol.com/R0GEn1N3Kx0Y/lB4oDg/250x200.jpg",
-          "ean": "9505777213666",
-          "packBalls": 72,
-          "shop": "bol",
-          "updated": "2026-12-24"
+          "updated": "2026-12-25"
         },
         {
           "title": "HEAD Padel - Pro S+ padelballen – 4 blikken - 12 Ballen",
@@ -689,7 +689,7 @@
           "ean": "8710871181211",
           "packBalls": 12,
           "shop": "bol",
-          "updated": "2026-12-24"
+          "updated": "2026-12-25"
         },
         {
           "title": "By-VP Padel Ballen - VP3 Premium - 30 Stuks - 10 Blikken - Padelballen - Robin van Persie",
@@ -703,7 +703,21 @@
           "ean": "8719407117960",
           "packBalls": 30,
           "shop": "bol",
-          "updated": "2026-12-24"
+          "updated": "2026-12-25"
+        },
+        {
+          "title": "Tecnifibre Team padel ballen - doos 24*3",
+          "brand": "",
+          "category": "Sports Equipment Padelballen",
+          "price": 99.99,
+          "fromPrice": null,
+          "inStock": true,
+          "url": "https://partner.bol.com/click/click?p=2&t=url&s=1571303&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Ftecnifibre-team-padel-ballen-doos-24-3%2F9300000161802779%2F&name=Tecnifibre%20Team%20padel%20ballen%20-%20doos%2024*3",
+          "image": "https://media.s-bol.com/R0GEn1N3Kx0Y/lB4oDg/250x200.jpg",
+          "ean": "9505777213666",
+          "packBalls": 72,
+          "shop": "bol",
+          "updated": "2026-12-25"
         },
         {
           "title": "Padelballen Drukregelaar Inclusief 3 Padel Ballen - Oranje - Padel Accesoires - Robin van Persie",
@@ -717,7 +731,7 @@
           "ean": "8719407118417",
           "packBalls": 3,
           "shop": "bol",
-          "updated": "2026-12-24"
+          "updated": "2026-12-25"
         },
         {
           "title": "Wilson Rush 100 - Padel Ballen - Doos 24 tubes",
@@ -731,7 +745,7 @@
           "ean": "8437024363507",
           "packBalls": 72,
           "shop": "bol",
-          "updated": "2026-12-24"
+          "updated": "2026-12-25"
         },
         {
           "title": "Wilson Padel Rush 100- 2 Blikken (6 Ballen) - Snelle & Duurzame Padelballen",
@@ -745,21 +759,7 @@
           "ean": "9509498763165",
           "packBalls": 6,
           "shop": "bol",
-          "updated": "2026-12-24"
-        },
-        {
-          "title": "SIUX NEO Padel ballen - 4 * 3 ballen",
-          "brand": "",
-          "category": "Sports Equipment Padelballen",
-          "price": 28.75,
-          "fromPrice": null,
-          "inStock": true,
-          "url": "https://partner.bol.com/click/click?p=2&t=url&s=1571303&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Fsiux-neo-padel-ballen-12-ballen%2F9300000158730541%2F&name=SIUX%20NEO%20Padel%20ballen%20-%204%20*%203%20ballen",
-          "image": "https://media.s-bol.com/mn7XmDD2981A/JvBYYJ/250x200.jpg",
-          "ean": "8435536740397",
-          "packBalls": 12,
-          "shop": "bol",
-          "updated": "2026-12-24"
+          "updated": "2026-12-25"
         },
         {
           "title": "ODEA® Padel ballen - 2 blikken - 6 ballen",
@@ -773,7 +773,21 @@
           "ean": "8720938031380",
           "packBalls": 6,
           "shop": "bol",
-          "updated": "2026-12-24"
+          "updated": "2026-12-25"
+        },
+        {
+          "title": "SIUX NEO Padel ballen - 4 * 3 ballen",
+          "brand": "",
+          "category": "Sports Equipment Padelballen",
+          "price": 28.75,
+          "fromPrice": null,
+          "inStock": true,
+          "url": "https://partner.bol.com/click/click?p=2&t=url&s=1571303&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Fsiux-neo-padel-ballen-12-ballen%2F9300000158730541%2F&name=SIUX%20NEO%20Padel%20ballen%20-%204%20*%203%20ballen",
+          "image": "https://media.s-bol.com/mn7XmDD2981A/JvBYYJ/250x200.jpg",
+          "ean": "8435536740397",
+          "packBalls": 12,
+          "shop": "bol",
+          "updated": "2026-12-25"
         },
         {
           "title": "Drop Shot Speed Pro Padel Ballen – 3 Ballen Padel",
@@ -787,7 +801,7 @@
           "ean": "8435393578508",
           "packBalls": 3,
           "shop": "bol",
-          "updated": "2026-12-24"
+          "updated": "2026-12-25"
         },
         {
           "title": "Padelballen Drukregelaar - Padel Bal Luchtdrukkoker - Verlengt Levensduur Padelballen - Geschikt voor 3 Ballen",
@@ -801,7 +815,7 @@
           "ean": "9502265484614",
           "packBalls": 3,
           "shop": "bol",
-          "updated": "2026-12-24"
+          "updated": "2026-12-25"
         },
         {
           "title": "Drop Shot Training - Padel ballen - (2x3ballen)",
@@ -815,7 +829,7 @@
           "ean": "7427135599842",
           "packBalls": 6,
           "shop": "bol",
-          "updated": "2026-12-24"
+          "updated": "2026-12-25"
         },
         {
           "title": "Wilson Premier Padel Speed Padelballen Doos 24 x 3st - 72 ballen",
@@ -829,7 +843,7 @@
           "ean": "8720892563125",
           "packBalls": 72,
           "shop": "bol",
-          "updated": "2026-12-24"
+          "updated": "2026-12-25"
         },
         {
           "title": "By-VP Padel Ballen - VP1 Basic - 9 Stuks - 3 Blikken - Padelballen - Robin van Persie",
@@ -843,7 +857,7 @@
           "ean": "8719407118011",
           "packBalls": 9,
           "shop": "bol",
-          "updated": "2026-12-24"
+          "updated": "2026-12-25"
         },
         {
           "title": "Matchu Sports - Padel Ballen - 3 blikken - 9 ballen totaal - Geschikt voor officiële wedstrijden - 56-59.4 gram - 65.4-68.6mm - Gemaakt van 45% Wol",
@@ -857,21 +871,7 @@
           "ean": "8718819925156",
           "packBalls": 9,
           "shop": "bol",
-          "updated": "2026-12-24"
-        },
-        {
-          "title": "Head - Pro Padel ballen 4-pack - Maximale controle - Langdurig gebruik",
-          "brand": "",
-          "category": "Sports Equipment Padelballen",
-          "price": 30.9,
-          "fromPrice": null,
-          "inStock": true,
-          "url": "https://partner.bol.com/click/click?p=2&t=url&s=1571303&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Fhead-pro-padelballen-4-pack%2F9300000156768666%2F&name=Head%20-%20Pro%20Padel%20ballen%204-pack%20-%20Maximale%20controle%20-%20Langdur",
-          "image": "https://media.s-bol.com/3mKBYV6Z9Zy4/BBORkPN/250x200.jpg",
-          "ean": "0072489782807",
-          "packBalls": 4,
-          "shop": "bol",
-          "updated": "2026-12-24"
+          "updated": "2026-12-25"
         },
         {
           "title": "Wilson Padelballen - Premier Padel - 6 Ballen",
@@ -885,7 +885,21 @@
           "ean": "2200000865243",
           "packBalls": 6,
           "shop": "bol",
-          "updated": "2026-12-24"
+          "updated": "2026-12-25"
+        },
+        {
+          "title": "Head - Pro Padel ballen 4-pack - Maximale controle - Langdurig gebruik",
+          "brand": "",
+          "category": "Sports Equipment Padelballen",
+          "price": 30.9,
+          "fromPrice": null,
+          "inStock": true,
+          "url": "https://partner.bol.com/click/click?p=2&t=url&s=1571303&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Fhead-pro-padelballen-4-pack%2F9300000156768666%2F&name=Head%20-%20Pro%20Padel%20ballen%204-pack%20-%20Maximale%20controle%20-%20Langdur",
+          "image": "https://media.s-bol.com/3mKBYV6Z9Zy4/BBORkPN/250x200.jpg",
+          "ean": "0072489782807",
+          "packBalls": 4,
+          "shop": "bol",
+          "updated": "2026-12-25"
         },
         {
           "title": "VirtuFit Pro Padel Ballen - Set van 9 - Duurzaam - Wedstrijdkwaliteit",
@@ -899,7 +913,7 @@
           "ean": "8718591682544",
           "packBalls": 9,
           "shop": "bol",
-          "updated": "2026-12-24"
+          "updated": "2026-12-25"
         },
         {
           "title": "VirtuFit Pro Padel Ballen - Set van 3 - Duurzaam - Wedstrijdkwaliteit",
@@ -913,7 +927,7 @@
           "ean": "8720828507537",
           "packBalls": 3,
           "shop": "bol",
-          "updated": "2026-12-24"
+          "updated": "2026-12-25"
         },
         {
           "title": "4ON - Padel ballen - 3 stuks",
@@ -927,7 +941,7 @@
           "ean": "0705124190339",
           "packBalls": 3,
           "shop": "bol",
-          "updated": "2026-12-24"
+          "updated": "2026-12-25"
         },
         {
           "title": "Head - Padel One - tripack - 9 ballen",
@@ -941,7 +955,7 @@
           "ean": "1675850099789",
           "packBalls": 9,
           "shop": "bol",
-          "updated": "2026-12-24"
+          "updated": "2026-12-25"
         },
         {
           "title": "By-VP Padel Ballen - VP1 Basic - 60 Stuks - 20 Blikken - Padelballen - Robin van Persie",
@@ -955,7 +969,7 @@
           "ean": "8719407117946",
           "packBalls": 60,
           "shop": "bol",
-          "updated": "2026-12-24"
+          "updated": "2026-12-25"
         },
         {
           "title": "By-VP Padel Ballen - VP1 Basic - 30 Stuks - 10 Blikken - Padelballen - Robin van Persie",
@@ -969,21 +983,21 @@
           "ean": "8719407117939",
           "packBalls": 30,
           "shop": "bol",
-          "updated": "2026-12-24"
+          "updated": "2026-12-25"
         },
         {
-          "title": "By-VP Padel Ballen - VP3 Premium - 9 Stuks - 3 Blikken - Padelballen - Robin van Persie",
+          "title": "Premium Pro Pádel Ballen - 72 Stuks voor Training en Competitie",
           "brand": "",
           "category": "Sports Equipment Padelballen",
-          "price": 24.99,
+          "price": 230.73,
           "fromPrice": null,
           "inStock": true,
-          "url": "https://partner.bol.com/click/click?p=2&t=url&s=1571303&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Fby-vp-padel-ballen-vp3-premium-9-stuks-3-blikken-padelballen-robin-van-persie%2F9300000189484927%2F&name=By-VP%20Padel%20Ballen%20-%20VP3%20Premium%20-%209%20Stuks%20-%203%20Blikken%20-%20Pad",
-          "image": "https://media.s-bol.com/NojB8y49DBPL/jR5r4jP/250x200.jpg",
-          "ean": "8719407117953",
-          "packBalls": 9,
+          "url": "https://partner.bol.com/click/click?p=2&t=url&s=1571303&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Fpremium-pro-padel-ballen-72-stuks-voor-training-en-competitie%2F9300000241777776%2F&name=Premium%20Pro%20P%C3%A1del%20Ballen%20-%2072%20Stuks%20voor%20Training%20en%20Competi",
+          "image": "https://media.s-bol.com/xDm1EVLNEqqq/kZlLzOK/250x200.jpg",
+          "ean": "8721316553050",
+          "packBalls": 72,
           "shop": "bol",
-          "updated": "2026-12-24"
+          "updated": "2026-12-25"
         },
         {
           "title": "By-VP Padel Ballen - VP3 Premium - 60 Stuks - 20 Blikken - Padelballen - Robin van Persie",
@@ -997,7 +1011,21 @@
           "ean": "8719407117977",
           "packBalls": 60,
           "shop": "bol",
-          "updated": "2026-12-24"
+          "updated": "2026-12-25"
+        },
+        {
+          "title": "By-VP Padel Ballen - VP3 Premium - 9 Stuks - 3 Blikken - Padelballen - Robin van Persie",
+          "brand": "",
+          "category": "Sports Equipment Padelballen",
+          "price": 24.99,
+          "fromPrice": null,
+          "inStock": true,
+          "url": "https://partner.bol.com/click/click?p=2&t=url&s=1571303&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Fby-vp-padel-ballen-vp3-premium-9-stuks-3-blikken-padelballen-robin-van-persie%2F9300000189484927%2F&name=By-VP%20Padel%20Ballen%20-%20VP3%20Premium%20-%209%20Stuks%20-%203%20Blikken%20-%20Pad",
+          "image": "https://media.s-bol.com/NojB8y49DBPL/jR5r4jP/250x200.jpg",
+          "ean": "8719407117953",
+          "packBalls": 9,
+          "shop": "bol",
+          "updated": "2026-12-25"
         },
         {
           "title": "Dunlop Fort padel balls 4 maal 3 tins",
@@ -1011,7 +1039,7 @@
           "ean": "7434809539578",
           "packBalls": 3,
           "shop": "bol",
-          "updated": "2026-12-24"
+          "updated": "2026-12-25"
         },
         {
           "title": "Head Pro + Padel Ballen - Doos - 24 Kokers",
@@ -1025,7 +1053,7 @@
           "ean": "9783598220272",
           "packBalls": 72,
           "shop": "bol",
-          "updated": "2026-12-24"
+          "updated": "2026-12-25"
         },
         {
           "title": "Wilson Padelballen Premier Padel Doos 24 x 3 Ballen",
@@ -1039,7 +1067,7 @@
           "ean": "6096323742721",
           "packBalls": 72,
           "shop": "bol",
-          "updated": "2026-12-24"
+          "updated": "2026-12-25"
         },
         {
           "title": "D&A Ballenrek - Ballenkar - Ballen opberger - Ballenwagen - Ballenkar padel - Ballenkar tennis - Op wielen - Maximaal 180 ballen",
@@ -1053,7 +1081,7 @@
           "ean": "8721551082728",
           "packBalls": 180,
           "shop": "bol",
-          "updated": "2026-12-24"
+          "updated": "2026-12-25"
         },
         {
           "title": "Head Padel Pro - padelballen - padel - 3 blikken - 9 ballen",
@@ -1067,7 +1095,21 @@
           "ean": "8720411632103",
           "packBalls": 9,
           "shop": "bol",
-          "updated": "2026-12-24"
+          "updated": "2026-12-25"
+        },
+        {
+          "title": "Padel Tour Pack met 9 ballen - 3 sets van 3",
+          "brand": "",
+          "category": "Sports Equipment Padelballen",
+          "price": 55.83,
+          "fromPrice": null,
+          "inStock": true,
+          "url": "https://partner.bol.com/click/click?p=2&t=url&s=1571303&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Fpadel-tour-pack-met-9-ballen-3-sets-van-3%2F9300000241820456%2F&name=Padel%20Tour%20Pack%20met%209%20ballen%20-%203%20sets%20van%203",
+          "image": "https://media.s-bol.com/BZjgYAWJkDQo/g5X4k46/250x200.jpg",
+          "ean": "8721316643720",
+          "packBalls": 9,
+          "shop": "bol",
+          "updated": "2026-12-25"
         },
         {
           "title": "Wilson Performance X3 Padelballen – 3 blikken - 9 padelballen - 3 Ballen in 1 Blik – Drukbalans Padelbal met Duurzame Rubberen Kern – Goed Zichtbaar – Voor Padelscholen & Trainers - Wilson padel - Padelbal - Padel ballen - Padelballen wilson",
@@ -1081,7 +1123,21 @@
           "ean": "6153729999941",
           "packBalls": 9,
           "shop": "bol",
-          "updated": "2026-12-24"
+          "updated": "2026-12-25"
+        },
+        {
+          "title": "3 Padel Ballen - Tour Canister voor Optimale Speelervaring",
+          "brand": "",
+          "category": "Sports Equipment Padelballen",
+          "price": 47.98,
+          "fromPrice": null,
+          "inStock": true,
+          "url": "https://partner.bol.com/click/click?p=2&t=url&s=1571303&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2F3-padel-ballen-tour-canister-voor-optimale-speelervaring%2F9300000248641750%2F&name=3%20Padel%20Ballen%20-%20Tour%20Canister%20voor%20Optimale%20Speelervaring",
+          "image": "https://media.s-bol.com/7ROqzMD3RD8G/pgp5zxQ/250x200.jpg",
+          "ean": "9101018678784",
+          "packBalls": 3,
+          "shop": "bol",
+          "updated": "2026-12-25"
         },
         {
           "title": "Babolat Ace Padel - 3 blikken - 9 ballen",
@@ -1095,7 +1151,21 @@
           "ean": "3324922255919",
           "packBalls": 9,
           "shop": "bol",
-          "updated": "2026-12-24"
+          "updated": "2026-12-25"
+        },
+        {
+          "title": "RFWR® Premium PRO Padel Tennis Ballen Pack 9 (3x3)",
+          "brand": "",
+          "category": "Sports Equipment Padelballen",
+          "price": 54.43,
+          "fromPrice": null,
+          "inStock": true,
+          "url": "https://partner.bol.com/click/click?p=2&t=url&s=1571303&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Frfwr-premium-pro-padel-tennis-ballen-pack-9%2F9300000236052149%2F&name=RFWR%C2%AE%20Premium%20PRO%20Padel%20Tennis%20Ballen%20Pack%209%20(3x3)",
+          "image": "https://media.s-bol.com/x4mPgZ5JxALP/g5koyEj/250x200.jpg",
+          "ean": "8721316279394",
+          "packBalls": 9,
+          "shop": "bol",
+          "updated": "2026-12-25"
         },
         {
           "title": "Dunlop FORT Padel Ballen 24x 3 Stuks",
@@ -1109,13 +1179,55 @@
           "ean": "7438206114161",
           "packBalls": 72,
           "shop": "bol",
-          "updated": "2026-12-24"
+          "updated": "2026-12-25"
+        },
+        {
+          "title": "3 Padel Ballen - Tour Canister voor Optimale Speelervaring",
+          "brand": "",
+          "category": "Sports Equipment Padelballen",
+          "price": 47.98,
+          "fromPrice": null,
+          "inStock": true,
+          "url": "https://partner.bol.com/click/click?p=2&t=url&s=1571303&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2F3-padel-ballen-tour-canister-voor-optimale-speelervaring%2F9300000243038309%2F&name=3%20Padel%20Ballen%20-%20Tour%20Canister%20voor%20Optimale%20Speelervaring",
+          "image": "https://media.s-bol.com/Y8Oy9DDyzLz9/Elj5Xkk/250x200.jpg",
+          "ean": "6153901469484",
+          "packBalls": 3,
+          "shop": "bol",
+          "updated": "2026-12-25"
+        },
+        {
+          "title": "Premium Padel Ballen - Padelballen - 3Stuks - Zwart",
+          "brand": "",
+          "category": "Sports Equipment Tennisballen",
+          "price": 38.99,
+          "fromPrice": null,
+          "inStock": true,
+          "url": "https://partner.bol.com/click/click?p=2&t=url&s=1571303&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Fpremium-padel-ballen-padelballen-3stuks-zwart%2F9300000183837106%2F&name=Premium%20Padel%20Ballen%20-%20Padelballen%20-%203Stuks%20-%20Zwart",
+          "image": "https://media.s-bol.com/J9kZ9D8kM5Y2/4xWED5g/250x200.jpg",
+          "ean": "6150735576531",
+          "packBalls": 3,
+          "shop": "bol",
+          "updated": "2026-12-25"
+        },
+        {
+          "title": "Premium Padel Ballen - Padelballen - 3Stuks",
+          "brand": "",
+          "category": "Sports Equipment Tennisballen",
+          "price": 38.99,
+          "fromPrice": null,
+          "inStock": true,
+          "url": "https://partner.bol.com/click/click?p=2&t=url&s=1571303&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Fpremium-padel-ballen-padelballen-3stuks%2F9300000183428461%2F&name=Premium%20Padel%20Ballen%20-%20Padelballen%20-%203Stuks",
+          "image": "https://media.s-bol.com/J9RJ8Dnnwr5P/KrA38jx/250x200.jpg",
+          "ean": "6150729527570",
+          "packBalls": 3,
+          "shop": "bol",
+          "updated": "2026-12-25"
         },
         {
           "title": "Tube Of 3 Padel Balls Enebe Pro Bounce S",
           "brand": "",
           "category": "Clothing Sportkledingset",
-          "price": 15.98,
+          "price": 17.86,
           "fromPrice": null,
           "inStock": true,
           "url": "https://partner.bol.com/click/click?p=2&t=url&s=1571303&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Ftube-of-3-padel-balls-enebe-pro-bounce-s%2F9300000235183216%2F&name=Tube%20Of%203%20Padel%20Balls%20Enebe%20Pro%20Bounce%20S",
@@ -1123,7 +1235,7 @@
           "ean": "8445090112936",
           "packBalls": 3,
           "shop": "bol",
-          "updated": "2026-12-24"
+          "updated": "2026-12-25"
         },
         {
           "title": "Tripack Of 3 Wilson Performance Padel Balls",
@@ -1137,7 +1249,7 @@
           "ean": "8435762908943",
           "packBalls": 9,
           "shop": "bol",
-          "updated": "2026-12-24"
+          "updated": "2026-12-25"
         }
       ]
     }

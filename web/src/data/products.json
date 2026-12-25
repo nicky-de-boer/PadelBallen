@@ -288,6 +288,18 @@
     "fip": null
   },
   {
+    "id": "head-one",
+    "slug": "head-one",
+    "brand": "Head",
+    "model": "One",
+    "name": "Head One",
+    "type": "gas",
+    "ballsPerTube": 3,
+    "color": "#dcf53c",
+    "speed": null,
+    "fip": true
+  },
+  {
     "id": "head-pro-s",
     "slug": "head-pro-s",
     "brand": "Head",
@@ -322,18 +334,6 @@
     "color": "#dcf53c",
     "speed": null,
     "fip": null
-  },
-  {
-    "id": "head-one",
-    "slug": "head-one",
-    "brand": "Head",
-    "model": "One",
-    "name": "Head One",
-    "type": "gas",
-    "ballsPerTube": 3,
-    "color": "#dcf53c",
-    "speed": null,
-    "fip": true
   },
   {
     "id": "dunlop-team",
