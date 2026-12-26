@@ -382,17 +382,5 @@
     "color": "#dcf53c",
     "speed": null,
     "fip": null
-  },
-  {
-    "id": "wilson-performance",
-    "slug": "wilson-performance",
-    "brand": "Wilson",
-    "model": "Performance",
-    "name": "Wilson Performance",
-    "type": "gas",
-    "ballsPerTube": 3,
-    "color": "#dcf53c",
-    "speed": null,
-    "fip": null
   }
 ]
